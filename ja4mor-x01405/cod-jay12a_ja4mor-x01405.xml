@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 3</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 3</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="31"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x01405"><!-- moralia-t1c3 -->
+        <head xml:id="ja4mor-x01405-Hd1e101">Caput 3</head>
+        <head xml:id="ja4mor-x01405-Hd1e103" type="question-title">De metu</head>
+        <p xml:id="ja4mor-x01405-d1e106">
+          ¶ De secundo 
+          impedimen<lb ed="#C" n="22" break="no"/>to voluntarii scilicet de metu. Ca. III.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e111">
+          <lb ed="#C" n="23"/>POstea videndum est de secundo 
+          impedi<lb ed="#C" n="24" break="no"/>mento voluntarii scilicet de metu: 
+          an<lb ed="#C" n="25" break="no"/>causet inuoluntarium. hoc est an 
+          opa<lb ed="#C" n="26" break="no"/>facta propter metum careant bonitate 
+          <lb ed="#C" n="27"/>vel vitio. Dicit enim Ari. iii. ethi. quod aliquam fiunt 
+          <lb ed="#C" n="28"/>per metum quam non fierent secluso metu / &amp; est 
+          re<lb ed="#C" n="29" break="no"/>spectu mali futuri de quo habetur probabilis &amp; 
+          <lb ed="#C" n="30"/>comniectura vehemens quod tale eueniet: sicut 
+          tristi<lb ed="#C" n="31" break="no"/>tia est respectu mali pesetis. vndo metus nichil 
+          <lb ed="#C" n="32"/>aliud est quam passio quam causatur ex nolitione 
+          futu<lb ed="#C" n="33" break="no"/>ri maliimminentis: quod malum futurum nolitum 
+          per<lb ed="#C" n="34" break="no"/>intellectum praesentatur vt imminens propinquum &amp; 
+          <lb ed="#C" n="35"/>probabiliter venturum: vt nolo mortem: &amp; 
+          in<lb ed="#C" n="36" break="no"/>tellectus iudicat esse pariculum mortis 
+          imminen<lb ed="#C" n="37" break="no"/>tis: ex illa nolitione causatur passio quam vocatur 
+          <lb ed="#C" n="38"/>metus seu timor. Exemplum Arist. de illo quo 
+          <lb ed="#C" n="39"/>piicit merces ingruente tempestate: talis nult 
+          <lb ed="#C" n="40"/>mortem &amp; habet probabilitatem quod mors eue 
+          <lb ed="#C" n="41"/>niet: &amp; etiam est illi probabile quod euadet / saltem 
+          <lb ed="#C" n="42"/>facilius si piciat merces: tunc picit alias non 
+          <lb ed="#C" n="43"/>proiecturus: constat quod talis operatio fit per metum 
+          <lb ed="#C" n="44"/>que non esset alias fienda nisi esset metus.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e161">
+          <lb ed="#C" n="45"/>¶ Istis declaratis quaeritur vtrum talis operatio 
+          per<lb ed="#C" n="46" break="no"/>metum facta sit dicenda simpir voluntaria vel 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>inuoluntaria. Respondet S. Tho. qu. allegata arti. 
+          <lb ed="#C" n="48"/>sexto. quod illa operatio est simplicir &amp; absolute 
+          <lb ed="#C" n="49"/>voluntat ia: &amp; inuoluntaria secundum quid &amp; de 
+          per<lb ed="#C" n="50" break="no"/>accidens. hoc etiam dicit Aristo. in. iii. ethi. &amp; 
+          <lb ed="#C" n="51"/>idem qureg. nicenus. hmondi quam per metum aguntur 
+          <lb ed="#C" n="52"/>mixtasunt ex voluntario &amp; inuoluntario. 
+          <lb ed="#C" n="53"/>Vnde habetur in iure quod voluntas coacta est 
+          vo<lb ed="#C" n="54" break="no"/>luntas quantum ad actum elicitum loquando de coacto 
+          <lb ed="#C" n="55"/>ne id est inductione per metum. nam operatio quam fit per 
+          <lb ed="#C" n="56"/>metum est simpliciter a principio intrinsecoscilicet 
+          avo<lb ed="#C" n="57" break="no"/>litione interiori imparata ad quam non necessitatur 
+          <lb ed="#C" n="58"/>neque violentatur vt dictum est. vnde mercator quando 
+          <lb ed="#C" n="59"/>proicit merces realiter habet voluntatem 
+          effi<lb ed="#C" n="60" break="no"/>cacem quam vult proiicere: ergo illa proiectio est 
+          <lb ed="#C" n="61"/>simpfr &amp; absolute a principio intrinseco. 
+          si<lb ed="#C" n="62" break="no"/>ene nolet proiicere non proiiceret: ergo 
+          sequi<lb ed="#C" n="63" break="no"/>tur quod talis nullo modo est violenta. Item talis 
+          opera<lb ed="#C" n="64" break="no"/>tio est simplicier &amp; absolute volita: quia numquam 
+          ex<lb ed="#C" n="65" break="no"/>volitione sequitur operatio exterior nisi sit illa 
+          effi<lb ed="#C" n="66" break="no"/>cax: sed omnis talis prcedens ab efficaci est 
+          simplt<lb ed="#C" n="67" break="no"/>volita. igitu. Sed dicitur inuoluntaria secundum quod &amp; 
+          <lb ed="#C" n="68"/>de per accidens: quia est contra nolitionem non abso 
+          <lb ed="#C" n="69"/>lutam sed conditionatamscilicet contra nolitionem quam inest 
+          <lb ed="#C" n="70"/>cum metu vel quam haberet secluso metu. In 
+          il<lb ed="#C" n="71" break="no"/>lo enim est vel esse praet duplex actus voluntatis. Est 
+          <lb ed="#C" n="72"/>volitio quam vut efficaciter &amp; simpicier piicere. &amp; 
+          <lb ed="#C" n="73"/>prout facit conformiter ad illam volitionem 
+          effi<lb ed="#C" n="74" break="no"/>cacem illa operatio est simplicier voluntaria. Est &amp; 
+          <lb ed="#C" n="75"/>alia nolitio conditionata quam nollet proiicere 
+          si<lb ed="#C" n="76" break="no"/>posset euadere: &amp; pro quanto illa proiectio est 
+          <lb ed="#C" n="77"/>contra istam nolitionem conditionatam &amp; non 
+          abso<lb ed="#C" n="78" break="no"/>lutam dici potest inuoluntaria secundum quid: ideo bene 
+          <lb ed="#C" n="79"/>resoluit. s. Tho. cum Arist. quod hmomnoi quam pr metum 
+          <lb ed="#C" n="80"/>aguntur sunt magis voluntaria quam inuoluntaria. 
+          <lb ed="#C" n="81"/>Sed quaeritur vltra. vtrum operatio per metum facta 
+          <lb ed="#C" n="82"/>si sit mala sit excusabilis. Videtur quod non / vt 
+          pa<lb ed="#C" n="83" break="no"/>tet in cap. sacris de his quam causa metus fiunt: 
+          vbi<lb ed="#C" n="84" break="no"/>dicitur quod metus diminuit culpam: sed non auf. 
+          <lb ed="#C" n="85"/>fert totaliter: ergo operatio facta per metum 
+          rema<lb ed="#C" n="86" break="no"/>net culpabilis.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e258">
+          ¶ In oppositum tamn arguitur. quia 
+          <lb ed="#C" n="87"/>proiiciens merces secluso tali metu mortis 
+          <lb ed="#C" n="88"/>peccaret: cum perderet bona sine vtilitate: &amp; tamen 
+          <lb ed="#C" n="89"/>posito tali metu non peccat: cum salus vite sit 
+          <lb ed="#C" n="90"/>bonis temporalibus praeferenda.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e269">
+          ¶ Pro solutione 
+          <lb ed="#C" n="91"/>notandum quod duplex est mutus / quidam est caden: 
+          <lb ed="#C" n="92"/>in constantem virum: &amp; est metus magni mali / quando 
+          <pb ed="#P" n="32"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>scilicet est probabilitas moralis de imminentia 
+          il<lb ed="#C" n="2" break="no"/>lius mali: vt metus mortis carceris peropetui: 
+          <lb ed="#C" n="3"/>metus mutilationis membri principalis: &amp; 
+          pr<lb ed="#C" n="4" break="no"/>ditionis omnim bonorum temporalium. &amp; dicunt 
+          iuri<lb ed="#C" n="5" break="no"/>ste talem metum esse de malo graui cum 
+          probabi<lb ed="#C" n="6" break="no"/>litate forti &amp; vehementi de illius mali 
+          immi<lb ed="#C" n="7" break="no"/>nentia: per oppositum dicitur metus non cadere in 
+          <lb ed="#C" n="8"/>constantem virum. Preterea suppono quod 
+          opera<lb ed="#C" n="9" break="no"/>tionum quam fiunt ex metu triplex est genus / 
+          que<lb ed="#C" n="10" break="no"/>
+          <lb ed="#C" n="11"/>cundum se male: quam non dicuntur male: quia 
+          prohi<lb ed="#C" n="12" break="no"/>bite: sed prohibite: quia male: vt adulterari / 
+          men<lb ed="#C" n="13" break="no"/>tiri: &amp; sic de ceteris quam sunt contra praecepta legis 
+          <lb ed="#C" n="14"/>nature. Alie vero sunt male quia prohibite 
+          iu<lb ed="#C" n="15" break="no"/>re diuino pure positiuo &amp; non naturali 
+          si<lb ed="#C" n="16" break="no"/>mul: vt erat comestio carnium porcinarum in 
+          <lb ed="#C" n="17"/>antiqua lege: &amp; comestio panum propositio 
+          <lb ed="#C" n="18"/>nis in laicis: consimiliter esus pomi vetiti. 
+          <lb ed="#C" n="19"/>Quedam vero sunt male: quia prohibite lege 
+          <lb ed="#C" n="20"/>humana &amp; non diuina: vt frangere ieiunium 
+          <lb ed="#C" n="21"/>in vigilia sancti Petri. hoc precise est 
+          phibi<lb ed="#C" n="22" break="no"/>tum lege humana canonica. Supponitur 
+          ite<lb ed="#C" n="23" break="no"/>rum quod duplex est metus etiam cadens in 
+          con<lb ed="#C" n="24" break="no"/>stantem virum. quidem est alicuius mali 
+          fu<lb ed="#C" n="25" break="no"/>turi quod necessario necessitate nature 
+          immi<lb ed="#C" n="26" break="no"/>net &amp; sequitur: verbi gratia cum quis maxime 
+          <lb ed="#C" n="27"/>famet / notum est nisi comedat necessario 
+          ne<lb ed="#C" n="28" break="no"/>cessitate naturali sequitur mors. Alius est 
+          me<lb ed="#C" n="29" break="no"/>tus futuri mali quod libere &amp; abextrinseco 
+          in<lb ed="#C" n="30" break="no"/>fertur &amp; non necessario necessitate nature vt 
+          <lb ed="#C" n="31"/>cum grainus minatur mortem alicui: talis mors 
+          <lb ed="#C" n="32"/>infertur libere a tyraino / quia poteo non inferri. 
+        </p>
+        <p xml:id="ja4mor-x01405-d1e350">
+          <lb ed="#C" n="33"/>¶ Istis suppositis sit prima propositio. 
+          Nul<lb ed="#C" n="34" break="no"/>lus metus quantuncunque cadat in constantem 
+          vi<lb ed="#C" n="35" break="no"/>rum excusat operationem prohibitam lege 
+          na<lb ed="#C" n="36" break="no"/>ture: hoc est. illa que fiunt per metum si sint 
+          le<lb ed="#C" n="37" break="no"/>ge nature phibita sunt mala &amp; non 
+          excusan<lb ed="#C" n="38" break="no"/>tur a peccato. Hoc probatur per Arist. in. iii. 
+          <lb ed="#C" n="39"/>ethi. dicentem. propter quacunque durissima etiam 
+          <lb ed="#C" n="40"/>non est turpe quid agendum: ergo nullus 
+          me<lb ed="#C" n="41" break="no"/>tus excusat aliquem vt peccet: quia metus 
+          <lb ed="#C" n="42"/>non excusat nisi vt euitetur maius malum: 
+          <lb ed="#C" n="43"/>sed non est dabile mius malum quam peccatum. 
+          <lb ed="#C" n="44"/>igitur. Secundo bene sequitur. hoc est in se &amp; 
+          <lb ed="#C" n="45"/>secundum se malum. &amp; non potest libere fieri quin 
+          <lb ed="#C" n="46"/>sit malum: ergo metus etiam mortis cadens in 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>constatem virum non potest illam operationem 
+          <lb ed="#C" n="48"/>excusare a pecato.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e389">
+          ¶ Secunda ropositio. In his qn 
+          <lb ed="#C" n="49"/>sunt mala quia prohibita iure diuino pure 
+          po<lb ed="#C" n="50" break="no"/>sitiuo metus cadens in constantem virum &amp; 
+          <lb ed="#C" n="51"/>precipue mortis ab extrinseco non 
+          inferen<lb ed="#C" n="52" break="no"/>de: sed quam necessario necessitate nature sequif 
+          <lb ed="#C" n="53"/>excusat a peccato. vt iudeus non habens 
+          ci<lb ed="#C" n="54" break="no"/>bum preter carnes suilas: vel laicus iudeus 
+          <lb ed="#C" n="55"/>non habens alium cibum preter panes 
+          proposi<lb ed="#C" n="56" break="no"/>tionis comedendo non peccasset. Patet 
+          de<lb ed="#C" n="57" break="no"/>Dauid qui innecessitate positus illos panes 
+          <lb ed="#C" n="58"/>comedit: &amp; tamen excusatur a peccato: &amp; non 
+          <lb ed="#C" n="59"/>potest excusari nisi propter metum mortis 
+          <lb ed="#C" n="60"/>imminentis nisi comedisset. Hoc etiam patet 
+          <lb ed="#C" n="61"/>de discipulis euellentibus spicas in die festo: 
+          <lb ed="#C" n="62"/>ergo ille metus excusat a peccato in his que 
+          <lb ed="#C" n="63"/>sunt mala: quia prohibita lege diuina pure 
+          <lb ed="#C" n="64"/>positiua. Et cum arguitur de capitulo sacris / 
+          <lb ed="#C" n="65"/>metus diminuit culpam quam prorsus non 
+          ex<lb ed="#C" n="66" break="no"/>cusat: ergo nullus metus excusat a peccato: 
+          <lb ed="#C" n="67"/>quod est contra secundam propositionem. Dicitur 
+          <lb ed="#C" n="68"/>quod capitulum loquitur de illis quam sunt contra legem 
+          <lb ed="#C" n="69"/>nature: vel quia prohibita lege diuina &amp; non 
+          <lb ed="#C" n="70"/>de omnibus indifferenter.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e439">
+          ¶ Tertia propote. 
+          Me<lb ed="#C" n="71" break="no"/>tus mortis etiam cadens in constantem virum qua 
+          <lb ed="#C" n="72"/>non sequitur necessario necessitate naturali: 
+          <lb ed="#C" n="73"/>sed ab extrinseco infertur non excusat a 
+          pec<lb ed="#C" n="74" break="no"/>cato in his quam sunt mala quia prohibita lege 
+          di<lb ed="#C" n="75" break="no"/>uina pure positiua. verbi gratia. si tvrannus 
+          <lb ed="#C" n="76"/>dixisset iudeo te interficiam nisi comedas 
+          car<lb ed="#C" n="77" break="no"/>nes porcinas quauis fuisset ei probabile quod 
+          il<lb ed="#C" n="78" break="no"/>lum interficeret nisi comederet nullo pacto 
+          <lb ed="#C" n="79"/>debebat comedere alias peccasset 
+          comeden<lb ed="#C" n="80" break="no"/>do. Machabei enim propter quemcunque 
+          ti<lb ed="#C" n="81" break="no"/>morem noluerunt vesci carnibus suilibus. 
+          <lb ed="#C" n="82"/>secundi Machabe. vi. Si enim propter 
+          me<lb ed="#C" n="83" break="no"/>tum tyrannorum comedissent peccassent: 
+          <lb ed="#C" n="84"/>ergo ille metus mortis ab extrinseco 
+          omni<lb ed="#C" n="85" break="no"/>no illate non excusat omnino a peccato in 
+          <lb ed="#C" n="86"/>his que sunt prohibita lege diuina pure 
+          po<lb ed="#C" n="87" break="no"/>sitiua. TVidetur oppositum probabilius 
+          <lb ed="#C" n="88"/>scilicet quod si a tyranno deberet occidi iudeus 
+          <lb ed="#C" n="89"/>nisi comederet carnes dummodo non 
+          fie<lb ed="#C" n="90" break="no"/>ret in detestationem legis quod deberet 
+          come<lb ed="#C" n="91" break="no"/>dere pro vita seruanda alias Carthusienses 
+          <lb ed="#C" n="92"/>in extrema necessitate. &amp;c. 
+          <pb ed="#P" n="33"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Dicit tamem Ioannes de Gersono quod nulla 
+          ne<lb ed="#C" n="2" break="no"/>cessitas excusat in his quam sunt prohibita lege 
+          diui<lb ed="#C" n="3" break="no"/>na: &amp; dicit Dauid habuisse ex reuelatione quod 
+          <lb ed="#C" n="4"/>conederet illos panes. Simili modo de 
+          sampso<lb ed="#C" n="5" break="no"/>ne contrahente cum alienigena.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e504">
+          ¶ Quarta 
+          propo<lb ed="#C" n="6" break="no"/>sitio. Timor cadens in constantem virum 
+          totali<lb ed="#C" n="7" break="no"/>ter excusat peccatum in his quam sunt mala quia 
+          le<lb ed="#C" n="8" break="no"/>ge humana phibita. vnde dicit Ocham in 
+          dia<lb ed="#C" n="9" break="no"/>logo quod comncans cum excommnicato in actibus 
+          ciui<lb ed="#C" n="10" break="no"/>libus propter metum cadentem in constantem virum 
+          <lb ed="#C" n="11"/>non peccat. Simile argumentum de illo cui 
+          tvra<lb ed="#C" n="12" break="no"/>nus minatur mortem &amp; est verisise quod illam inferet 
+          <lb ed="#C" n="13"/>nisi frangat ieiunium tunc frangendo non 
+          pec<lb ed="#C" n="14" break="no"/>cat: cum ecclesia non potest ad illud arctare. eccsia 
+          <lb ed="#C" n="15"/>enim non potest obligare hominem ad illa quam 
+          <lb ed="#C" n="16"/>sunt supererrogationis &amp; quam comninem homim 
+          facul<lb ed="#C" n="17" break="no"/>tatem excedunt. sed ieiunare non obstante 
+          mor<lb ed="#C" n="18" break="no"/>te probabiliter imminente est opus supererogatio 
+          <lb ed="#C" n="19"/>nis &amp; excedens communem hominum facultatem. 
+          <lb ed="#C" n="20"/>igitur.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e540">
+          ¶ Consequenter quaeritur vtrum operatio facta 
+          ti<lb ed="#C" n="21" break="no"/>more pene sit bona &amp; studiosa. verbi grtia. 
+          <lb ed="#C" n="22"/>sortes vitat peccatu &amp; adimplet praeceptum timore 
+          <lb ed="#C" n="23"/>dam nationis &amp; non virtutis amore.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e549">
+          ¶ Pro 
+          de<lb ed="#C" n="24" break="no"/>claratione huius supponitur prout 
+          proposi<lb ed="#C" n="25" break="no"/>to conducit / quod duplex est timor. vnus quodem 
+          <lb ed="#C" n="26"/>quo refugimus aliquod malum futurum solum 
+          <lb ed="#C" n="27"/>propter hanc causam quia nobis nociuum &amp; in 
+          <lb ed="#C" n="28"/>commodum (timor enim est fuga mali futuri: sicut 
+          <lb ed="#C" n="29"/>tristitia mali praesentis )talis vocatur seruilis 
+          seu<lb ed="#C" n="30" break="no"/>mundanus. Alius est timor quo refugimus 
+          <lb ed="#C" n="31"/>aliquod malum non solum quia nociuum: sed 
+          <lb ed="#C" n="32"/>quiaprohibitum per aliquem superiorem quem 
+          <lb ed="#C" n="33"/>nolumus offendere. talis vocatur filialis 
+          seu<lb ed="#C" n="34" break="no"/>castus.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e575">
+          ¶ Notandum praeterea vt dicit Diony. in 
+          <lb ed="#C" n="35"/>fine tertii. dupliciter contingit quod vitemus 
+          pec<lb ed="#C" n="36" break="no"/>catum timore pene. Vnomon quia timemus 
+          pe<lb ed="#C" n="37" break="no"/>nam quam sequitur ad illud velle executorium quamuis 
+          <lb ed="#C" n="38"/>coplaceamus in tali velle siue in tali actu. exem 
+          <lb ed="#C" n="39"/>pli cam: timeo fornicari propter dannationem. 
+          <lb ed="#C" n="40"/>virtute huius timoris non exequor illum actum: 
+          <lb ed="#C" n="41"/>nihilominus habeo coplacentiam in illo 
+          actu<lb ed="#C" n="42" break="no"/>Secundo modo vitamus peccataum timore pene quantum ad 
+          <lb ed="#C" n="43"/>vtrumque velle videlicet quando non habemus velle 
+          <lb ed="#C" n="44"/>executorium: nec velle coplacentie.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e599">
+          ¶ lstis 
+          no<lb ed="#C" n="45" break="no"/>tatis sit prima propotieo. Qui timore pene vitat 
+          pec<lb ed="#C" n="46" break="no"/>catum primo mon vitandi non bene agit immo peccat 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>patet. omnis talis peccat qu velletrem lege 
+          di<lb ed="#C" n="48" break="no"/>uina pro hibitam fieri sublato illo quaod timet sed 
+          <lb ed="#C" n="49"/>sic est quod iste sublata dannatioe quam timet vellet 
+          <lb ed="#C" n="50"/>fornicationem seu furtum consmittere: ergo iste 
+          <lb ed="#C" n="51"/>realirr peccat. &amp; sic secundum Diony. qua vitat peccatu 
+          <lb ed="#C" n="52"/>timore pene quantum ad velle executorium praecise: 
+          <lb ed="#C" n="53"/>&amp; non quantum ad velle complacentie peccat 
+          <lb ed="#C" n="54"/>mortaliter. Secunda propositio. qui 
+          vitat<lb ed="#C" n="55" break="no"/>penccatum timore pene secundo modo 
+          vi<lb ed="#C" n="56" break="no"/>tationis non agit bene moraliter. Patet. iste 
+          <lb ed="#C" n="57"/>plus odit penam vt pena est quam odiat culpam: 
+          <lb ed="#C" n="58"/>ergo inordinate odit: &amp; per consequens non 
+          <lb ed="#C" n="59"/>bne agit moraliter. Si sortes plus diligit se quam 
+          <lb ed="#C" n="60"/>deum / inordinate diligit. Similiter in 
+          odibi<lb ed="#C" n="61" break="no"/>libus talis plus odit penam quam culpam: ergo 
+          <lb ed="#C" n="62"/>illud odium est inordinatum: quia propter 
+          <lb ed="#C" n="63"/>vnumquodque tale &amp; illud magis. nam illud 
+          <lb ed="#C" n="64"/>odium peccandi causatur ex odio 
+          damna<lb ed="#C" n="65" break="no"/>tionis. si enim nult peccare metu damnatio 
+          <lb ed="#C" n="66"/>nis: ergo magis odit damnationem / sed 
+          <lb ed="#C" n="67"/>istud odium esset ordinatum istomodo: 
+          <lb ed="#C" n="68"/>quia sortes amat deum super omnia nult 
+          <lb ed="#C" n="69"/>peccare: &amp; nult peccare ne dannetur: talis 
+          <lb ed="#C" n="70"/>nolitio esset bona / quia non precise causata 
+          <lb ed="#C" n="71"/>a damnatione: sed etiam ab amore dei. vita 
+          <lb ed="#C" n="72"/>re igitur peccatum precise propter perenam 
+          <lb ed="#C" n="73"/>semper est malum.
+        </p>
+        <p xml:id="ja4mor-x01405-d1e667">
+          ¶ Tertia propositio. quod 
+          <lb ed="#C" n="74"/>vult subuenire nessissitati proximi sui solum 
+          <lb ed="#C" n="75"/>timore pene non bene agit moraliter. 
+          pa<lb ed="#C" n="76" break="no"/>tet. ad omnem bonum actum requiritur 
+          ren<lb ed="#C" n="77" break="no"/>latio in vltimum finem: sed talis actus solum 
+          <lb ed="#C" n="78"/>&amp; vltimate fit propter ipsum refugientem 
+          <lb ed="#C" n="79"/>penam propterea quod amat se amore 
+          commo<lb ed="#C" n="80" break="no"/>di: ergo talis actus non refertur vltimate in 
+          <lb ed="#C" n="81"/>vltimum finem: &amp; sic non est studiosus. 
+          <lb ed="#C" n="82"/>Sed vtrum talis actus sit malus: videtur quod 
+          <lb ed="#C" n="83"/>non per auctoritatem Chrisostomi dicentis 
+          <lb ed="#C" n="84"/>qui timendo non facit mala quamuis iustitie 
+          mer<lb ed="#C" n="85" break="no"/>cedem non acquirat veruntamen malum 
+          eui<lb ed="#C" n="86" break="no"/>tat. Dicit Dion y. quod adminus ille actus est 
+          <lb ed="#C" n="87"/>malus venialiter. quia omnis talis actus 
+          vl<lb ed="#C" n="88" break="no"/>timate ordinatur ad inordinatam affectio 
+          <lb ed="#C" n="89"/>nem sui ipsius. Nan vt dicit Grego: 
+          om<lb ed="#C" n="90" break="no"/>nis nolitio presupponit aliquam volitio 
+          <lb ed="#C" n="91"/>nem / quod ergo sortes nolit penam hoc est 
+          ex<lb ed="#C" n="92" break="no"/>aliquo amore scilicet sui / &amp; non sui pro¬ 
+          <pb ed="#P" n="34"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>pter deum: quia non refugeret peccare 
+          so<lb ed="#C" n="2" break="no"/>lum propter se: &amp; sic concludit Dionvsi. 
+          <lb ed="#C" n="3"/>quod illud refugere peccare est veniale. Et 
+          <lb ed="#C" n="4"/>ad chrisostomum dicentem quod talis penam euitat / 
+          <lb ed="#C" n="5"/>verum est penam eternam: sed non temparalem cum culpam 
+          <lb ed="#C" n="6"/>admittat venialem. &amp; hec de secundo 
+          impe<lb ed="#C" n="7" break="no"/>dimento voluntarii dicta sufficiant. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

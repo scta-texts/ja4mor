@@ -1,0 +1,626 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 12</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 12</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="59"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x07568"><!-- moralia-t1c12 -->
+        <head xml:id="ja4mor-x07568-Hd1e101">Caput 12</head>
+        <head xml:id="ja4mor-x07568-Hd1e103" type="question-title">De electione an aliqua simul sit bona et mala</head>
+        <p xml:id="ja4mor-x07568-d1e106">
+          ¶ De electione / an aliqua simul sit 
+          <lb ed="#C" n="41"/>bona &amp; mala. Ca. XII.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e111">
+          <lb ed="#C" n="42"/>VIdendum est an aliqua electio 
+          pos<lb ed="#C" n="43" break="no"/>sit simul esse bona &amp; mala. vt si 
+          sor<lb ed="#C" n="44" break="no"/>tes habeat duas intentiones: vnam 
+          <lb ed="#C" n="45"/>bonam alteram malam: &amp; habeat 
+          ele<lb ed="#C" n="46" break="no"/>ctionem circa aliquod medium ad vtrumque isto 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rum finium: an talis electio sit simul bona &amp; 
+          <lb ed="#C" n="48"/>mala: vt sortes habet intentionem vel intem 
+          <lb ed="#C" n="49"/>dit deum: habet alteram intentionem 
+          respectu<lb ed="#C" n="50" break="no"/>vane glorie venialem tamem: vltra dictat quod ad 
+          <lb ed="#C" n="51"/>consequutionem istorum finium necessaria est 
+          da<lb ed="#C" n="52" break="no"/>tio elemos vne. iam ex vtraque istarum 
+          intentio<lb ed="#C" n="53" break="no"/>num elicit volitionem dandi elemosinam. 
+          <lb ed="#C" n="54"/>Queritur an talis volitio que fertur super 
+          ob<lb ed="#C" n="55" break="no"/>iectum debitum propter bonum finem &amp; etiam 
+          <lb ed="#C" n="56"/>propter malum / sit bona precise / vel mala 
+          prae<lb ed="#C" n="57" break="no"/>cise / vel bona &amp; mala simul? OQ sit bona 
+          pa<lb ed="#C" n="58" break="no"/>tet / quia elicitur conformiter ad verum 
+          dicta<lb ed="#C" n="59" break="no"/>men prudentiale scilicet ad istud danda est 
+          <lb ed="#C" n="60"/>elemosyna paupri propter deum: &amp; talis volitio 
+          <lb ed="#C" n="61"/>dandi est illi totaliter conformis. ergo illa 
+          voli<lb ed="#C" n="62" break="no"/>tio est bona moraliter. Quo sit mala patet / 
+          ex<lb ed="#C" n="63" break="no"/>secunda conclusione posita: quia cum intentio 
+          <lb ed="#C" n="64"/>est mala: semper electio est mala. An pro 
+          ma<lb ed="#C" n="65" break="no"/>lo actu det deus bona temporalia. videtur 
+          Au<lb ed="#C" n="66" break="no"/>gustinus dicere de Romanis quod habebant im 
+          <lb ed="#C" n="67"/>perium ex iustis actibus quos fecerunt obinanem 
+          <lb ed="#C" n="68"/>gloriam. v. de trini. ca. xii. &amp;. xv. Quantum ad 
+          <lb ed="#C" n="69"/>hoc monachus in secundo tenet quod idem actus 
+          <lb ed="#C" n="70"/>est bonus &amp; malus. Idem tenet Adam in 
+          fi<lb ed="#C" n="71" break="no"/>ne secundi. &amp; capit de volitione obstetricum 
+          <lb ed="#C" n="72"/>que erat volitio mentiendi &amp; saluandi 
+          he<lb ed="#C" n="73" break="no"/>breas. &amp; illa volitio erat equiualenter 
+          due<lb ed="#C" n="74" break="no"/>sicut actus siue volitio que est equiualenter 
+          <lb ed="#C" n="75"/>vsus &amp; fruitio. Gregorius in secundo 
+          distin<lb ed="#C" n="76" break="no"/>ctione. xx viii. hoc impugnat.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e192">
+          ¶ Sed 
+          quan<lb ed="#C" n="77" break="no"/>tum ad solutionem predictarum questionum / 
+          <lb ed="#C" n="78"/>ponam duas propositiones secundum quod 
+          mihi<lb ed="#C" n="79" break="no"/>videtur. Prima propositio. Nullus actus 
+          in<lb ed="#C" n="80" break="no"/>terior immediate liber simul est bonus &amp; 
+          ma<lb ed="#C" n="81" break="no"/>lus. probatur argumento Gregorii. bene 
+          se<lb ed="#C" n="82" break="no"/>quitur. iste actus est malus: ergo fit qualiter 
+          <lb ed="#C" n="83"/>fieri non debet. &amp; vltra fit qualiter fieri non 
+          <lb ed="#C" n="84"/>debet: ergo nullo modo est conformis dicta 
+          <lb ed="#C" n="85"/>mini recto: quia fieret taliter qualiter fieri 
+          de<lb ed="#C" n="86" break="no"/>bet. Vltra / nullo modo conformis 
+          dictamin<lb ed="#C" n="87" break="no"/>ni recto: ergo non est bonus. ecce praecipunm 
+          ar<lb ed="#C" n="88" break="no"/>gumentum qre.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e222">
+          ¶ Secunda propote. Probabile est 
+          <lb ed="#C" n="89"/>dicere: quod idem actus imperatus exterior simul 
+          <lb ed="#C" n="90"/>est bonus &amp; malus. Patet / possibile est quod 
+          <lb ed="#C" n="91"/>idem actus exterior imperetur a duabus 
+          vo<lb ed="#C" n="92" break="no"/>litionibus quarum vna sit bona / altera mala. 
+          <pb ed="#P" n="60"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>igitur. Patet primum. habeam duas intentio 
+          <lb ed="#C" n="2"/>nes: vnam in ordine ad deum quem constituo 
+          <lb ed="#C" n="3"/>pro fine vltimo habeam alteram respectu 
+          va<lb ed="#C" n="4" break="no"/>ne glorie non tanquam finis vltimi: sed vane glo 
+          <lb ed="#C" n="5"/>rie venialis tantum / illa duo simul stant: quia 
+          <lb ed="#C" n="6"/>veniale stat cum gratia. Tunc arguitur sic. vt 
+          <lb ed="#C" n="7"/>prius quia possum iudicare quod ad consequendum: 
+          <lb ed="#C" n="8"/>vtrumque istorum finium conueniens est datio 
+          elemo<lb ed="#C" n="9" break="no"/>syne: &amp; tunc possum elicere volitionem 
+          dan<lb ed="#C" n="10" break="no"/>di elemosynam propter deum summe dilectum. 
+          <lb ed="#C" n="11"/>Similiter elitio volitionem dandi propter 
+          va<lb ed="#C" n="12" break="no"/>nam gloriam. quelibet istarum volitionum im 
+          <lb ed="#C" n="13"/>perat illum actum exteriorem scilicet dationem 
+          <lb ed="#C" n="14"/>elemosine immo quelibet seorsum posita 
+          im<lb ed="#C" n="15" break="no"/>peraret illam: ideo est bona &amp; mala / cum im 
+          <lb ed="#C" n="16"/>peretur a bona &amp; mala volitione: quod erat 
+          pro<lb ed="#C" n="17" break="no"/>bandum.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e274">
+          ¶ Contra. ergo idem actus erit 
+          satis<lb ed="#C" n="18" break="no"/>factorius &amp; demeritorius pene. dicitur quod 
+          ve<lb ed="#C" n="19" break="no"/>rum est denoninatione extrinseca. ergo pro eo 
+          <lb ed="#C" n="20"/>dem actu beatificabitur &amp; punietur. non est 
+          <lb ed="#C" n="21"/>inconueniens: quando beatificabitur pro 
+          il<lb ed="#C" n="22" break="no"/>lo actu non immediate: sed mediante altero. 
+          <lb ed="#C" n="23"/>actu. Similiter punietur non mediate: sed 
+          im<lb ed="#C" n="24" break="no"/>mediate pro altero actu scilicet qui talem 
+          im<lb ed="#C" n="25" break="no"/>perabat. Ideo cum querebatur a principio. 
+          <lb ed="#C" n="26"/>vtrum ille actus qui simul est intensio 
+          boni<lb ed="#C" n="27" break="no"/>finis &amp; intensio mali medii sit simul bonus 
+          <lb ed="#C" n="28"/>&amp; malus. Dicitur quod est solum malus. &amp; ratio 
+          <lb ed="#C" n="29"/>est. nullo modo est conformis rationi recte. igitur 
+          <lb ed="#C" n="30"/>Patet de volitione furandi vt subueniatur 
+          <lb ed="#C" n="31"/>pauperi propter deum / talis est conformis dicta 
+          <lb ed="#C" n="32"/>mini falso siue erroneo: scilicet isti furandum 
+          <lb ed="#C" n="33"/>est vt subueniatur pauperi.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e311">
+          ¶ Ad secundum de 
+          du<lb ed="#C" n="34" break="no"/>plici intentione / vna mala / &amp; altera bona: &amp; 
+          <lb ed="#C" n="35"/>vnica electione. Dico quod talis electio est 
+          simplier<lb ed="#C" n="36" break="no"/>mala: &amp; nullomoo bona / vt est volitio dandi 
+          <lb ed="#C" n="37"/>elemosynam propter deum &amp; propter vanam gloriam 
+          <lb ed="#C" n="38"/>venialem. Contra / talis est conformis 
+          dictami<lb ed="#C" n="39" break="no"/>ni recto. Dico quod dupliciter intelligitur: quod 
+          vo<lb ed="#C" n="40" break="no"/>litio sit conformis dictamini recto. Vno 
+          mo<lb ed="#C" n="41" break="no"/>do quod per illam vellim taliter qualiter &amp; omimmo 
+          <lb ed="#C" n="42"/>de dictatum est per illud dictamenverum. Alio 
+          <lb ed="#C" n="43"/>modo quod per illam velim taliter qualiter &amp; 
+          <lb ed="#C" n="44"/>omnimode. &amp; solum dictatum est. tunc ad 
+          vo<lb ed="#C" n="45" break="no"/>litionem esse bonam non sufficitprimus 
+          mo<lb ed="#C" n="46" break="no"/>dus: quia in proposito non solum taliter quali 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ter &amp; omimmode est dictatum / elicitur. Ex quo 
+          se<lb ed="#C" n="48" break="no"/>quitur quod ad bonitatem volitionis non solum 
+          <lb ed="#C" n="49"/>sufficit positio omnium circunstantiarum 
+          requi<lb ed="#C" n="50" break="no"/>sitarum ad bonitatem actus / sed requiritur 
+          <lb ed="#C" n="51"/>quod non ponatur aliqua volitio deturpans / 
+          <lb ed="#C" n="52"/>modo in predicto casu ponitur alia 
+          circunstan<lb ed="#C" n="53" break="no"/>tia deturpans actum scilicet: quia datur etiam 
+          <lb ed="#C" n="54"/>propter vanam gloriam.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e361">
+          ¶ Resolutio igitur 
+          <lb ed="#C" n="55"/>est quod circunstantia finis requiritur ad bonita 
+          <lb ed="#C" n="56"/>tem operationis &amp; quod semper &amp; 
+          vniuersali<lb ed="#C" n="57" break="no"/>ter in onibus circunstantia mali finis reddit 
+          ele<lb ed="#C" n="58" break="no"/>ctionem ad illum finem malam. &amp; quod electio 
+          con<lb ed="#C" n="59" break="no"/>formiter elicita ad duos fines quorum vnus est 
+          <lb ed="#C" n="60"/>bonus / &amp; alter malus: est precise mala: quamuis 
+          <lb ed="#C" n="61"/>sit conformis dictamini recto sed non 
+          solum<lb ed="#C" n="62" break="no"/>&amp; hoc requiritur ad bonitatem actus.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e381">
+          ¶ 
+          Con<lb ed="#C" n="63" break="no"/>sequenter videnda sunt duo in hac materia 
+          <lb ed="#C" n="64"/>Primum / vtrum circunstantia male volitionis 
+          <lb ed="#C" n="65"/>diminuat bonitatem alterius bone volitio 
+          <lb ed="#C" n="66"/>nis que quidem bona volitio non respicit 
+          <lb ed="#C" n="67"/>primam tanquam referentem. Exemplum. Sortes 
+          <lb ed="#C" n="68"/>habet vnam malam volitionem puta appetitum 
+          <lb ed="#C" n="69"/>vane grlie: &amp; simfcum illa mala elicit vnam 
+          vir<lb ed="#C" n="70" break="no"/>tuosam: quam non refertur per illam malam: quia tunc non esset 
+          <lb ed="#C" n="71"/>virtuosa / puta elicit volitionem dandi 
+          elemo<lb ed="#C" n="72" break="no"/>synam propter deum quam nullomon refertur in obiectum 
+          <lb ed="#C" n="73"/>male volitionis scilicet vane glie. vtrum talis mala 
+          <lb ed="#C" n="74"/>volitio (quisnon deprauet secundam) adminus 
+          <lb ed="#C" n="75"/>diminuat bonitatem eius: hoc est: vtrum ratione 
+          ta<lb ed="#C" n="76" break="no"/>lis male volitionis ista bona volitio non stt 
+          <lb ed="#C" n="77"/>tam bona quam bona foret seclusa tali volitione 
+          <lb ed="#C" n="78"/>mala.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e418">
+          ¶ Alia difficultas: dictum est quod bonitas 
+          <lb ed="#C" n="79"/>intentionis non infert bonitatem electionis. 
+          Que<lb ed="#C" n="80" break="no"/>ritur quamuis electio sit mala: vtrum ad minus 
+          bo<lb ed="#C" n="81" break="no"/>nitas intensionis diminuat de malitia eius: ita 
+          <lb ed="#C" n="82"/>quod bonus finis sit circunstantia diininuens 
+          ma<lb ed="#C" n="83" break="no"/>litiam electionis: vt qua vult furari vt det 
+          paupeari<lb ed="#C" n="84" break="no"/>propter deum minus peccet quam qu vult furari sine 
+          <lb ed="#C" n="85"/>tali relatione.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e437">
+          ¶ Quantum ad primum ponitur talis 
+          <lb ed="#C" n="86"/>conclusio. Malitia volitionis siue intensionis 
+          <lb ed="#C" n="87"/>alicuius nullomon diminuit de bonitate ele 
+          <lb ed="#C" n="88"/>ctionis quam imptinenter se habet ad illam intentio 
+          <lb ed="#C" n="89"/>nem: cuius obiectum non refertur ad obiectum illius 
+          <lb ed="#C" n="90"/>intentionis. vt illa volitio dandi elemo synan 
+          <lb ed="#C" n="91"/>que ponitur simul cum appetitu vane glorie: 
+          <lb ed="#C" n="92"/>illa datio non refertur ad vanam giliam. talis est equam &amp; 
+          <pb ed="#P" n="61"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tam bona quam bona foret seclusa vana gloria. 
+          <lb ed="#C" n="2"/>Et ad hoc probandum possunt multe 
+          ratio<lb ed="#C" n="3" break="no"/>nes adduci / quarum vna apparentior est 
+          <lb ed="#C" n="4"/>hec. quia opposito dato puta quod illa 
+          voli<lb ed="#C" n="5" break="no"/>tio dandi elemosynam propter deum esset 
+          <lb ed="#C" n="6"/>minns mala propter assistentiam vane glorie 
+          se<lb ed="#C" n="7" break="no"/>quaretur quod ratione peccati venialis quis haberet 
+          <lb ed="#C" n="8"/>penam perpetuam: &amp; incomodum peropetuum. quod 
+          <lb ed="#C" n="9"/>est falsum. Patet antecedens / sortes in gratia 
+          <lb ed="#C" n="10"/>existens vult dare elemosynam paupri propter 
+          <lb ed="#C" n="11"/>deum. cum ista volitione habet appetitum 
+          va<lb ed="#C" n="12" break="no"/>ne glorie quam est solum veniale peccatum / si talis 
+          <lb ed="#C" n="13"/>volitio dandi elemosvynam sit minus bona quam 
+          <lb ed="#C" n="14"/>foret seduso tali appetitu vane glsie. ergo est 
+          <lb ed="#C" n="15"/>minus meritoria quam foret secluso tali appeti 
+          <lb ed="#C" n="16"/>tu. Tunc arguitur sic: iste actus est minus 
+          me<lb ed="#C" n="17" break="no"/>ritorius quam foret secluso illo veniali: ergo 
+          mi<lb ed="#C" n="18" break="no"/>nus de premio per aliquam latitudinem 
+          sibi<lb ed="#C" n="19" break="no"/>debetur quam deberetur secluso tali veniali. hec 
+          <lb ed="#C" n="20"/>consequentia est nota. tunc capio latitudinem 
+          <lb ed="#C" n="21"/>per quam minus de premio debetur: &amp; sit 
+          <lb ed="#C" n="22"/>vnius gradus. tunc propter illud veniale 
+          sor<lb ed="#C" n="23" break="no"/>tes isto gradu premii perpetuo priuabitur. 
+          <lb ed="#C" n="24"/>ergo propter veniale habebit perpetuum 
+          in<lb ed="#C" n="25" break="no"/>comodum &amp; perpetuam penam. Consequentia 
+          <lb ed="#C" n="26"/>est certa / &amp; anqes patet. secluso veniali &amp; nul 
+          <lb ed="#C" n="27"/>lo altero posito &amp; quocunque altero eodem 
+          <lb ed="#C" n="28"/>manente adequate &amp; inuariato sortes 
+          habe<lb ed="#C" n="29" break="no"/>ret istum gradum premii. &amp; propter 
+          positio<lb ed="#C" n="30" break="no"/>nem solam istius venialis talem gradum numquam 
+          <lb ed="#C" n="31"/>habebit. Igitur ratione venialis perpetuo 
+          pri<lb ed="#C" n="32" break="no"/>uabitur illo gradu &amp; tali commodo. Et 
+          ex<lb ed="#C" n="33" break="no"/>hoc sequeretur tale correlarium quod 
+          aliquisbea<lb ed="#C" n="34" break="no"/>tus haberet penam. Patet / omnis carentia 
+          alicu<lb ed="#C" n="35" break="no"/>ius boni proueniens ratione peccati quod alias 
+          <lb ed="#C" n="36"/>inesset si cale peccatum non infuisset est 
+          pe<lb ed="#C" n="37" break="no"/>na. sed carentia illius gradus est huismodi. 
+          <lb ed="#C" n="38"/>igitur. Dicitur notanter carentia pueniens 
+          <lb ed="#C" n="39"/>ratione peccati: nam si aliquis careat aliquo 
+          gra<lb ed="#C" n="40" break="no"/>dubeatitudinis non ratione peccati precedentis 
+          <lb ed="#C" n="41"/>non est illi pena. habetur ergo hec conclusio 
+          <lb ed="#C" n="42"/>probata / quod nunquam assistentia peccati venialis 
+          <lb ed="#C" n="43"/>diminuit volitionem alicuius boni 
+          positi<lb ed="#C" n="44" break="no"/>simul cum tali peccato assistente. quia tunc 
+          ra<lb ed="#C" n="45" break="no"/>tione peccati venialis aliquis perpetuo 
+          puni<lb ed="#C" n="46" break="no"/>retur. Contra hoc arguitur sic. si supradicta 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nunc essent vera eodem modo probarem quod 
+          re<lb ed="#C" n="48" break="no"/>latio quam refertur actus bonus qui alias esset 
+          bo<lb ed="#C" n="49" break="no"/>nus in finem venialem non impediret bonitatem 
+          <lb ed="#C" n="50"/>illius actus. hoc est sequae retur eodem modo quod 
+          <lb ed="#C" n="51"/>volitio quam volo dare elemosynam pauperi 
+          pro<lb ed="#C" n="52" break="no"/>pter deum &amp; vanam gloram venialem non 
+          impe<lb ed="#C" n="53" break="no"/>diretura bonitate propter hoc quod refertut in vanam 
+          <lb ed="#C" n="54"/>gsiam: quia ex opposito ratione peccati venia 
+          <lb ed="#C" n="55"/>lis habeo incommodum &amp; penam perpetuam. 
+          <lb ed="#C" n="56"/>Patet / si non referrem in vanam gloriam talis 
+          <lb ed="#C" n="57"/>actus esset meritorius: &amp; quia refero non est 
+          <lb ed="#C" n="58"/>meritorius: ergo propter hoc perpetuo 
+          priua<lb ed="#C" n="59" break="no"/>bor illo gradu glorie quod amitto ratione illius 
+          <lb ed="#C" n="60"/>peccati venialis. Adhoc argumentum negatur 
+          <lb ed="#C" n="61"/>consequetia. Et ad probationem cum dicitur talis actus 
+          <lb ed="#C" n="62"/>non est meritorius propter relationem 
+          ve<lb ed="#C" n="63" break="no"/>nialem &amp; seclusa foret meritorius: ergo. 
+          Di<lb ed="#C" n="64" break="no"/>co quod non est simile. quia talis actus habet etiam 
+          <lb ed="#C" n="65"/>illum finem scilicet vanam gloriam pro 
+          partia<lb ed="#C" n="66" break="no"/>li obiecto: &amp; si non referretur in illum finem non 
+          <lb ed="#C" n="67"/>esset idem actus quia variatur obiectum. 
+          <lb ed="#C" n="68"/>Sed in alio casu quamuis non ponatur vana glo 
+          <lb ed="#C" n="69"/>ria remanet eadem volitio. ideo non est simile. 
+          <lb ed="#C" n="70"/>TContra solutionem replicatur / actus 
+          medii<lb ed="#C" n="71" break="no"/>non habet necessario finem pro obiecto. 
+          sup<lb ed="#C" n="72" break="no"/>pono ergo opinionem Gregorii quod non 
+          con<lb ed="#C" n="73" break="no"/>tingat aliquo actu velle aliqud propter alid 
+          <lb ed="#C" n="74"/>nisi ad istum sensum quod volitio finis que est 
+          <lb ed="#C" n="75"/>intentio est causa volitionis medii que 
+          vo<lb ed="#C" n="76" break="no"/>catur electio tunc argumentum procedit / nam 
+          <lb ed="#C" n="77"/>volitio dandi elemo svnam que refertur ad 
+          <lb ed="#C" n="78"/>dilectionem dei &amp; appetitu vane glorie 
+          pri<lb ed="#C" n="79" break="no"/>uabitur aliquo certo gradu beatitudinis eter 
+          <lb ed="#C" n="80"/>ne solum propter peccatum veniale. Hoc 
+          ar<lb ed="#C" n="81" break="no"/>gumentum videtur difficile. propterea 
+          vi<lb ed="#C" n="82" break="no"/>detur concedendum quod idem actus possit 
+          si<lb ed="#C" n="83" break="no"/>mul esse bonus &amp; malus. vel dicendum est 
+          <lb ed="#C" n="84"/>quod nulla talis electio est meritoria de nouo: 
+          <lb ed="#C" n="85"/>vel demeritoria. &amp; hoc non potest dici / quia 
+          <lb ed="#C" n="86"/>sequeretur bene / electio causata virtualiter 
+          <lb ed="#C" n="87"/>a dilectione deiest meritoria magni 
+          premii<lb ed="#C" n="88" break="no"/>ergo eodem modo electio causata 
+          formali<lb ed="#C" n="89" break="no"/>ter a dilectione dei. &amp; hoc argumentum est 
+          <lb ed="#C" n="90"/>mihi difficilimum. T¶ Quantum ad 
+          secun<lb ed="#C" n="91" break="no"/>dam difficultatem qua querebatur. vtrum 
+          <lb ed="#C" n="92"/>qui vult furari vt det pauperi / minus pec¬ 
+          <pb ed="#P" n="62"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>cet quam qui furatur non habito respectu ad 
+          fi<lb ed="#C" n="2" break="no"/>nem bonum. Dicunt comniter docto. ponendo 
+          <lb ed="#C" n="3"/>conclusionem negatiuam: videlicet quod non 
+          dimi<lb ed="#C" n="4" break="no"/>nuitur malitia ratione illius relationis. 
+          Vn<lb ed="#C" n="5" break="no"/>de Aug. in Omelia. &amp; recitatur. xiiii. qu. v. 
+          <lb ed="#C" n="6"/>ca. forte in fine dicicur. Si torum tribuat 
+          pau<lb ed="#C" n="7" break="no"/>peribus quod abstulerat addit potius 
+          pec<lb ed="#C" n="8" break="no"/>catum quam minuat. Hanc conclusionem tenet 
+          mo<lb ed="#C" n="9" break="no"/>nachus. Ratio est (dicit operatio quam est mala quae 
+          <lb ed="#C" n="10"/>refertur in bonum finem si prpter hoc esset minus 
+          <lb ed="#C" n="11"/>mala quam si non referretur dummodo cetera 
+          ma<lb ed="#C" n="12" break="no"/>neant paria praeter relationem / &amp; non relatio 
+          <lb ed="#C" n="13"/>nem: sequeretur ex opposito quod aliqua 
+          re<lb ed="#C" n="14" break="no"/>latio in bonum finem totaliter diminueret 
+          <lb ed="#C" n="15"/>malitiam actus. vt si volitio qua volo 
+          furari<lb ed="#C" n="16" break="no"/>ad subueniendum pauperi esset minus mala 
+          <lb ed="#C" n="17"/>propter talem relationem: sequaeretur quod si referatur 
+          <lb ed="#C" n="18"/>in finem meliorem i  duplo / quadruplo / &amp; 
+          <lb ed="#C" n="19"/>sic in infinitum meliorem quod totaliter absorberetur 
+          <lb ed="#C" n="20"/>malitia illius actus. consequens est falsum / quia furari 
+          <lb ed="#C" n="21"/>nullo modo potest bene fieri. Dicerecur tamen 
+          <lb ed="#C" n="22"/>adhoc / non oportet quod finis in duplo melior/ 
+          <lb ed="#C" n="23"/>induplo de malitia tollat.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e715">
+          ¶ Alia ratio. 
+          si<lb ed="#C" n="24" break="no"/>talis volitio esset minus mala propter illam rela 
+          <lb ed="#C" n="25"/>tionem: sit vnus gradus malitie / &amp; quod talis 
+          <lb ed="#C" n="26"/>relatio absorbeat vnum gradum: tunc illa non 
+          <lb ed="#C" n="27"/>esset amuplius mala: ergo talis relatio 
+          totali<lb ed="#C" n="28" break="no"/>ter absorberet malitiam illius actus. Secundum 
+          <lb ed="#C" n="29"/>argumentum siue ratio ad probandum quod non 
+          <lb ed="#C" n="30"/>diminuitur malitia ratione illius relationis: 
+          <lb ed="#C" n="31"/>capio duos / sortem &amp; platonem: sortes vult 
+          fu<lb ed="#C" n="32" break="no"/>rari propter auariciam precise / plato propter 
+          <lb ed="#C" n="33"/>auriciam &amp; propter subuentionem 
+          proxi<lb ed="#C" n="34" break="no"/>mi: ita quod tantum fertur in auariciam / sicut 
+          sor<lb ed="#C" n="35" break="no"/>tes / quia tantum vult furari sicut sortes: tunc 
+          pla<lb ed="#C" n="36" break="no"/>to tantum peccat sicut sortes. Patet / nam 
+          seclu<lb ed="#C" n="37" break="no"/>sa tali relatione tantum peccaret sicut sortes: 
+          <lb ed="#C" n="38"/>sed ipsa posita non impedit quin tanumn peccet. quod 
+          <lb ed="#C" n="39"/>patet. Onis circunstantia faciens ad malitiam 
+          <lb ed="#C" n="40"/>actus sortis reperitur in actu platonis: nam ad 
+          <lb ed="#C" n="41"/>malitiam actus sortis ista duo reperiuntur 
+          scili<lb ed="#C" n="42" break="no"/>cet quod capit vel vult capere alienum &amp; propter 
+          <lb ed="#C" n="43"/>auariciam. &amp; talia duo reperiuntur in actu 
+          pla<lb ed="#C" n="44" break="no"/>tonis equaliter &amp; equae intensa sicut in sorte. 
+          <lb ed="#C" n="45"/>ergo illi duo actus sunt eque mali / &amp; vltra: 
+          <lb ed="#C" n="46"/>ergo relatio in bonum finem non diminuit de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>malitia actus mali.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e772">
+          ¶ Contra hoc arguitur 
+          <lb ed="#C" n="48"/>apparenter / gortes vxoratus si velit 
+          cogno<lb ed="#C" n="49" break="no"/>scere vxorem vt expleat libidinem: peccat 
+          ve<lb ed="#C" n="50" break="no"/>nialiter( secundum multos doctores vt secundum 
+          <lb ed="#C" n="51"/>Tho. &amp; is. Bonauen. licet Martinus &amp; 
+          mo<lb ed="#C" n="52" break="no"/>derniores teneant oppositum tamen si illam 
+          vo<lb ed="#C" n="53" break="no"/>litionem referret in bonum finem: scilicet in 
+          pro<lb ed="#C" n="54" break="no"/>creationem prolis nullo modo peccaret: ergo 
+          <lb ed="#C" n="55"/>relatio in bonum finem aliquando absorbet totam 
+          <lb ed="#C" n="56"/>malit iam actus: ergo aliquando diminuit.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e794">
+          ¶ Cum 
+          <lb ed="#C" n="57"/>sic arguitur si sortes velit cognoscere vxorem 
+          <lb ed="#C" n="58"/>&amp;c. hoc dato: &amp; tamen si velit illam 
+          cognosce<lb ed="#C" n="59" break="no"/>re propter prolem non peccat. Distinguo. vel 
+          <lb ed="#C" n="60"/>si cetera mane ant paria: vel si non maneant 
+          <lb ed="#C" n="61"/>paria verum est. Vnde si darentur duo apud istos 
+          <lb ed="#C" n="62"/>doc. dicentes quod cognoscens vxorem causa 
+          libi<lb ed="#C" n="63" break="no"/>dinis explende peccat venialiter: quorum vnus 
+          <lb ed="#C" n="64"/>precise vellet cognoscere suam causa 
+          delecta<lb ed="#C" n="65" break="no"/>tionis explende: &amp; alius propter prolem &amp; causa 
+          li<lb ed="#C" n="66" break="no"/>bidinis explende si tantum inordinate ferretur in 
+          <lb ed="#C" n="67"/>delectationem sicut alter / equaliter peccarent 
+          <lb ed="#C" n="68"/>ergo non est solum differntia in hoc / quod vna 
+          vo<lb ed="#C" n="69" break="no"/>litio refertur in bonum finem &amp; alia in malum. 
+        </p>
+        <p xml:id="ja4mor-x07568-d1e825">
+          <lb ed="#C" n="70"/>¶ Alia difficultas contra hanc propositionem. 
+          <lb ed="#C" n="71"/>capio sortem &amp; platonem / &amp; quod vterque pro hoc 
+          <lb ed="#C" n="72"/>tempore teneatur dare elemosynam pauperi propter 
+          <lb ed="#C" n="73"/>deum: &amp; sortes velit dare propter deum &amp; vanam 
+          <lb ed="#C" n="74"/>gloriam. &amp; plato solum propter vanam gloriam 
+          ve<lb ed="#C" n="75" break="no"/>nialem. illo casu sortes minus peccat quam plato: 
+          <lb ed="#C" n="76"/>&amp; non nisi quia refert in bonum finem &amp; plato non / 
+          <lb ed="#C" n="77"/>&amp; in istis non est differentia nisi quia sortes refert 
+          <lb ed="#C" n="78"/>in bonum finem: &amp; plato non / quamuis vterque in 
+          ma<lb ed="#C" n="79" break="no"/>lum referat. patet quod sorns minus peccet: &amp; 
+          pla<lb ed="#C" n="80" break="no"/>to plus. Nam volitio platonis est mala 
+          mor<lb ed="#C" n="81" break="no"/>talit: &amp; volitio sortis est solum venialice. quod 
+          pa<lb ed="#C" n="82" break="no"/>tet. volitioni platois deest vna circunstantiasilicet 
+          <lb ed="#C" n="83"/>vltimi finis quam protunc tenetur sibi dare sub 
+          pe<lb ed="#C" n="84" break="no"/>na pecati mortalis: ergo volitio platonis est 
+          <lb ed="#C" n="85"/>peccatum mortale. Secunda pars anentis patet sciliet quod 
+          vo<lb ed="#C" n="86" break="no"/>litio sortis non sit mortalis: quia non habet 
+          nisi<lb ed="#C" n="87" break="no"/>vnam circunstantiam malam quam est solum venialis: &amp; 
+          <lb ed="#C" n="88"/>non hent defectuncircunstantie bone ad quam 
+          tene<lb ed="#C" n="89" break="no"/>tur pro tunc sub pena peccati mortalis: ergo 
+          voli<lb ed="#C" n="90" break="no"/>tio sortis est duntaxat venialis: &amp; non mortal. 
+          <lb ed="#C" n="91"/>Distinguo quod sonrnius minus peccet quam plato. vel 
+          <lb ed="#C" n="92"/>transgressiue &amp; sic nego. nam in nullo istorum est 
+          <pb ed="#P" n="63"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>transgressio: nisi quia vterque equaliterappetit 
+          va<lb ed="#C" n="2" break="no"/>nam gloriam: &amp; vterque equaliter 
+          transgredi<lb ed="#C" n="3" break="no"/>tur. vel quod vna illarum sit peior omissiue: &amp; sic 
+          <lb ed="#C" n="4"/>transeat. Vnde relatio in finem bonum aliquando 
+          <lb ed="#C" n="5"/>facit quod actus non sit ita malus omissiue quam 
+          ma<lb ed="#C" n="6" break="no"/>lus foret sine tali relatione / puta quando agens 
+          <lb ed="#C" n="7"/>illuin actum tenetur in illum finem referre. 
+          Secunm<lb ed="#C" n="8" break="no"/>do dico. nunquam actus malus ex obiecto 
+          prin<lb ed="#C" n="9" break="no"/>cipali &amp; non ex obiecto finis est minus 
+          ma<lb ed="#C" n="10" break="no"/>lus cum relatione quam foret sine tali relatione: 
+          <lb ed="#C" n="11"/>quia malum obiectum nunquam debet esse volitum. 
+          <lb ed="#C" n="12"/>ideo non debet esse volitum propter quencun 
+          <lb ed="#C" n="13"/>que finem. sed quando obiectum volitionis non est 
+          <lb ed="#C" n="14"/>malum ex genere / sed solum ex circunstantia finis: 
+          <lb ed="#C" n="15"/>&amp; teneor referre: talis relatio facit quod actus 
+          <lb ed="#C" n="16"/>non sit ita malus omissiue vt dictum est. 
+        </p>
+        <p xml:id="ja4mor-x07568-d1e916">
+          <lb ed="#C" n="17"/>¶ Est alia opinio opposita quam tenent 
+          mul<lb ed="#C" n="18" break="no"/>ti doctores. vt Holcot.d iii. distin. primi: &amp; 
+          <lb ed="#C" n="19"/>eliphat. q. de libertate quod circunstantia 
+          boni<lb ed="#C" n="20" break="no"/>finis aliquantulum diminuit de malitia electio 
+          <lb ed="#C" n="21"/>nis. &amp; ista opinio fundatur in magistro 
+          sen<lb ed="#C" n="22" break="no"/>tentiarum dist. xl. secundi dicente / peior enim 
+          <lb ed="#C" n="23"/>est qui concupiscendo quam qui miserando furatur. 
+          <lb ed="#C" n="24"/>erat volitio furandi ex misericordia id est ex 
+          ap<lb ed="#C" n="25" break="no"/>petitu subueniendi pauperi est minus mala 
+          <lb ed="#C" n="26"/>quam si non referretur in illum finem scilicet in subuemn 
+          <lb ed="#C" n="27"/>tionem. Et huius opinionis videtur esse 
+          Au<lb ed="#C" n="28" break="no"/>gust. &amp; ponitur. xxii. qu. ii. vbi ponit octo 
+          <lb ed="#C" n="29"/>genera mendaciorum. Dicit quod peius est men 
+          <lb ed="#C" n="30"/>tiri libidine mentiendi quam recreationis causa / &amp; 
+          <lb ed="#C" n="31"/>peius recreationis causa quam ad saluandum 
+          bo<lb ed="#C" n="32" break="no"/>na temporalia proximi. &amp; adhuc peius ad 
+          saluan<lb ed="#C" n="33" break="no"/>dum temporalia proximi quam mentiri ad saluandum 
+          <lb ed="#C" n="34"/>vitam corporalem ipsius. &amp; per consequens 
+          rela<lb ed="#C" n="35" break="no"/>tio in bonum finem diminuit: &amp; in 
+          melio<lb ed="#C" n="36" break="no"/>rem adhuc magis diminuit: quia alias 
+          vlti<lb ed="#C" n="37" break="no"/>ma tria mendacia essent equalis grauitatis / 
+          <lb ed="#C" n="38"/>nisi propter hoc praecise quod vnum istorum refertur 
+          inbo<lb ed="#C" n="39" break="no"/>num finem aliud in meliorem / tertium adhuc in 
+          <lb ed="#C" n="40"/>meliorem. ideo dicit Aug. quod tertium est 
+          mi<lb ed="#C" n="41" break="no"/>nus malum: ergo relatio bona diminuit 
+          de<lb ed="#C" n="42" break="no"/>malitia electionis. Ideo est opinio August. 
+          <lb ed="#C" n="43"/>&amp; magistri quod relatio in bonum finem 
+          dimi<lb ed="#C" n="44" break="no"/>nuit: &amp; relatio in meliorem plus diminuit. 
+        </p>
+        <p xml:id="ja4mor-x07568-d1e980">
+          <lb ed="#C" n="45"/>¶ Et ad argumentum monachi / qui furatur 
+          <lb ed="#C" n="46"/>vt det paupi minus peccat: per hoc quod refert 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>inbonum finem: ergo circunstantia finis in 
+          in<lb ed="#C" n="48" break="no"/>finitum melioris totaliter absorbebit 
+          mali<lb ed="#C" n="49" break="no"/>tiam illius electionis. Nego consequentiam: 
+          <lb ed="#C" n="50"/>&amp; sicut dictum prius etiam ex opinione 
+          mo<lb ed="#C" n="51" break="no"/>nachi beneficium aggrauat peccatum: sed non 
+          <lb ed="#C" n="52"/>oportet quod infinite maius beneficium infinite 
+          <lb ed="#C" n="53"/>aggrauet. Eodem modo nego istam consequen 
+          <lb ed="#C" n="54"/>tiam / circunstantia boni finis aliquantulum 
+          di<lb ed="#C" n="55" break="no"/>minuit: ergo circunstantia finis in infiniium 
+          <lb ed="#C" n="56"/>melioris infinite diminuet de malitia: consequena 
+          <lb ed="#C" n="57"/>nihil penitus valet. Fortius argumentum 
+          <lb ed="#C" n="58"/>est. velle mentiri libidine mentiendi est peius 
+          <lb ed="#C" n="59"/>quam velle mentiri ad saluanda temporalia proximi: 
+          <lb ed="#C" n="60"/>&amp; hoc aliis partibus sumptis puta quod sit idem 
+          <lb ed="#C" n="61"/>genus mendacii: ergo est aliqua latitudo 
+          per<lb ed="#C" n="62" break="no"/>quam est minus malum / ponatur quod sit vnius 
+          <lb ed="#C" n="63"/>gradus. tunc arguitur sic: est possibile quod 
+          ali<lb ed="#C" n="64" break="no"/>quod mendacium sine relatione ad finem sit 
+          ma<lb ed="#C" n="65" break="no"/>litie vnius gradus propter paruum conatum 
+          <lb ed="#C" n="66"/>voluntatis: ergo si istud mendacium quod est 
+          <lb ed="#C" n="67"/>precise vnius gradus seclusa quacunque rela 
+          <lb ed="#C" n="68"/>tione boni finis referatur in bonum finem 
+          <lb ed="#C" n="69"/>qui potest diminuere totaliter illum gradum 
+          <lb ed="#C" n="70"/>absorbetur a sua malitia: ita quod nullo modo 
+          <lb ed="#C" n="71"/>erit malus. Conceditur quod est possibile quod sic 
+          <lb ed="#C" n="72"/>malum vt vnum: sed negatur consequenia: quia rela 
+          <lb ed="#C" n="73"/>tio in bonum finem de peccatis que sic se hbent 
+          <lb ed="#C" n="74"/>quod vnum est peius altero: plus diminuet 
+          de<lb ed="#C" n="75" break="no"/>peiori quam de minus malo: hoc est maiorem 
+          lati<lb ed="#C" n="76" break="no"/>tudinem malitie absorbebit quam de minus 
+          ma<lb ed="#C" n="77" break="no"/>lo: sed proporsitionabiliter tanume diminuet 
+          de<lb ed="#C" n="78" break="no"/>actu minus malo sicut de actu peiori. hoc est 
+          <lb ed="#C" n="79"/>si faciat quod actus peiorsit in duplo peius quam 
+          fo<lb ed="#C" n="80" break="no"/>ret sine relatione: tantum faciet de minus 
+          ma<lb ed="#C" n="81" break="no"/>lo. sed non oportet quod si auferat vnum 
+          gra<lb ed="#C" n="82" break="no"/>dum malitie de peiori quod auferat vnum de 
+          mi<lb ed="#C" n="83" break="no"/>nus malo: quia quod diminuit de vno peccato 
+          ali<lb ed="#C" n="84" break="no"/>quando est in infinitum peius illo quod diminuit 
+          <lb ed="#C" n="85"/>in altero: vt gradus qui diminuitur de 
+          mortali<lb ed="#C" n="86" break="no"/>est in infinitum peior quam quodiminuitur de 
+          veniali<lb ed="#C" n="87" break="no"/>vt relatio in ftnen dinnuit solum de veniali vnum 
+          <lb ed="#C" n="88"/>gradum malitie venialis: &amp; de mortali vnum 
+          <lb ed="#C" n="89"/>gradum malitie mortalis: sed malitia vnius 
+          <lb ed="#C" n="90"/>gradus mortalis est in infinitum peior quam 
+          mali<lb ed="#C" n="91" break="no"/>tia vnius gradus malitie venialis. Dico 
+          er<lb ed="#C" n="92" break="no"/>go quod relatio bona in eundem finem / maiorem quanti 
+          <pb ed="#P" n="64"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tatem de maiori peccato diminuit quam de 
+          mi<lb ed="#C" n="2" break="no"/>nus malo / veruntamen eque 
+          proportionabi<lb ed="#C" n="3" break="no"/>liter de vtroque. hocest si vni duplum 
+          alteri<lb ed="#C" n="4" break="no"/>etiam duplum. si triplum alteri triplum &amp; cetera. 
+          <lb ed="#C" n="5"/>qmuis duplum vnius excedat duplum alterius in 
+          <lb ed="#C" n="6"/>infinitum &amp;c. Aliud argumentum 
+          monachi<lb ed="#C" n="7" break="no"/>erat / sortes volens furari propter auariciam solum 
+          <lb ed="#C" n="8"/>&amp; plato propter auariciam &amp; vt subueniat 
+          <lb ed="#C" n="9"/>pauperi: plato tanme peccat sicut sortes. 
+          nega<lb ed="#C" n="10" break="no"/>tur. &amp; cum probatur / quia quicquid reperitur 
+          <lb ed="#C" n="11"/>in sorte faciens ad maliciam: scilicet 
+          cupidi<lb ed="#C" n="12" break="no"/>tas &amp; latio actus super obiectum de se malum 
+          <lb ed="#C" n="13"/>reperitur in platone. Dico quod verum est: sed 
+          <lb ed="#C" n="14"/>non quicquid reperitur in platone diminuens 
+          <lb ed="#C" n="15"/>reperitur in sorte: quia reperitur pietas 
+          dimi<lb ed="#C" n="16" break="no"/>nuens in platone &amp; non in sorte. Ideo 
+          opor<lb ed="#C" n="17" break="no"/>tet sic argumentari. quicquid reperitur in vno 
+          <lb ed="#C" n="18"/>diminuens vel aggrauans reporitur in alio: 
+          er<lb ed="#C" n="19" break="no"/>go equaliter peccant.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e1134">
+          ¶ Vtrum electio mora 
+          <lb ed="#C" n="20"/>lis quam refertur in finem malum venialem ex illa rela 
+          <lb ed="#C" n="21"/>tione moraliter vel venialiter 
+          aggrauetur<lb ed="#C" n="22" break="no"/>vt sortes vult occidere vel furari: illa electio 
+          <lb ed="#C" n="23"/>est moralis. sed vult occidere vel furari solum 
+          <lb ed="#C" n="24"/>propter vanam gloriam venialem: cum talis 
+          <lb ed="#C" n="25"/>electio sit peior propter maliciam finis: an sit 
+          <lb ed="#C" n="26"/>peior mortaliter vr venialiter? Arguitur quod 
+          <lb ed="#C" n="27"/>solum venialiter: quia circunstantia venialis 
+          <lb ed="#C" n="28"/>non potest magis aggrauare quam sit in se mala. 
+          <lb ed="#C" n="29"/>ergo. In opposi um. ergo si sit peior: est solum 
+          <lb ed="#C" n="30"/>peior mortaliter.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e1160">
+          ¶ Hanc difficultem tractat 
+          <lb ed="#C" n="31"/>Clim eton vltima questione sui libri dicens 
+          <lb ed="#C" n="32"/>quod illud peccatum est grauius mortaliter quam 
+          fo<lb ed="#C" n="33" break="no"/>ret sine tali relatione in illum finem. Patet / omnis 
+          <lb ed="#C" n="34"/>circunstantia mala volita aggrauat: &amp; istud 
+          <lb ed="#C" n="35"/>peccatum non est grauius venialiter / quia non est 
+          <lb ed="#C" n="36"/>peccatum veniale sed solum mortale: ergo istd 
+          <lb ed="#C" n="37"/>peccatum est grauius solum mortaliter. Ronnem 
+          <lb ed="#C" n="38"/>adducit / aliquando bonum puta gratia aggrauat 
+          <lb ed="#C" n="39"/>mortaliter. ergo veniale potest aggrauatur 
+          mor<lb ed="#C" n="40" break="no"/>taliter. Similiter qu mentitur nocedo vni: vt 
+          <lb ed="#C" n="41"/>prosit alteri propter circunstantiam mortalem / illud 
+          <lb ed="#C" n="42"/>est mortale: quia vnica circunstia mortalis 
+          suffi<lb ed="#C" n="43" break="no"/>cit facere mortale: quamuis sint alie circunstantie 
+          <lb ed="#C" n="44"/>vaniales.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e1193">
+          ¶ Resolutio ergo huius doc. est quod 
+          <lb ed="#C" n="45"/>electio mali obiecti moralis quod quodem obiectum 
+          <lb ed="#C" n="46"/>malum refertur in finem venialem: ex tali relatio¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ne aggrauatur illa electio mortaliter.
+        </p>
+        <p xml:id="ja4mor-x07568-d1e1204">
+          ¶ 
+          Ar<lb ed="#C" n="48" break="no"/>guitur sic. &amp; a proparenter / capio volitionem quam 
+          <lb ed="#C" n="49"/>volo furari vt consequi possim vanam gloriam. 
+          <lb ed="#C" n="50"/>talis volitio equiualet duabus scilicet velle fura 
+          <lb ed="#C" n="51"/>ri &amp; velle consequi vanam gloriam. &amp; non habet 
+          ma<lb ed="#C" n="52" break="no"/>litiam praeterquam illas quam reperiuntur in istis duabus 
+          <lb ed="#C" n="53"/>vt ille qui vult furari vt adulteretur talis 
+          voli<lb ed="#C" n="54" break="no"/>tio non habet in se malitiam: nisi illam quam 
+          due<lb ed="#C" n="55" break="no"/>volitiones quibus illa equalet seorsum 
+          habe<lb ed="#C" n="56" break="no"/>rent. sed in istis duabus volitionibus 
+          seor<lb ed="#C" n="57" break="no"/>sum captis: scilicet velle furari &amp; volitione 
+          <lb ed="#C" n="58"/>vane glorie venialis / repaoritur praecise vna 
+          mor<lb ed="#C" n="59" break="no"/>talis / &amp; alia venialis: ergo volitio 
+          furandi<lb ed="#C" n="60" break="no"/>propter vanam gloriam venialem: praeter malitiam quam 
+          <lb ed="#C" n="61"/>prouenit ex obiecto non habet nisi malitiam 
+          <lb ed="#C" n="62"/>venialem. Ideo propter hoc apparet michi satis 
+          <lb ed="#C" n="63"/>probabile quod idem peccatum potest esse &amp; 
+          mor<lb ed="#C" n="64" break="no"/>tale / &amp; veniale. nam ratione eiusdem actus quo 
+          fer<lb ed="#C" n="65" break="no"/>tur super duo obiecta / possunt contrahi duo 
+          <lb ed="#C" n="66"/>reatus vnus ad penam eternam alius ad 
+          ten<lb ed="#C" n="67" break="no"/>poralem. TContra / perpetuo punietur pro 
+          <lb ed="#C" n="68"/>peccato veniali. anes patet: quia pena maxina 
+          <lb ed="#C" n="69"/>in inferno est nolitio illius quod fecit: ergo 
+          <lb ed="#C" n="70"/>perpetuo nult se furatum fuisse propter vanam 
+          <lb ed="#C" n="71"/>gloriam. Hoc argumentum mouebat in 
+          con<lb ed="#C" n="72" break="no"/>trarium. mitius est tamen dicere quod solum 
+          tempora<lb ed="#C" n="73" break="no"/>liter punietur pro illo actu inquantum venialis. l 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

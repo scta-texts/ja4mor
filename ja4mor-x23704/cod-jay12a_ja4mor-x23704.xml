@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 3</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 3</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="132"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x23704"><!-- moralia-t3c3 -->
+        <head xml:id="ja4mor-x23704-Hd1e101">Caput 3</head>
+        <head xml:id="ja4mor-x23704-Hd1e103" type="question-title">De actuali prudentia an requiratur ad quamlibet operationem studiosam
+   </head>
+        <p xml:id="ja4mor-x23704-d1e106">
+          <lb ed="#C" n="91"/>¶ De actuali prudentia an requiratur ad 
+          quan<lb ed="#C" n="92" break="no"/>libet operationem studiosam. Cap. III
+        </p>
+        <p xml:id="ja4mor-x23704-d1e113">
+          <pb ed="#P" n="133"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>COnsequenter videndum est. vtrum 
+          <lb ed="#C" n="2"/>ad quamlibet operationem 
+          virtu<lb ed="#C" n="3" break="no"/>tis necessario requiratur actus 
+          pru<lb ed="#C" n="4" break="no"/>dentialis puta aliquod iudicium 
+          <lb ed="#C" n="5"/>quo iudicetur hoc esse faciendum vel non 
+          fa<lb ed="#C" n="6" break="no"/>ciendum / prosequendum vel fugiendum. 
+          <lb ed="#C" n="7"/>Et arguitur quod sic. duplici auctoritate Arist. 
+          <lb ed="#C" n="8"/>Dicit enim in secundo ethi. diffiniens 
+          virtu<lb ed="#C" n="9" break="no"/>tem quod est habitus electiuus in mediocritate 
+          <lb ed="#C" n="10"/>consistens determinata ratione. ergo videtur 
+          <lb ed="#C" n="11"/>ex hoc quod antequam actus aliquis sit virtuosus 
+          re<lb ed="#C" n="12" break="no"/>quiritur quod obiectum illius sit medium 
+          secun<lb ed="#C" n="13" break="no"/>dum determinationem rationis / &amp; hoc 
+          ni<lb ed="#C" n="14" break="no"/>hil aliud est quam esse dictatum a recta ratione. 
+          <lb ed="#C" n="15"/>ergo ad operationem virtutis necessario 
+          re<lb ed="#C" n="16" break="no"/>quritur actus prudentialis. Insuper dicit Arist. 
+          <lb ed="#C" n="17"/>quod ad bene operandum tria requiruntur. 
+          Pri<lb ed="#C" n="18" break="no"/>mo quod talis operatio fiat ex electione id est 
+          scien<lb ed="#C" n="19" break="no"/>ter / hoc est cum iudicio prudentiali. Occham 
+          <lb ed="#C" n="20"/>in tertio questione. xiii. pro ista questione 
+          <lb ed="#C" n="21"/>ponit aliquas propositiones. Prima. Ad 
+          ac<lb ed="#C" n="22" break="no"/>tum virtutis non sufficit conformitas ad 
+          pru<lb ed="#C" n="23" break="no"/>dentiam aptitudinalem (&amp; capitur semper 
+          <lb ed="#C" n="24"/>prudentia pro actu) hoc est non sufficit quod 
+          ac<lb ed="#C" n="25" break="no"/>tus sit aptus natus esse conformis actuali 
+          pru<lb ed="#C" n="26" break="no"/>dentie. patet / quia opposito dato sequitur 
+          <lb ed="#C" n="27"/>quod actus elicitus contra conscientiam erronean 
+          <lb ed="#C" n="28"/>esset actus virtutis. consequens est falsum 
+          in<lb ed="#C" n="29" break="no"/>mo quilibet talis est vitiosus / ergo &amp; 
+          ante<lb ed="#C" n="30" break="no"/>cedens. patet consequentia. ille actus elicitus 
+          <lb ed="#C" n="31"/>contra dictamen erroneum est aptus natus 
+          <lb ed="#C" n="32"/>esse conformis dictamini recto. sed talis non 
+          <lb ed="#C" n="33"/>est virtuosus. igitur ad actum virtutis non 
+          <lb ed="#C" n="34"/>sufficit illa aptitudo ad actualem prudentiam. 
+          <lb ed="#C" n="35"/>Dices quod sufficit illa aptitudo ad dictamem 
+          ac<lb ed="#C" n="36" break="no"/>tuale rectum secluso errore opposito illi 
+          di<lb ed="#C" n="37" break="no"/>ctam ini recto quod est aptum natum actum 
+          <lb ed="#C" n="38"/>conformare. Contra / non est eadem 
+          aptitu<lb ed="#C" n="39" break="no"/>do quando est error &amp; quando non est. &amp; 
+          <lb ed="#C" n="40"/>istud argumentum non est multum efficax 
+          <lb ed="#C" n="41"/>quia diceret aliquis quod sufficit aptitudo 
+          seclu<lb ed="#C" n="42" break="no"/>so errore: vt quandocunque quis amat deum quam 
+          <lb ed="#C" n="43"/>uis non dictet actualiter esse amandum deum 
+          <lb ed="#C" n="44"/>dum tamen non dictet non esse amandum: 
+          <lb ed="#C" n="45"/>esset difficile impugnare. Secunda 
+          proposi<lb ed="#C" n="46" break="no"/>tio. Non sufficit conformitas ad prudentiam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>habitualem. patet / nullus habitus inclinat 
+          <lb ed="#C" n="48"/>ad actum alterius habitus nisi mediante 
+          ac<lb ed="#C" n="49" break="no"/>tu proprio. ergo habitualis prudentia 
+          nun<lb ed="#C" n="50" break="no"/>quam inclinat aut nun quam dirigit actum alterius 
+          ha<lb ed="#C" n="51" break="no"/>bitus: nisi mediante actu proprio sicut 
+          ha<lb ed="#C" n="52" break="no"/>bitus principiorum / certum est enim quod 
+          nun<lb ed="#C" n="53" break="no"/>quam inclinat ad actum conclusionis nisi 
+          median<lb ed="#C" n="54" break="no"/>tibus actibus principiorum circa principia 
+          <lb ed="#C" n="55"/>ita nunquam habitualis prudentia inclinat ad 
+          ac<lb ed="#C" n="56" break="no"/>tum affectionisnisi mediante actu suo. &amp; istud 
+          <lb ed="#C" n="57"/>argumentum est contra Gregorium quod non 
+          <lb ed="#C" n="58"/>sufficit relatio habitualis in vltimum finem 
+          <lb ed="#C" n="59"/>ad hoc quod actus sit bonus. eo dem modo quod 
+          <lb ed="#C" n="60"/>non sufficit habitualis prudentia Tertia 
+          pro<lb ed="#C" n="61" break="no"/>positio. antequam actus virtutis sit bonus 
+          requri<lb ed="#C" n="62" break="no"/>tur in intellectu actualis prudentia. Vnde num 
+          <lb ed="#C" n="63"/>quam actus voluntatis est bonus quin actu sit 
+          iu<lb ed="#C" n="64" break="no"/>dicium actuale in intellectu dictans hoc esse 
+          <lb ed="#C" n="65"/>faciendum vel non faciendum / fugiendum 
+          <lb ed="#C" n="66"/>vel prosequendum. &amp; ist a propositio satis 
+          <lb ed="#C" n="67"/>patet ex auctoritatibus preallegatis ex Ari. 
+          <lb ed="#C" n="68"/>in principio huius questionis. Diceret 
+          ali<lb ed="#C" n="69" break="no"/>quis. dicis quod antequam actus voluntatis sit 
+          bo<lb ed="#C" n="70" break="no"/>nus requiritur dictamen prudentiale actua 
+          <lb ed="#C" n="71"/>le in intellectu. Queritur tunc vtrum ad 
+          ac<lb ed="#C" n="72" break="no"/>tum esse bonum requiratur tale iudicium 
+          cer<lb ed="#C" n="73" break="no"/>tum vel sufficiat iudicium opinatiuum. Et 
+          <lb ed="#C" n="74"/>apparet quod non fufficiat opinatiuum. quia 
+          <lb ed="#C" n="75"/>bene sequitur / est iudicium opinatiuum. 
+          er<lb ed="#C" n="76" break="no"/>go est formido de opposito. sed facere 
+          con<lb ed="#C" n="77" break="no"/>tra talem formidinem videtur malum: quia 
+          <lb ed="#C" n="78"/>esset se exponere periculo peccandi. ergo num 
+          <lb ed="#C" n="79"/>quam actus elicitus conformiter ad opinionem 
+          <lb ed="#C" n="80"/>erit bonus. Vnde videtur mihi dicendum 
+          <lb ed="#C" n="81"/>quod potest esse assensus opinatiuus qui non est 
+          <lb ed="#C" n="82"/>sufficiens ad bonitatem actus sibi conformis 
+          <lb ed="#C" n="83"/>patet / potest esse assensus ita opinatiuus quod 
+          <lb ed="#C" n="84"/>plus est de formidine: vel ad minus tantum 
+          <lb ed="#C" n="85"/>quod hoc sit faciendum &amp; bonum quantum est 
+          de<lb ed="#C" n="86" break="no"/>assensu quod tale sit bonum / quo casuapparet 
+          <lb ed="#C" n="87"/>quod talis actus non sit bonus: verumtamen 
+          si<lb ed="#C" n="88" break="no"/>esset multum de assensu &amp; parum de 
+          formi<lb ed="#C" n="89" break="no"/>dine sicut sunt aliqui( vt dicit Arist. qu plus 
+          <lb ed="#C" n="90"/>essentiunt suis opinionibus quam alii suis 
+          con<lb ed="#C" n="91" break="no"/>clusionibus credo quod tunc esset sufficiens ad 
+          <lb ed="#C" n="92"/>regulandum operationem moraliter bonan
+          <pb ed="#P" n="134"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>in voluntate. TPerillud bene soluitur de 
+          pri<lb ed="#C" n="2" break="no"/>mo actu fidei secundum Gregorium quia per 
+          <lb ed="#C" n="3"/>talem actum potest regulari imperium 
+          vo<lb ed="#C" n="4" break="no"/>luntatis imperantis primum actum fidei. Sed 
+          <lb ed="#C" n="5"/>contra sequitur quod aliquis actus opinatiuus 
+          <lb ed="#C" n="6"/>esset de fide / quia essemus obligati ad talem 
+          <lb ed="#C" n="7"/>actum opinatiuum &amp; per consequens 
+          esse<lb ed="#C" n="8" break="no"/>mus obligati ad opinandum in fide / dico quod 
+          <lb ed="#C" n="9"/>non sequitur ad talem assensum teneor: ergo 
+          <lb ed="#C" n="10"/>est de fide: patet instantia de hac propositione 
+          <lb ed="#C" n="11"/>habebo beatitudinem cuius oppositum 
+          re<lb ed="#C" n="12" break="no"/>pugnat spei actui ad quem teneor. 
+        </p>
+        <p xml:id="ja4mor-x23704-d1e352">
+          ¶ Alia 
+          <lb ed="#C" n="13"/>difficultas. dictum est quod semper ad hoc quod 
+          ac<lb ed="#C" n="14" break="no"/>tus sit bonus requiritur aliquis assensus in in 
+          <lb ed="#C" n="15"/>tellectu. ergo ex hoc infero / quod antequam habea 
+          <lb ed="#C" n="16"/>tur aliquis actus bonus in voluntate 
+          neces<lb ed="#C" n="17" break="no"/>sario precedunt aliqui actus in voluntate quo 
+          <lb ed="#C" n="18"/>non sunt boni. patet consequentia / implicat 
+          <lb ed="#C" n="19"/>quod in intellectu sit aliquod iudicium quin sit 
+          <lb ed="#C" n="20"/>aliquis actus in voluntate preuius. vnde 
+          ha<lb ed="#C" n="21" break="no"/>bitis notitiis extremorum est adhuc liberum 
+          <lb ed="#C" n="22"/>componere. Ideo dicit sanctus Thomas / quod 
+          <lb ed="#C" n="23"/>qmuis assensus euidens non sit bonus aut 
+          ma<lb ed="#C" n="24" break="no"/>lus: ipsa tamen consideratio preuia 
+          requisi<lb ed="#C" n="25" break="no"/>ta est bona vel mala. ergo non potest 
+          habe<lb ed="#C" n="26" break="no"/>ri iudicium quin sit aliquis actus 
+          volunta<lb ed="#C" n="27" break="no"/>tis preuius: sed non est possibile quod talis 
+          secun<lb ed="#C" n="28" break="no"/>dum hanc opinionem sit bonus / quia si est 
+          <lb ed="#C" n="29"/>preuius &amp; precedens omne iudicium non 
+          re<lb ed="#C" n="30" break="no"/>gulatur iudicio prudentiali actuali. iddo 
+          opor<lb ed="#C" n="31" break="no"/>tet de necessitate quod ante omnem actum 
+          bo<lb ed="#C" n="32" break="no"/>num precedat actus voluntatis non bonus 
+          <lb ed="#C" n="33"/>&amp; hoc conceditur. &amp; talis actus si sit 
+          indeli<lb ed="#C" n="34" break="no"/>beratus / nec est bonus nec malus. Et si tene 
+          <lb ed="#C" n="35"/>atur / quod ad puram deliberationem sufficit sim 
+          <lb ed="#C" n="36"/>plex a prprehensio vt tenet Scotus / talis est in 
+          <lb ed="#C" n="37"/>differens quia non habet omnes 
+          circunstan<lb ed="#C" n="38" break="no"/>tias requisitas ad bonum actum. Contra / 
+          ex<lb ed="#C" n="39" break="no"/>hoc modo dicendi sequitur quod rusticus raro 
+          <lb ed="#C" n="40"/>bene ageret. Patet / quia raro format talia 
+          <lb ed="#C" n="41"/>iudicia. Dico quod immo frequenter iudicat. 
+          <lb ed="#C" n="42"/>nam viso paupere iudicat quod est ei danda ele 
+          <lb ed="#C" n="43"/>mosyna. TOptima est hec difficultas &amp; 
+          vi<lb ed="#C" n="44" break="no"/>detur quod obligemur ad actum indifferentem 
+          <lb ed="#C" n="45"/>quia obligamur ad actum prudentialem 
+          se<lb ed="#C" n="46" break="no"/>cundum Gregorium argumentum esset ma¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ioris ponderis nisi dicat quod simplex 
+          appre<lb ed="#C" n="48" break="no"/>hensio lufficit ad bene agendum. T
+        </p>
+        <p xml:id="ja4mor-x23704-d1e436">
+          ¶ Alia 
+          <lb ed="#C" n="49"/>difficultas. dic vm csi quod sufficit 
+          conformi<lb ed="#C" n="50" break="no"/>tas ad iudicium practicum verum ectuale ad hoc 
+          <lb ed="#C" n="51"/>quod actus sit bonus.
+        </p>
+        <p xml:id="ja4mor-x23704-d1e445">
+          ¶ Iam queritur. vtrum hoc 
+          <lb ed="#C" n="52"/>sufficiat quod in intellectu sit tale iudicium &amp; 
+          <lb ed="#C" n="53"/>quod in voluntate sit actus conformis illi 
+          iudi<lb ed="#C" n="54" break="no"/>cio siue secundum quod illud iudicium dictat 
+          <lb ed="#C" n="55"/>ita quod sufficiat assist entia illius iudicii / vel 
+          re<lb ed="#C" n="56" break="no"/>quiratur quod tale iudicium sit partiale obiectum 
+          il<lb ed="#C" n="57" break="no"/>lius adtus concurrens ad illum actum 
+          partia<lb ed="#C" n="58" break="no"/>liter producendum. Hoc iam determinatum 
+          <lb ed="#C" n="59"/>est vbi quesitum fuit an ad actum bonum 
+          mo<lb ed="#C" n="60" break="no"/>raliter re quiratur quod talis actus habeat dicta 
+          <lb ed="#C" n="61"/>men prudentiale pro obiecto. Dicit occhanm 
+          <lb ed="#C" n="62"/>quod requiritur quod sit efficientia / immo dicit quod 
+          <lb ed="#C" n="63"/>sit obiectum partiale actus / ita quod sicut non 
+          <lb ed="#C" n="64"/>sufficit facere ignoranter / sed requiritur quod 
+          <lb ed="#C" n="65"/>fiat ex ignorantia ad hoc quod actus excusetur 
+          <lb ed="#C" n="66"/>pari forma vt operatio sit bona non sufficit 
+          <lb ed="#C" n="67"/>quod fiat scienter ab operante / sed requiritur quod 
+          <lb ed="#C" n="68"/>scienter &amp; ex scientia / ideo non sufficit 
+          assi<lb ed="#C" n="69" break="no"/>stentia circunstantiarum. Scotus vero dicit 
+          <lb ed="#C" n="70"/>quod sufficit assistentia illius prudentie actualis 
+          <lb ed="#C" n="71"/>quod credo probabilius. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

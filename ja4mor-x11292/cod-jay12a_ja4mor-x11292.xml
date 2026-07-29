@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 18</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 18</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="76"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x11292"><!-- moralia-t1c18 -->
+        <head xml:id="ja4mor-x11292-Hd1e101">Caput 18</head>
+        <head xml:id="ja4mor-x11292-Hd1e103" type="question-title">De corruptione habitus</head>
+        <p xml:id="ja4mor-x11292-d1e106">
+          <lb ed="#C" n="51"/>¶ De corruptione habitus. Ca.  XVIII 
+        </p>
+        <p xml:id="ja4mor-x11292-d1e111">
+          <lb ed="#C" n="52"/>DIctum est quod non semper quilibet 
+          <lb ed="#C" n="53"/>actus producit aliquid de habitu: 
+          <lb ed="#C" n="54"/>quando est in subiecto resistentia 
+          <lb ed="#C" n="55"/>habitus contrarii. Secundo dictum 
+          <lb ed="#C" n="56"/>est: quando in subiecto non est habitus 
+          con<lb ed="#C" n="57" break="no"/>trarius: quilibet actus est sufficiens ad 
+          produ<lb ed="#C" n="58" break="no"/>cendum aliquid eiusdem speciei cum 
+          habi<lb ed="#C" n="59" break="no"/>tu. Vnde si magnus actus sufficiat produce 
+          <lb ed="#C" n="60"/>re actum intensum quilibet eiusdem 
+          speciei<lb ed="#C" n="61" break="no"/>differens solum penes intensum &amp; remissum 
+          <lb ed="#C" n="62"/>ab illo / propter remissionem erit sufficiens 
+          <lb ed="#C" n="63"/>producere habitum licet remissum. Nunc 
+          ve<lb ed="#C" n="64" break="no"/>ro agendum est de corruptione habitus. 
+          <lb ed="#C" n="65"/>Vtrum videlicet corrumpatur habitus 
+          so<lb ed="#C" n="66" break="no"/>lnm per actus contrarios actibus ad quos 
+          in<lb ed="#C" n="67" break="no"/>clinat. Arguitur quod non / quia si sic. apud 
+          po<lb ed="#C" n="68" break="no"/>nentes habitum circa prima principia per 
+          se<lb ed="#C" n="69" break="no"/>nota / ille habitus esset incorruptibilis: quia 
+          <lb ed="#C" n="70"/>non potest haberi actus contrarius: hoc est 
+          <lb ed="#C" n="71"/>dissensus circa prima principia vel assensus 
+          <lb ed="#C" n="72"/>contradictorius.
+        </p>
+        <p xml:id="ja4mor-x11292-d1e159">
+          ¶ Similiter habitus 
+          geni<lb ed="#C" n="73" break="no"/>tus ex actibus quibus appetimus beatitudi 
+          <lb ed="#C" n="74"/>nem / non est corruptibilis: quia non potest 
+          <lb ed="#C" n="75"/>haberi actus contrarius: cum nemo potest 
+          nol<lb ed="#C" n="76" break="no"/>le beatitudinem vel velle miseriam. ergo 
+          il<lb ed="#C" n="77" break="no"/>le habitus esset incorruptibilis.
+        </p>
+        <p xml:id="ja4mor-x11292-d1e173">
+          ¶ Preterea 
+          <lb ed="#C" n="78"/>aliqui habitus corrumpuntur per solam 
+          cessa<lb ed="#C" n="79" break="no"/>tionem sine positione actuum contrariorum. Patet 
+          <lb ed="#C" n="80"/>experientia docet si aliquis alicuius 
+          conclusio<lb ed="#C" n="81" break="no"/>nis habitum ex multis actibus acquisiuerit / 
+          si<lb ed="#C" n="82" break="no"/>longo tempore perseueret sine actu ad quem 
+          <lb ed="#C" n="83"/>inclinat talis habitus illius obliuiscetur. 
+          er<lb ed="#C" n="84" break="no"/>go erit corruptus: &amp; non per contrarios 
+          a<lb ed="#C" n="85" break="no"/>ctus: ergo corrumpitur habitus per cessationem 
+          <lb ed="#C" n="86"/>ab actu / &amp; non solum per actus contrarios. 
+        </p>
+        <p xml:id="ja4mor-x11292-d1e195">
+          <lb ed="#C" n="87"/>¶ In oppositum arguitur. habitus remanet 
+          si<lb ed="#C" n="88" break="no"/>ne actu ad quem inclinat etiam in esse intenso 
+          per<lb ed="#C" n="89" break="no"/>aliquod tempus. ergo si non superueniat 
+          <lb ed="#C" n="90"/>aliacausa quam cessatio ab actu: talis habitus 
+          ma<lb ed="#C" n="91" break="no"/>nebit in perpetuum. Patet. iste habitus in 
+          <lb ed="#C" n="92"/>isto tempore non diminuitur. ergo iste 
+          <pb ed="#P" n="77"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>habitus in isto tempore habet omnes 
+          cau<lb ed="#C" n="2" break="no"/>sas conseruantes / &amp; non deficit aliqua 
+          requi<lb ed="#C" n="3" break="no"/>sita ad conseruationem: sed in quocumque 
+          ma<lb ed="#C" n="4" break="no"/>gno tempore cessetur dummodo non 
+          pona<lb ed="#C" n="5" break="no"/>tur actus contrarius remanent eedem cause 
+          <lb ed="#C" n="6"/>conseruantes. ergo si habitus corrumpatur 
+          <lb ed="#C" n="7"/>solum corrum pitur per contrarios actus. 
+        </p>
+        <p xml:id="ja4mor-x11292-d1e230">
+          <lb ed="#C" n="8"/>¶ Pro solutione notandum in communi 
+          phi<lb ed="#C" n="9" break="no"/>losophia quod aliquem effectum corrumpi non 
+          <lb ed="#C" n="10"/>contingit nisi tripliciter. &amp; adhuc duo illo 
+          <lb ed="#C" n="11"/>rum modorum corruptibilitatis sunt per 
+          ac<lb ed="#C" n="12" break="no"/>cidens: &amp; alius est per se. Primo 
+          corrumpi<lb ed="#C" n="13" break="no"/>tur aliquis effectus per corruptionem subie 
+          <lb ed="#C" n="14"/>cti: &amp; isto modo corrumpuntur sensationes 
+          <lb ed="#C" n="15"/>existentes in brutis que sunt immediate in 
+          ani<lb ed="#C" n="16" break="no"/>ma sensitiua que post mortem bruti nullo 
+          <lb ed="#C" n="17"/>modo remanent: imo omnino corrumpuntur 
+          <lb ed="#C" n="18"/>talis corruptio sensationum est per corrupto 
+          <lb ed="#C" n="19"/>nem subiecti: &amp; per accidens. Secundo modo 
+          <lb ed="#C" n="20"/>corrumpitur accidens per accidens non per 
+          <lb ed="#C" n="21"/>causam contrariam: sed solum per defectum 
+          <lb ed="#C" n="22"/>cause conseruantis: vt per absentiam 
+          corpo<lb ed="#C" n="23" break="no"/>ris luminosi corrumpitur lumem. Similiter 
+          no<lb ed="#C" n="24" break="no"/>ticia intuitiua corrumpitur per accidens 
+          scili<lb ed="#C" n="25" break="no"/>cet per absentiam obiecti. Alio modo 
+          corrun<lb ed="#C" n="26" break="no"/>pitur effectus per se: scilicet ad positionem 
+          cau<lb ed="#C" n="27" break="no"/>se contrarie &amp; hoc virtualiter vel formaliter 
+          <lb ed="#C" n="28"/>Virtualiter videlicet quando potest 
+          produ<lb ed="#C" n="29" break="no"/>cere effectum contrarium. Vnde actus 
+          tem<lb ed="#C" n="30" break="no"/>perantie non est contrarius formaliter 
+          habi<lb ed="#C" n="31" break="no"/>tui intemperantie: quia se compatiuntur in eo 
+          <lb ed="#C" n="32"/>dem subiecto / sed solum virtualiter: sicut aqua 
+          <lb ed="#C" n="33"/>contrariatur virtualiter caliditati: quia 
+          po<lb ed="#C" n="34" break="no"/>test producere frigiditatem quam contrariatur cali 
+          <lb ed="#C" n="35"/>ditati.
+        </p>
+        <p xml:id="ja4mor-x11292-d1e293">
+          ¶ Hoc supposito videndum est de 
+          cor<lb ed="#C" n="36" break="no"/>ruptione habitus. &amp; hoc loquendo de 
+          habi<lb ed="#C" n="37" break="no"/>tibus in anima intellectiua: quia non est 
+          dif<lb ed="#C" n="38" break="no"/>ficultas de habitibus in anima sensitiua cum 
+          <lb ed="#C" n="39"/>corrumpuntur ad corruptionem eius 
+          cum<lb ed="#C" n="40" break="no"/>sit corruptibilis: sed solum loquimur de 
+          habi<lb ed="#C" n="41" break="no"/>tibus in subiecto incorruptibili per naturam 
+          <lb ed="#C" n="42"/>vt est anima intellectiua: &amp; similiter 
+          loqui<lb ed="#C" n="43" break="no"/>mur de habitibus acquisitis &amp; non infusis 
+          <lb ed="#C" n="44"/>qui corrumpuntur per cessationem 
+          conseruan<lb ed="#C" n="45" break="no"/>tis scilicet dei propter nostrum demeritum 
+          <lb ed="#C" n="46"/>Si ergo habitus acquisitus naturaliter non 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>corrumpitur per corruptionem subiecti / quia est 
+          <lb ed="#C" n="48"/>in subiecto incorruptibili: quomodo ergo 
+          <lb ed="#C" n="49"/>corrumpitur? oportet ergo quod vel per cessatio 
+          <lb ed="#C" n="50"/>nem ab actu: vel per positionem actuum 
+          con<lb ed="#C" n="51" break="no"/>trariorum actibus ex quibus genitus est. 
+          Samn<lb ed="#C" n="52" break="no"/>ctus Tho. prima secunde. qu. liii. dicit quod 
+          habi<lb ed="#C" n="53" break="no"/>tus non possunt corrumpi per se: sed solum 
+          per<lb ed="#C" n="54" break="no"/>accidens: puta per cessationem inquantum ex 
+          il<lb ed="#C" n="55" break="no"/>la cessatione ponitur actus contrarius cessato 
+          <lb ed="#C" n="56"/>permittit ad actum contrarium quam non permitte 
+          <lb ed="#C" n="57"/>ret non cessatio. nec corrumpuntur ad 
+          desitio<lb ed="#C" n="58" break="no"/>nem co nseruantis: quia non dependent a 
+          con<lb ed="#C" n="59" break="no"/>seruante nisi in produci &amp; non in conseruari. 
+          <lb ed="#C" n="60"/>Dicit is. Tho. ibidem / &amp; consequenter Occham in 
+          <lb ed="#C" n="61"/>quarto questione. xii. quod habitus quicunque 
+          <lb ed="#C" n="62"/>existens in intellectu non potest corrum 
+          pini<lb ed="#C" n="63" break="no"/>si per positionem actuum contrariorum: vel 
+          <lb ed="#C" n="64"/>per desitionem alicuius necessario 
+          requisiti<lb ed="#C" n="65" break="no"/>ad conseruandum illum. Et ad argum enta: 
+          se<lb ed="#C" n="66" break="no"/>quitur quod ille habitus circa prima principia 
+          <lb ed="#C" n="67"/>esset incorruptibilis. concedo: &amp; hoc 
+          substi<lb ed="#C" n="68" break="no"/>nendo quod intellectus non potest dissentire 
+          pri<lb ed="#C" n="69" break="no"/>mis principis. Similiter habitus quo causatur 
+          ex<lb ed="#C" n="70" break="no"/>volitione qua desidero beatitudinesm quia non 
+          <lb ed="#C" n="71"/>possum nolle quamuis possim cessare. Occham 
+          <lb ed="#C" n="72"/>tamen tenet oppositum in fine tertii: sed 
+          <lb ed="#C" n="73"/>secundum opinionem comunem ille habitus est 
+          incor<lb ed="#C" n="74" break="no"/>ruptibilis per naturam qui causatur ex 
+          acti<lb ed="#C" n="75" break="no"/>bus volendi beatitudinem: &amp; ex actibus 
+          no<lb ed="#C" n="76" break="no"/>lendi miseriam. Sed de habitu scientie: 
+          ali<lb ed="#C" n="77" break="no"/>quis est diu habituatus circa aliquam 
+          con<lb ed="#C" n="78" break="no"/>clusionem / si diu cesset ab actu non poterit 
+          <lb ed="#C" n="79"/>elicere actum: &amp; non est corruptibilis per 
+          <lb ed="#C" n="80"/>actus contrarios. oprtet ergo quod per solam 
+          <lb ed="#C" n="81"/>cessationem ab actu.
+        </p>
+        <p xml:id="ja4mor-x11292-d1e397">
+          ¶ Respondet Occham 
+          <lb ed="#C" n="82"/>in quarto questione predicta in solutione 
+          <lb ed="#C" n="83"/>primi dubii dicens. vel corrumpitur 
+          habi<lb ed="#C" n="84" break="no"/>tus: quia deus per cessationem diuturnam 
+          <lb ed="#C" n="85"/>actuum desin it conseruare. vel corrumpitur 
+          <lb ed="#C" n="86"/>quia in corpore sunt alique qualitates 
+          pro<lb ed="#C" n="87" break="no"/>ducte ab actibus illis que per alterationem 
+          <lb ed="#C" n="88"/>corrum puntur que necessario requiruntur 
+          <lb ed="#C" n="89"/>ad conseruationem habitus pro quanto 
+          il<lb ed="#C" n="90" break="no"/>le qualitates intense requiruntur ad hoc quod 
+          <lb ed="#C" n="91"/>sensus communis habeat sucs actus: &amp; 
+          <lb ed="#C" n="92"/>ad desitionem specierum sensitiuarum in 
+          <pb ed="#P" n="78"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>parte interiori propter alterationem illarum 
+        </p>
+        <p xml:id="ja4mor-x11292-d1e430">
+          <lb ed="#C" n="2"/>¶ Dico tertio quod ille idem habitus manet. 
+          <lb ed="#C" n="3"/>Contra. post diuturnam cessationem non 
+          <lb ed="#C" n="4"/>potest recordari illius conclusionis. Verum 
+          <lb ed="#C" n="5"/>est / &amp; non nisi propter defectum illius 
+          habi<lb ed="#C" n="6" break="no"/>tus. nego: inmo propter defectum alicuius 
+          <lb ed="#C" n="7"/>cause que necessario requiritur cum 
+          intelle<lb ed="#C" n="8" break="no"/>ctu &amp; habitu ad exeundum in actum. &amp; illa 
+          <lb ed="#C" n="9"/>causa est aliqua qualitas corporalis extensa 
+          <lb ed="#C" n="10"/>in phantasmate que corrumpitur: &amp; ad 
+          de<lb ed="#C" n="11" break="no"/>sitionem specierum sensitiuarum in parte interio 
+          <lb ed="#C" n="12"/>ri propter alterationem. Ideo non est ex 
+          ces<lb ed="#C" n="13" break="no"/>satione ab actu: sed ex corruptione alicuius 
+          <lb ed="#C" n="14"/>corporalis vt dictum est. TQualitates 
+          corpo<lb ed="#C" n="15" break="no"/>ree non sunt requisite ad conseruationem 
+          habi<lb ed="#C" n="16" break="no"/>tuum in anima. Patet de anima separata que 
+          <lb ed="#C" n="17"/>potest acqurere habitus: sed habitus pro hoc 
+          <lb ed="#C" n="18"/>statu non potest exire in suum actum nisi 
+          me<lb ed="#C" n="19" break="no"/>diante corpore quod alteratur crebriter ad 
+          <lb ed="#C" n="20"/>cuius alterationem inpeditur actiuitas 
+          habi<lb ed="#C" n="21" break="no"/>tus / sicut anima in hoc corpore non potest 
+          <lb ed="#C" n="22"/>videre indiuisibilia secus est de aniina 
+          sepa<lb ed="#C" n="23" break="no"/>rata. Hieronymus in plogo biblie ait. 
+          Di<lb ed="#C" n="24" break="no"/>scamus in terris quorum scientia remanet in 
+          <lb ed="#C" n="25"/>celo. Nota quod si caro maneat in alterata 
+          ho<lb ed="#C" n="26" break="no"/>mo exibit ita facile in actum in senectute sicut 
+          <lb ed="#C" n="27"/>in iuuentute sicut dicit Aristo. primo de 
+          ani<lb ed="#C" n="28" break="no"/>ma / si senex haberet oculum iuuenis &amp;c.d in 
+          pa<lb ed="#C" n="29" break="no"/>tria non erit alteratio: ergo semper potest hoeo 
+          exi<lb ed="#C" n="30" break="no"/>re in actum / potest tamen hon supplere hanc corporis 
+          al<lb ed="#C" n="31" break="no"/>terationem per actuum frequentationem / sicut senex 
+          <lb ed="#C" n="32"/>instrumentum supplet cilice. visum ocularibus / licet 
+          <lb ed="#C" n="33"/>anima &amp; habitus maneant &amp; sint cause 
+          na<lb ed="#C" n="34" break="no"/>turales / non potest tamen exire in actum 
+          de<lb ed="#C" n="35" break="no"/>fectu instrumenti. Patet / quando culter fit 
+          <lb ed="#C" n="36"/>obtusus &amp; manet eadem manus &amp; cultellus. 
+        </p>
+        <p xml:id="ja4mor-x11292-d1e509">
+          <lb ed="#C" n="37"/>¶ Et ista est resolutio comunior &amp; 
+          probabi<lb ed="#C" n="38" break="no"/>lior: videlicet quod nunquam corrumpitur habitus 
+          <lb ed="#C" n="39"/>acquisitus naturaliter nisi per corruptionem 
+          <lb ed="#C" n="40"/>subiecti vel per corruptionem conseruantis. 
+          <lb ed="#C" n="41"/>vel per actus contrarios actibus ad quos in 
+          <lb ed="#C" n="42"/>clinat ille habitus: quia sunt productiui 
+          ha<lb ed="#C" n="43" break="no"/>bitus contrarii. Ex quo sequitur quod 
+          diuidi<lb ed="#C" n="44" break="no"/>tur habitus per actus contrarios. vnde sicut 
+          <lb ed="#C" n="45"/>ignis applicatus frigido primo corrumpit 
+          <lb ed="#C" n="46"/>vnam partem: &amp; sic consequenter. &amp; quan¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cito est corruptum illud totum frigus / 
+          in<lb ed="#C" n="48" break="no"/>cipit producere calorem partialiter: eodem 
+          <lb ed="#C" n="49"/>modo sortes habituatus in habitu 
+          temperan<lb ed="#C" n="50" break="no"/>tie elicit actum intemperantie: si sit intensus 
+          <lb ed="#C" n="51"/>corrumpit aliquid de illo habitu &amp; postea 
+          <lb ed="#C" n="52"/>illo corrupto totaliter producere incipiet 
+          <lb ed="#C" n="53"/>partialiter aliquid de habitu intemperantie. 
+          <lb ed="#C" n="54"/>&amp; hoc tenendo quod qualitates contrarie nullo 
+          <lb ed="#C" n="55"/>modo se compatiuntur in quibuscunque 
+          gra<lb ed="#C" n="56" break="no"/>dibus: &amp; sic dicendum est de quibuscunque 
+          <lb ed="#C" n="57"/>agentibus naturalibus. vbi ergo non 
+          pos<lb ed="#C" n="58" break="no"/>sunt elici actus contrarii: tunc talis habitus 
+          <lb ed="#C" n="59"/>non est corruptibilis per naturam. Et dicit 
+          <lb ed="#C" n="60"/>sanctus Thomas quando actus non habent actus 
+          <lb ed="#C" n="61"/>contrarios vt actus primorum principiorum 
+          <lb ed="#C" n="62"/>habitus illorum non possunt corrumpi 
+          a<lb ed="#C" n="63" break="no"/>contrariis. TNon videtur mihi hec opinio 
+          <lb ed="#C" n="64"/>probabilior immo melius est dicere quod per 
+          so<lb ed="#C" n="65" break="no"/>lam cessationem ab actu habitus potest 
+          cor<lb ed="#C" n="66" break="no"/>rumpi. Et tripliciter effectus potest se 
+          habe<lb ed="#C" n="67" break="no"/>re ad causam. Vno modo quod simpliciter 
+          de<lb ed="#C" n="68" break="no"/>pendeat in esse a conseruatione cause. Alio 
+          <lb ed="#C" n="69"/>modo quod nullo modo dependeat a 
+          conser<lb ed="#C" n="70" break="no"/>uatione cause post productionem. Tertio 
+          <lb ed="#C" n="71"/>modo quod medio modo se habeat scilicet quod fit 
+          per<lb ed="#C" n="72" break="no"/>notabile tempus non conseruetur 
+          natura<lb ed="#C" n="73" break="no"/>liter corrumpitur. Exemplum primi vt 
+          lu<lb ed="#C" n="74" break="no"/>men. exemplum secundi vt albedo. exemplum 
+          <lb ed="#C" n="75"/>tertii vt habitus. &amp; tunc patet quod habitus non 
+          <lb ed="#C" n="76"/>habentes actus contrarios possunt corrum 
+          <lb ed="#C" n="77"/>pi. facile tamen potest sustineri quod ex actu 
+          pri<lb ed="#C" n="78" break="no"/>mi principii non generatur habitus. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

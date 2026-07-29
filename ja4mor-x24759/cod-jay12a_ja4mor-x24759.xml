@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 5</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 5</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="137"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x24759"><!-- moralia-t3c5 -->
+        <head xml:id="ja4mor-x24759-Hd1e101">Caput 5</head>
+        <head xml:id="ja4mor-x24759-Hd1e103" type="question-title">
+          De tribus virtutibus moralibus. 
+          iusticia: fortitudine: et temperantia: et de 
+          obiectis earundem
+   </head>
+        <p xml:id="ja4mor-x24759-d1e106">
+          <lb ed="#C" n="73"/>¶ De tribus virtutibus moralibus. 
+          iu<lb ed="#C" n="74" break="no"/>sticia: fortitudine: &amp; temperantia: &amp; de 
+          ob<lb ed="#C" n="75" break="no"/>iectis earundem. Cap. V
+        </p>
+        <p xml:id="ja4mor-x24759-d1e115">
+          <lb ed="#C" n="76"/>Am videndum est de virtutibus 
+          <lb ed="#C" n="77"/>moralibus. &amp; prima difficultas 
+          <lb ed="#C" n="78"/>de virtutibus moralibus quantum 
+          <lb ed="#C" n="79"/>d obiectum est. Vtrum scilicet 
+          <lb ed="#C" n="80"/>inter virtutes morales sint alic 
+          <lb ed="#C" n="81"/>que habeant precise passionem pro obiecto / al iquae 
+          <lb ed="#C" n="82"/>opearationem praecise pro obiecto. Pro cuius 
+          decla<lb ed="#C" n="83" break="no"/>ratione notandum secundum Tho. quod virtus 
+          nihil<lb ed="#C" n="84" break="no"/>aliudest quam hbintus faciens vel inclinans homiem vt 
+          <lb ed="#C" n="85"/>bene se habeat / &amp; aliquem bene se henre duplicirer 
+          intel<lb ed="#C" n="86" break="no"/>ligitur. vno modo in ordine ad se. alio modo in 
+          ordi<lb ed="#C" n="87" break="no"/>ne ad alterum: videlicet p operationesin ordine ad 
+          <lb ed="#C" n="88"/>alterum: vt sunt venditiones: estptiones: commutatio 
+          <lb ed="#C" n="89"/>nes &amp;c. Sed in ordine ad se hodo bene se hent quando 
+          ap<lb ed="#C" n="90" break="no"/>petitus eius subiugatur &amp; subiicitur ratioi: &amp; hoc 
+          <lb ed="#C" n="91"/>non fit nisi per repressionem passionum. ido dicicquod 
+          iu<lb ed="#C" n="92" break="no"/>sticia per quam homn bene se hent in ordine ad alterum 
+          <pb ed="#P" n="138"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est circa operationem / sed alie due virtutes 
+          <lb ed="#C" n="2"/>scilicet fortitudo &amp; temperantia per quas bene 
+          <lb ed="#C" n="3"/>se habet homo ad seipsum sunt circa passio 
+          <lb ed="#C" n="4"/>nes. ideo dicit quod est vna virtus moralis: 
+          sci<lb ed="#C" n="5" break="no"/>licet iusticia quam habet praecise operations nro 
+          ob<lb ed="#C" n="6" break="no"/>cto. alie due scilicet fortitudo &amp;i.. 
+          Aeran<lb ed="#C" n="7" break="no"/>tia habent passiones pro obiecto / hoc est 
+          pro<lb ed="#C" n="8" break="no"/>materia: &amp; hoc videtur satis conforme dictis 
+          <lb ed="#C" n="9"/>Arist. &amp; philosophorum dicentium 
+          temperan<lb ed="#C" n="10" break="no"/>tiam circa delectationes gustus / &amp; tactus / &amp; 
+          <lb ed="#C" n="11"/>forcitudinem circa timores &amp; audacias quam sunt 
+          <lb ed="#C" n="12"/>passiones. huic sententie aduersatur Martinus 
+          <lb ed="#C" n="13"/>vt apparet in prima questione de 
+          fortitudi<lb ed="#C" n="14" break="no"/>ne in qua nititur probare quod fortitudo &amp; 
+          tempe<lb ed="#C" n="15" break="no"/>rantia sunt equae bene circa operationes sicut 
+          ip<lb ed="#C" n="16" break="no"/>sa iusticia. Rationes multas adducit quarum 
+          <lb ed="#C" n="17"/>precipua est / velle agendi / pro defensione 
+          <lb ed="#C" n="18"/>reipublice &amp; nihil aliud volendo est operatio 
+          <lb ed="#C" n="19"/>spectans ad fortitudinem / tale velle non habet 
+          <lb ed="#C" n="20"/>timorem pro obiecto / immo forte talis qui 
+          ha<lb ed="#C" n="21" break="no"/>bet talem volitionem non cogitat de timore vel 
+          <lb ed="#C" n="22"/>de audacia / immo habet solum illud velle. tunc 
+          <lb ed="#C" n="23"/>arguitur sic / hoc velle est actus fortitudinis 
+          <lb ed="#C" n="24"/>ergo habitus ex illo genitus est ipsa 
+          fortitu<lb ed="#C" n="25" break="no"/>do / sed talis habitus habet idem pro obiecto 
+          <lb ed="#C" n="26"/>quod habet actus: ergo verus habitus 
+          forti<lb ed="#C" n="27" break="no"/>tudinis est eque circa operationem sicut 
+          ipsa<lb ed="#C" n="28" break="no"/>iusticia. Similiter velle comedere secundum quod 
+          re<lb ed="#C" n="29" break="no"/>cta ratio dictat esse comedendum / est actus 
+          ten<lb ed="#C" n="30" break="no"/>perantie. tale velle nec habet delectationem 
+          <lb ed="#C" n="31"/>gustus neque tristitiam pro obiecto / sed 
+          ha<lb ed="#C" n="32" break="no"/>bet solum ipsem comedere: ergo habitus 
+          ge<lb ed="#C" n="33" break="no"/>nitus ex ipso habebit pro obiecto ipsam 
+          ope<lb ed="#C" n="34" break="no"/>rationem exteriorem &amp; non ipsam passionem. 
+        </p>
+        <p xml:id="ja4mor-x24759-d1e232">
+          <lb ed="#C" n="35"/>¶ Preterea si in aliquo nulla insurgat 
+          pas<lb ed="#C" n="36" break="no"/>sio penitus non est difficultas quin possit 
+          eli<lb ed="#C" n="37" break="no"/>tere volitionem de aggrediendo vel 
+          expe<lb ed="#C" n="38" break="no"/>ctando vel comedendo conformiter ad 
+          dicta<lb ed="#C" n="39" break="no"/>men rectum: ergo in isto poterit generari vna 
+          <lb ed="#C" n="40"/>virtus temperantie vel fortitudinis non 
+          haben<lb ed="#C" n="41" break="no"/>te passionem pro obiecto. Ideo videtur 
+          mihi<lb ed="#C" n="42" break="no"/>dicendum quod aliqua temperantia habet 
+          passio<lb ed="#C" n="43" break="no"/>nem pro obiecto / aliqua habet operationem 
+          <lb ed="#C" n="44"/>&amp; aliqua habet vtrumque: scilicet tam passionem 
+          <lb ed="#C" n="45"/>quam operationem. Similiter aliquam fortitudo habet 
+          <lb ed="#C" n="46"/>opeationem duntaxat pro obiecto / aliquam passio¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nem aliqua vtrumque. Primum patet de 
+          fortitu<lb ed="#C" n="48" break="no"/>dine in illo qui non reflectit se ad timorem 
+          vel<lb ed="#C" n="49" break="no"/>audaciam: sed solum vult aggredi aut 
+          expe<lb ed="#C" n="50" break="no"/>ctare. Secundum patet de illo qui refectit se ad 
+          <lb ed="#C" n="51"/>suas passiones: puta timorem vel audaciam / 
+          <lb ed="#C" n="52"/>&amp; vult repriuere sensualitatem vel passionem 
+          <lb ed="#C" n="53"/>naturalem id est naturaliter causatam / talis 
+          voli<lb ed="#C" n="54" break="no"/>tio terminatur solum ad illam passionem. Sed 
+          <lb ed="#C" n="55"/>si sit talis qui velit non obstante timore ag 
+          <lb ed="#C" n="56"/>gredi vel expectare non est difficultas quin 
+          <lb ed="#C" n="57"/>talis volitio habet operationem / id est 
+          ag<lb ed="#C" n="58" break="no"/>gressum vel expectationem pro obiecto. Si 
+          <lb ed="#C" n="59"/>militer habet passionem pro obiecto: ergo 
+          <lb ed="#C" n="60"/>aliqua fortitudo habet vtrumque pro obiecto 
+          <lb ed="#C" n="61"/>saltem partiali.
+        </p>
+        <p xml:id="ja4mor-x24759-d1e296">
+          ¶ Quantum ad iusticiam 
+          appa<lb ed="#C" n="62" break="no"/>ret quod aliquando habere potest passionem pro 
+          ob<lb ed="#C" n="63" break="no"/>iecto. vt potest esse passio insurgens inclinans 
+          <lb ed="#C" n="64"/>ad non reddendum alicui quod suum est / vtem 
+          <lb ed="#C" n="65"/>amor pecunie. volitio conformiter elicita 
+          <lb ed="#C" n="66"/>qua volo reddere isti suam pecuniam non 
+          <lb ed="#C" n="67"/>obstante tali passione habet passionem pro 
+          <lb ed="#C" n="68"/>obiecto / &amp; ista volitio est actus simpliciter 
+          <lb ed="#C" n="69"/>&amp; adequate pertinens ad iusticiam: ergo 
+          ali<lb ed="#C" n="70" break="no"/>quis actus iusticie habet passionem pro 
+          ob<lb ed="#C" n="71" break="no"/>iecto saltem partiali / &amp; per consequens non 
+          distin<lb ed="#C" n="72" break="no"/>guntur ab inuicem iustitia &amp; alie due 
+          mora<lb ed="#C" n="73" break="no"/>les penes hoc quod habeant passionem precise 
+          <lb ed="#C" n="74"/>pro obiecto &amp; ipsa habeat precise operatio 
+          <lb ed="#C" n="75"/>nem.
+        </p>
+        <p xml:id="ja4mor-x24759-d1e329">
+          ¶ Aduertendum quod dicimus omnem 
+          virtu<lb ed="#C" n="76" break="no"/>tem esse circa difficile / sed non videtur verum 
+          <lb ed="#C" n="77"/>quia operationes circa quas versantur 
+          iusti<lb ed="#C" n="78" break="no"/>tia &amp; temperantia / non sunt difficiles. Dico 
+          <lb ed="#C" n="79"/>quod virtutem esse circa difficile duplicicter in. 
+          <lb ed="#C" n="80"/>telligitur. Vno modo circa difficile id est cires 
+          <lb ed="#C" n="81"/>obiectum circa quod difficile est inuenire 
+          me<lb ed="#C" n="82" break="no"/>dium. Vnde iusticia est circa difficile 
+          secun<lb ed="#C" n="83" break="no"/>do modo / quamuis non difficile mercari / est tamen 
+          <lb ed="#C" n="84"/>difficile inuenire medium rationis vendendo 
+          <lb ed="#C" n="85"/>&amp; emendo / sed difficultas in obiectis aliarum 
+          <lb ed="#C" n="86"/>virtutum: scilicet fortitudinis &amp; temperantie 
+          <lb ed="#C" n="87"/>non consistit in hoc quod sit difficile reperire 
+          me<lb ed="#C" n="88" break="no"/>dium etiam rationis: sed difficultas illarum 
+          <lb ed="#C" n="89"/>est quia est difficile exercere tales 
+          operatio<lb ed="#C" n="90" break="no"/>nes. similiter potest accidere quod timor 
+          mor<lb ed="#C" n="91" break="no"/>tis retrahat ab aggressu. Preterea dicit 
+          san<lb ed="#C" n="92" break="no"/>ctus Thomas: quod iste passiones retrahunt 
+          <pb ed="#P" n="139"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>inquantum passioues &amp; non ratione obiecti: 
+          <lb ed="#C" n="2"/>sed alique passiones circa materiam iustitie 
+          <lb ed="#C" n="3"/>possunt retrahere ex parte obiecti. Sortes 
+          di<lb ed="#C" n="4" break="no"/>ctat quod non est comedendus iste cibus / non est 
+          <lb ed="#C" n="5"/>difficultas abstinere ex parte operationis: sed 
+          <lb ed="#C" n="6"/>difficultas est propter delectationem maiorem 
+          <lb ed="#C" n="7"/>que reperitur in isto cibo &amp; non in alio: quia 
+          <lb ed="#C" n="8"/>communiter puenit difficultas ex parte 
+          passio<lb ed="#C" n="9" break="no"/>nis ne ponatur rectitudo in obiecto 
+          tempe<lb ed="#C" n="10" break="no"/>rantie. hinc dicit sanctus Tho. quod 
+          temperan<lb ed="#C" n="11" break="no"/>tia est circa passiones / &amp; non est difficultas 
+          <lb ed="#C" n="12"/>quin verum dicat: sed vt in pluribus non 
+          at<lb ed="#C" n="13" break="no"/>tenditur difficultas in operibus iustitie 
+          ex<lb ed="#C" n="14" break="no"/>parte passionis / sed difficultas ponendi 
+          re<lb ed="#C" n="15" break="no"/>ctitudinem est / quia difficile est reperire 
+          me<lb ed="#C" n="16" break="no"/>dium rationis. ideo talis virtus non est 
+          cir<lb ed="#C" n="17" break="no"/>ca passion estanquam circa illud quod retrahit 
+          ne<lb ed="#C" n="18" break="no"/>ponatur rectitudo in obiecto ipsius iusticie: 
+          <lb ed="#C" n="19"/>sed circa operat ionem ipsam. &amp; si hoc 
+          mo<lb ed="#C" n="20" break="no"/>do intelligat verum dicit. TAdhuc non videtur 
+          <lb ed="#C" n="21"/>sufficere talis distinctio illarum virtutum / quia 
+          <lb ed="#C" n="22"/>difficilius inuenitur medium rationis circa 
+          ma<lb ed="#C" n="23" break="no"/>teriam temperantie regularis quam circa 
+          restitu<lb ed="#C" n="24" break="no"/>tionem alieni: sed bene ponitur illa 
+          particu<lb ed="#C" n="25" break="no"/>la vt in pluribus / quia circa passiones due 
+          pri<lb ed="#C" n="26" break="no"/>me virtutes regulariter versantur. vel saltem 
+          <lb ed="#C" n="27"/>ab eis capiunt difficultatem secus est de iusticial 
+        </p>
+        <p xml:id="ja4mor-x24759-d1e431">
+          <lb ed="#C" n="28"/>¶ Alia difficultas circa supradicta videtur quod 
+          <lb ed="#C" n="29"/>in statu innocentie non fuissent virtutes. 
+          Pa<lb ed="#C" n="30" break="no"/>tet: nulla insurrexisset passio difficultans 
+          ho<lb ed="#C" n="31" break="no"/>minem circa materiam temperantie puta ad 
+          <lb ed="#C" n="32"/>comedendum quod non erat comedendum. 
+          Si<lb ed="#C" n="33" break="no"/>militer nullus fuisset timor aut audacia: quia 
+          <lb ed="#C" n="34"/>nulla fuissent belli pericula neque timoris 
+          ob<lb ed="#C" n="35" break="no"/>iecta. Sim iliter pro tali statu nulla fuisset 
+          diffi<lb ed="#C" n="36" break="no"/>cultas in inueniendo medium rationis quantum 
+          <lb ed="#C" n="37"/>ad iusticiam: quia ita intellectus 
+          illumina<lb ed="#C" n="38" break="no"/>tus fuisset quod potuisset facile ista cognoscere 
+          <lb ed="#C" n="39"/>Dico quod pro tali statu non fuisset passio retra 
+          <lb ed="#C" n="40"/>hens a bono: sed fuissent alie passiones / 
+          pu<lb ed="#C" n="41" break="no"/>ta delectationes in cibo &amp; potu &amp; in 
+          gene<lb ed="#C" n="42" break="no"/>ratione / sed non nisi moderate secundum 
+          ra<lb ed="#C" n="43" break="no"/>tionis iudicium. ideo negatur ista 
+          consequen<lb ed="#C" n="44" break="no"/>tia / pro tali statu nulla insurrexisset passio 
+          <lb ed="#C" n="45"/>retrahens ab illo quod fuisset dictatum a 
+          re<lb ed="#C" n="46" break="no"/>cta ratione: ergo nulle fuissent virtutes mo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>
+          <lb ed="#C" n="48"/>rales: quia quod non fuissent tales passiones 
+          re<lb ed="#C" n="49" break="no"/>trahentes hoc non prouenisset ex natura 
+          ho<lb ed="#C" n="50" break="no"/>minis quae nata est condelectari suo 
+          conuenienti<lb ed="#C" n="51" break="no"/>&amp; ipsa voluntas vt ei coniuncta naturaliter 
+          na<lb ed="#C" n="52" break="no"/>ta est condelectari. Nam vt ponatur opus 
+          <lb ed="#C" n="53"/>virtutis non oportet quod actus sit delectatio 
+          <lb ed="#C" n="54"/>vel passio retrahens: sed suf ficit quod possit esse 
+          <lb ed="#C" n="55"/>aliqua passio in operante nata retrahere 
+          ip<lb ed="#C" n="56" break="no"/>sum ab operatione virtutis. vt ergo opera 
+          <lb ed="#C" n="57"/>tio sit virtuosa non oportet quod insurgat actu 
+          <lb ed="#C" n="58"/>difficultas passionis retrahentis: sed sufficic 
+          <lb ed="#C" n="59"/>quod sit circa obiectum circa quod quantum est ex 
+          <lb ed="#C" n="60"/>natura agentis possunt insurgere passiones 
+          <lb ed="#C" n="61"/>retrahentes. &amp; ideo si in illo statu non in 
+          sur<lb ed="#C" n="62" break="no"/>gebant passiones nonpueniebat ex hominis 
+          <lb ed="#C" n="63"/>natura / sed ex dono dei gratuito. lSed 
+          con<lb ed="#C" n="64" break="no"/>tra si deus produceret creaturam qui taliter se 
+          ha<lb ed="#C" n="65" break="no"/>beret ad passiones sicut angelus posset tamen 
+          se<lb ed="#C" n="66" break="no"/>exercere circa materiam temperantie vel 
+          forti<lb ed="#C" n="67" break="no"/>tudinis tunc questio est quno saluares actus 
+          <lb ed="#C" n="68"/>circa talia obiecta esse circa passiones postquam 
+          <lb ed="#C" n="69"/>ex natura rei non sunt nate insurgere. &amp; 
+          vi<lb ed="#C" n="70" break="no"/>detur quod oporteret tunc aliter distinguere 
+          ta<lb ed="#C" n="71" break="no"/>les virtutes. hoc modo etiam videtur quod salua 
+          <lb ed="#C" n="72"/>res quod in statu innocentie fuit actus continem 
+          <lb ed="#C" n="73"/>tie gradus quod solet negari¬ 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 20</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 20</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="80"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x12081"><!-- moralia-t1c20 -->
+        <head xml:id="ja4mor-x12081-Hd1e101">Caput 20</head>
+        <head xml:id="ja4mor-x12081-Hd1e103" type="question-title">De coefficientia habitus</head>
+        <p xml:id="ja4mor-x12081-d1e106">
+          <lb ed="#C" n="10"/>¶ De coefficientia habitus. Ca. XX 
+        </p>
+        <p xml:id="ja4mor-x12081-d1e111">
+          <lb ed="#C" n="11"/>IAm videndum est de 
+          coef<lb ed="#C" n="12" break="no"/>ficientia habitus. Vtrum 
+          vi<lb ed="#C" n="13" break="no"/>delicet habitus 
+          coefficien<lb ed="#C" n="14" break="no"/>tiam habeat cum potentia ad 
+          <lb ed="#C" n="15"/>actum producendum: ita quod 
+          <lb ed="#C" n="16"/>partialiter attingant ipsum 
+          <lb ed="#C" n="17"/>actum. &amp; pro nunc 
+          loqui<lb ed="#C" n="18" break="no"/>mur de habitibus acquisitis / quia postea de 
+          in<lb ed="#C" n="19" break="no"/>fusis erit sermo. Et sit prima propositio. 
+          <lb ed="#C" n="20"/>Quilibet habitus existens in aliqua potentia 
+          <lb ed="#C" n="21"/>partialiter concurrit cum illa potentia ad consimilem 
+          <lb ed="#C" n="22"/>effectum producendum in specie ex quo est 
+          geni<lb ed="#C" n="23" break="no"/>tus. Patet vnica ratione. aliquis habitus 
+          con<lb ed="#C" n="24" break="no"/>cnrrit partialiter. ergo &amp; quilibet: quia non 
+          vi<lb ed="#C" n="25" break="no"/>detur maior ratio de vno quam de alio. Patet 
+          an<lb ed="#C" n="26" break="no"/>tecedens. illud quo remoto &amp; omnibus aliis 
+          <lb ed="#C" n="27"/>positis non posset effectus poni concurrit 
+          par<lb ed="#C" n="28" break="no"/>tialiter ad illum effectum si sit extrinsecum: quia 
+          si<lb ed="#C" n="29" break="no"/>esset intrinsecum concurreret in genere cause vel 
+          <lb ed="#C" n="30"/>materialis vel formalis. vnde est maxina &amp; 
+          per<lb ed="#C" n="31" break="no"/>nihil aliud potest ostendi quod aliquid concurrat ad 
+          <lb ed="#C" n="32"/>aliquid ponendum siue producendum: nisi quia posito 
+          <lb ed="#C" n="33"/>illo de necessitate ponitur alid &amp; remoto illo 
+          <lb ed="#C" n="34"/>remouetur alid: sed habitus est hmodoi in ordine ad 
+          <lb ed="#C" n="35"/>actum suum saltem sustinendo quod illud quod manet 
+          <lb ed="#C" n="36"/>in absentia obiecti est habitus. si talis 
+          quali<lb ed="#C" n="37" break="no"/>tas quam manet obiecto alias intuito non esset: &amp; 
+          <lb ed="#C" n="38"/>omninia cetera manerent non est possibile / quod 
+          produ<lb ed="#C" n="39" break="no"/>catur distincta noticia abstractiua illius 
+          ob<lb ed="#C" n="40" break="no"/>iecti: quia alias potuisset produci abstractiua an 
+          <lb ed="#C" n="41"/>tequam obiectum fuisset intuitum: ergo habitu remo 
+          <lb ed="#C" n="42"/>to aliis remanentibus non potest actus produci. 
+          <lb ed="#C" n="43"/>Est ista ratio est euidens quod nabitus concurrat in 
+          ge<lb ed="#C" n="44" break="no"/>nere cause efficientis: vt dicit Occham. iii. quo 
+          <lb ed="#C" n="45"/>libeto. xx. &amp;. xxi. qu. Dicit praeterea quod aliquando requi 
+          <lb ed="#C" n="46"/>ritur habitus vt effectus producatur aliquando non vt 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>producatur simpliciter talis efsectus: sed vt 
+          <lb ed="#C" n="48"/>producatur intensior: vt in actibus 
+          volun<lb ed="#C" n="49" break="no"/>tatis: &amp; in noticiis abstractiuis.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e200">
+          ¶ 
+          Contra<lb ed="#C" n="50" break="no"/>rium huius opinionis tenet Durandus in 
+          <lb ed="#C" n="51"/>tertio distin. xxiii. quest. ii. quod habitus non 
+          <lb ed="#C" n="52"/>concurrit effectiue ad actus producendos. Et 
+          <lb ed="#C" n="53"/>prima eius ratio talis est: illud quod per seipsum 
+          <lb ed="#C" n="54"/>facit ad intentionem alicuius actus potest etiam 
+          <lb ed="#C" n="55"/>per se pro ducere talem actum quamuis remissum 
+          <lb ed="#C" n="56"/>si non ponatur obstaculum. sed sic est quod 
+          ha<lb ed="#C" n="57" break="no"/>bitus non est per se sufficiens ad producen 
+          <lb ed="#C" n="58"/>dum actum. quia requiritur quod potentia 
+          con<lb ed="#C" n="59" break="no"/>currat: ergo non est per se sufficiens ad intem 
+          <lb ed="#C" n="60"/>dendum actum. Maior patet / cum intensio 
+          <lb ed="#C" n="61"/>actus non fit nisi per additionem partis 
+          eius<lb ed="#C" n="62" break="no"/>dem speciei cum toto actu. ergo si non 
+          pone<lb ed="#C" n="63" break="no"/>retur obex maioris resistentie quam passum sit 
+          <lb ed="#C" n="64"/>actiuitatis: &amp; non poneretur obex / habitus 
+          <lb ed="#C" n="65"/>solus produceret actum: quod est 
+          inconue<lb ed="#C" n="66" break="no"/>niens.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e240">
+          ¶ Ad istam rationem dicitur quod 
+          dupli<lb ed="#C" n="67" break="no"/>citer intelligitur quod omne illud quod est per 
+          se<lb ed="#C" n="68" break="no"/>sufficiens ad intendendum actum sit per se 
+          suf<lb ed="#C" n="69" break="no"/>ficiens ad producendum actum. Vno modo 
+          <lb ed="#C" n="70"/>quod ad intendendum effectum illud per se 
+          so<lb ed="#C" n="71" break="no"/>lum concurrat actiue. &amp; isto modo / quod 
+          <lb ed="#C" n="72"/>est per se sufficiens ad intendendum est per 
+          se<lb ed="#C" n="73" break="no"/>sufficiens ad producendum similem in specie 
+          <lb ed="#C" n="74"/>Alio modo quod sit per se sufficiens ipso solo 
+          <lb ed="#C" n="75"/>superaddito cause precedenti sit 
+          intensior<lb ed="#C" n="76" break="no"/>etiam causa precedente concurrente. &amp; sic 
+          ne<lb ed="#C" n="77" break="no"/>go quod omne illud quod est per se sufficiens 
+          <lb ed="#C" n="78"/>ad intendendum isto modo sit per se 
+          suffi<lb ed="#C" n="79" break="no"/>ciens ad producendum. Vnde non est 
+          ima<lb ed="#C" n="80" break="no"/>ginandum quod vna pars actus producatur a 
+          so<lb ed="#C" n="81" break="no"/>la potentia: &amp; alia pars a solo habitu / immo 
+          to<lb ed="#C" n="82" break="no"/>tus actus producitur a potentia: sed non 
+          tota<lb ed="#C" n="83" break="no"/>liter: &amp; totus actus producitur ab habitu: sed non 
+          <lb ed="#C" n="84"/>totacir / &amp; ipsa potentia secluso adiutorio non 
+          <lb ed="#C" n="85"/>produceret ita intensum.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e284">
+          ¶ Altera ratio Durandi est 
+          <lb ed="#C" n="86"/>Capio sortem quom assentiat alicui propotioni ex sola 
+          <lb ed="#C" n="87"/>ratione topica / ex illo generatur habitus / si 
+          po<lb ed="#C" n="88" break="no"/>stea assentiat illi propositioni ex illa sola 
+          ra<lb ed="#C" n="89" break="no"/>tione non assentiet clarius quamuis sit 
+          habitua<lb ed="#C" n="90" break="no"/>tus: &amp; antea non erat. ergo habitus non 
+          coa<lb ed="#C" n="91" break="no"/>git effectiue ad producendum actum.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e300">
+          ¶ Cum 
+          ar<lb ed="#C" n="92" break="no"/>guitur. non assentiet clarius. dico si incelli¬ 
+          <pb ed="#P" n="81"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>gis cdlarius id est euidentius: concedo. vel 
+          cari<lb ed="#C" n="2" break="no"/>us id est firmius vrsaltem minus formidolose: 
+          <lb ed="#C" n="3"/>&amp; sic nego. immo dico quod ex illa ratione 
+          to<lb ed="#C" n="4" break="no"/>pica &amp; habitu producitur opinio minus 
+          for<lb ed="#C" n="5" break="no"/>midolosa. similiter assensus 
+          demonstractio<lb ed="#C" n="6" break="no"/>nis etiam causatus ex habitu erit intensior: 
+          <lb ed="#C" n="7"/>&amp; sic euidentior. Contra. si habitus 
+          produ<lb ed="#C" n="8" break="no"/>cat actum: ergo sequitur quod effectus 
+          concur<lb ed="#C" n="9" break="no"/>rit partialiter ad producendum suam 
+          causan<lb ed="#C" n="10" break="no"/>patet / actus causat habitum &amp; econtra. 
+          Di<lb ed="#C" n="11" break="no"/>cit occham vbi supra quod primus actus non 
+          <lb ed="#C" n="12"/>causatur ab habitu sed ab aliis causis. quod 
+          <lb ed="#C" n="13"/>patet. quia primus actus est causa efficiens. 
+          <lb ed="#C" n="14"/>habitus: ergo non causatur ab eo: quia idem 
+          <lb ed="#C" n="15"/>numero non potest esse causa &amp; effectus 
+          re<lb ed="#C" n="16" break="no"/>spectu eiusdem. Sed primus actus qui causa 
+          <lb ed="#C" n="17"/>tur in potentiis apprehensiuis in absentia 
+          <lb ed="#C" n="18"/>obiecti causatur ab habitu. ideo non omnis 
+          <lb ed="#C" n="19"/>actus causatur ab habitu. Contra. in causis 
+          <lb ed="#C" n="20"/>efficiencibus essentialibus non est circulus: 
+          <lb ed="#C" n="21"/>sed actus est causa efficiens habitus. ergo 
+          ha<lb ed="#C" n="22" break="no"/>bitus non est causa actus.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e357">
+          ¶ Respoeodetur quod 
+          <lb ed="#C" n="23"/>in causis essentialibus potest esse circulus quam 
+          <lb ed="#C" n="24"/>tum ad speciem: sed non quantum ad idem 
+          nu<lb ed="#C" n="25" break="no"/>mero. nonc autem vnus actus est causa 
+          habi<lb ed="#C" n="26" break="no"/>tus: scilicet primus: qui sine eo non potest esse 
+          <lb ed="#C" n="27"/>habitus naturaliter &amp; postea habitus est 
+          cau<lb ed="#C" n="28" break="no"/>sa non illius actus sed alterius &amp; ille actus 
+          be<lb ed="#C" n="29" break="no"/>ne augmentabit illum habitum.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e375">
+          ¶ Sed 
+          con<lb ed="#C" n="30" break="no"/>tra probatur quod habitus ille sit causa eiusdem 
+          <lb ed="#C" n="31"/>actus numero. quia actus primus generans 
+          <lb ed="#C" n="32"/>habitum potest continuari cum hambitu: &amp; 
+          <lb ed="#C" n="33"/>tunc habitus ille generatus conseruabit illum 
+          <lb ed="#C" n="34"/>actum.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e388">
+          ¶ Respondetur quod non est 
+          inconue<lb ed="#C" n="35" break="no"/>niens quod effectus sit conseruatiuus sue cause 
+          <lb ed="#C" n="36"/>efficientis in eodem subiecto: &amp; ita est in 
+          per<lb ed="#C" n="37" break="no"/>posito quod habitus generatus ex actu primo 
+          <lb ed="#C" n="38"/>melius conseruat illum actum quam posset 
+          con<lb ed="#C" n="39" break="no"/>seruari sine illo habitu. Difficultas. dicum 
+          <lb ed="#C" n="40"/>est quod habitus concurrit ad actum producen 
+          <lb ed="#C" n="41"/>dum. Vtrum habitus cum potentia secluso 
+          <lb ed="#C" n="42"/>altero sint cause sufficientes ad 
+          productio<lb ed="#C" n="43" break="no"/>nem actus. hoc est antequam sim habituatus ad 
+          <lb ed="#C" n="44"/>producendum actum scientificum aliquid 
+          <lb ed="#C" n="45"/>requiritur vltra potentiam / scilicet demon 
+          <lb ed="#C" n="46"/>stratio. vtrum habitu in me generato iste ha¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>bitus cum potentia sine demonstratione. 
+          i<lb ed="#C" n="48" break="no"/>sine illa causa sint sufficientes ad pro 
+          ducen<lb ed="#C" n="49" break="no"/>dum actus scientificos. Et apparet quod non. 
+          <lb ed="#C" n="50"/>habitus causatus ex assensibus causatis per 
+          <lb ed="#C" n="51"/>notitiam intuitiuam sine notitia intuitiua 
+          <lb ed="#C" n="52"/>cum potentia non sufficiunt ad causandum 
+          <lb ed="#C" n="53"/>similes actus / vt ex assensibus frequentatis quod 
+          <lb ed="#C" n="54"/>sortes est / generatis ex notitia intuitiua 
+          cau<lb ed="#C" n="55" break="no"/>satur habitus / ex illo habitu &amp; potentia non 
+          <lb ed="#C" n="56"/>possum exire in istum actum quod sortes est 
+          si<lb ed="#C" n="57" break="no"/>ne notitia intuitiua: quia si possum ex sola 
+          <lb ed="#C" n="58"/>abstractiua cum potentia: sequitur quod ista 
+          sor<lb ed="#C" n="59" break="no"/>tes est esset per se nota: quia ad propositio. 
+          <lb ed="#C" n="60"/>nis per se note assensum sufficiunt notitie 
+          <lb ed="#C" n="61"/>intuitiue vel abstractiue terminorum. ergo 
+          <lb ed="#C" n="62"/>habitus cum potentia seclusa alia causa non 
+          <lb ed="#C" n="63"/>sunt cause sufficientes ad producendum 
+          ac<lb ed="#C" n="64" break="no"/>tum.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e459">
+          ¶ In oppositum arguitur. dicit Arist. 
+          <lb ed="#C" n="65"/>quod habitibus vtimur cumn volumus. ergo 
+          ha<lb ed="#C" n="66" break="no"/>bitus causatus ex assensi bus 
+          demonsiratio<lb ed="#C" n="67" break="no"/>nis cum potentia sufficiet ad causandum 
+          ha<lb ed="#C" n="68" break="no"/>bitum scientificum sine demonstratione. 
+          <lb ed="#C" n="69"/>Pro solutione ponitur propositio. nunquam 
+          <lb ed="#C" n="70"/>habitus in tellectus concurrit ad actum suum 
+          <lb ed="#C" n="71"/>producendum nisi voluntate partialiter 
+          con<lb ed="#C" n="72" break="no"/>currente vel aliquibus causis naturalibus 
+          <lb ed="#C" n="73"/>partialiter concurrentibus que intellectum 
+          <lb ed="#C" n="74"/>necessitarent ad illum actum etiam 
+          secluso<lb ed="#C" n="75" break="no"/>habitu. patet ista propositio. Si habitus 
+          fi<lb ed="#C" n="76" break="no"/>ne concursu voluntatis &amp; sine 
+          concursu<lb ed="#C" n="77" break="no"/>causarum necessitantium posset 
+          concurre<lb ed="#C" n="78" break="no"/>re ad actum intellectus: ergo ille habitus 
+          <lb ed="#C" n="79"/>cum intellectu essent cause sufficiences ad 
+          <lb ed="#C" n="80"/>producendum actum / &amp; sunt pure 
+          natu<lb ed="#C" n="81" break="no"/>rales: ergo quando simul iunguntur ille 
+          <lb ed="#C" n="82"/>actus producitur. Patet causis pure naturali bus 
+          <lb ed="#C" n="83"/>positis sufficientibus: de necessitate 
+          sequi<lb ed="#C" n="84" break="no"/>tur effectus. &amp; sic habituatus necessario 
+          <lb ed="#C" n="85"/>semper esset in actu intelligendi: quod est 
+          fal<lb ed="#C" n="86" break="no"/>sum. vnde habiruatus in notitiis abst 
+          racti<lb ed="#C" n="87" break="no"/>uis / non potest exire in notitiam 
+          abstracti<lb ed="#C" n="88" break="no"/>uam: nisi per concursum voluntatis necessite 
+          <lb ed="#C" n="89"/>tur intellectus ad cxcundum in illam 
+          abstra<lb ed="#C" n="90" break="no"/>ctiuam. Eodem modo oportet de necessita 
+          <lb ed="#C" n="91"/>te confiteri: quod ad actum scientificum non 
+          po<lb ed="#C" n="92" break="no"/>test potentia cum habitu exire: nisi per im¬ 
+          <pb ed="#P" n="82"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>perium voluntatis / vel per demonstrationem 
+          <lb ed="#C" n="2"/>necessitantem intellectum. Ideo habituatus 
+          <lb ed="#C" n="3"/>cum intellectu habens habitum scientificum 
+          <lb ed="#C" n="4"/>alicuius conclusionis potest sine demonstra 
+          <lb ed="#C" n="5"/>tione per imperium voluntatis exire in 
+          ac<lb ed="#C" n="6" break="no"/>tum habitus: &amp; hoc apparet verum. Nam 
+          <lb ed="#C" n="7"/>habens habitum fidei sine motiuo per 
+          im<lb ed="#C" n="8" break="no"/>perium voluntatis potest exire in actum 
+          ha<lb ed="#C" n="9" break="no"/>bitus illius.
+        </p>
+        <p xml:id="ja4mor-x12081-d1e546">
+          ¶ Contra. non potest habitua 
+          <lb ed="#C" n="10"/>tus per notitiam intuit iuam exire in actum 
+          <lb ed="#C" n="11"/>quod sortes sit sine notitia intuitiua. ergo non 
+          <lb ed="#C" n="12"/>potest habituatus in demonstratione exire 
+          <lb ed="#C" n="13"/>in actum per imperium voluntatis sine 
+          de<lb ed="#C" n="14" break="no"/>monstratione. Dico quod non est simile. nam 
+          <lb ed="#C" n="15"/>aliud est loqui de necessariis: &amp; de 
+          contingen<lb ed="#C" n="16" break="no"/>tibus. non possum habere notitiam 
+          contin<lb ed="#C" n="17" break="no"/>gentis eiusdem nisi obiectum sit presens: sed 
+          <lb ed="#C" n="18"/>non requiritur in necessariis notitia 
+          intuiti<lb ed="#C" n="19" break="no"/>ua: &amp; ad notitiam eiusdem sufficiunt tria. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

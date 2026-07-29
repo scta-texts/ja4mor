@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 4</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 4</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="134"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x24098"><!-- moralia-t3c4 -->
+        <head xml:id="ja4mor-x24098-Hd1e101">Caput 4</head>
+        <head xml:id="ja4mor-x24098-Hd1e103" type="question-title">
+          De voluntate an possit ferri in 
+          oppositum illius quod est dictatum a recta ratione
+   </head>
+        <p xml:id="ja4mor-x24098-d1e106">
+          <lb ed="#C" n="72"/>¶ De voluntate an possit ferri in 
+          opposi<lb ed="#C" n="73" break="no"/>tum illius quod est dictatum a recta 
+          ratio<lb ed="#C" n="74" break="no"/>ne. Cap. iiii. 
+        </p>
+        <p xml:id="ja4mor-x24098-d1e115">
+          <lb ed="#C" n="75"/>VIsum est quo modo est necessaria 
+          <lb ed="#C" n="76"/>prudentia actualis ad bene mora 
+          <lb ed="#C" n="77"/>iter egendum: quaeritur nunc vtrum 
+          <lb ed="#C" n="78"/>ad verum dictamen prudentiale 
+          <lb ed="#C" n="79"/>necessario consequatur ipsum bene 
+          opera<lb ed="#C" n="80" break="no"/>ri moraliter / hoc est / vtrum possit esse vera 
+          <lb ed="#C" n="81"/>prudentia in intellectu non posito in volum 
+          <lb ed="#C" n="82"/>tate actu / &amp; loquimur hic de prudentia 
+          ac<lb ed="#C" n="83" break="no"/>tuali. Circa hoc sunt varie opiniones. Vna 
+          <lb ed="#C" n="84"/>est sancti Thome in prima secunde. qu. lxx vii. 
+          <lb ed="#C" n="85"/>&amp; Buridani in septimo ethicorum. querit 
+          <lb ed="#C" n="86"/>ipse Buridanus. Vtrum voluntas possit 
+          fer<lb ed="#C" n="87" break="no"/>ri in oppositum illius quod est dictatum 
+          per<lb ed="#C" n="88" break="no"/>rectam rationem. ad quam questionem 
+          re<lb ed="#C" n="89" break="no"/>spondet peraliqua dicta. Primum. 
+          volun<lb ed="#C" n="90" break="no"/>tas non potest ferri in obiectum vt 
+          volun<lb ed="#C" n="91" break="no"/>tas / nisi iudicet intellectus illud esse bonum 
+          <lb ed="#C" n="92"/>secundum rationem vniuersalem boni vel 
+          <pb ed="#P" n="135"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>secundum rationem particularem 
+          bonita<lb ed="#C" n="2" break="no"/>tis / puta delectabilis vel vtilis vel honesti. 
+          <lb ed="#C" n="3"/>Hanc sententiam tenet adam in prima 
+          distin<lb ed="#C" n="4" break="no"/>ctione primi quod ex simplici apprehensione 
+          <lb ed="#C" n="5"/>voluntas vt voluntas non potest ferri in 
+          ob<lb ed="#C" n="6" break="no"/>iectum. &amp; quencunque actum habet exl 
+          simpli<lb ed="#C" n="7" break="no"/>ci apprehensione talis est naturalis. THoc 
+          <lb ed="#C" n="8"/>est contra communem doctrinam Scoti 
+          di<lb ed="#C" n="9" break="no"/>centis quod ex simplici apprehensione 
+          intelle<lb ed="#C" n="10" break="no"/>tuali contingit peccare mortaliter / patet stat 
+          <lb ed="#C" n="11"/>habere tempus ad deliberandum &amp; non 
+          de<lb ed="#C" n="12" break="no"/>liberare &amp; ex tunc exire in actum qui a 
+          mali<lb ed="#C" n="13" break="no"/>litia excusari non potest. 
+        </p>
+        <p xml:id="ja4mor-x24098-d1e189">
+          ¶ Secundum 
+          di<lb ed="#C" n="14" break="no"/>ctum. quamuis sit iudicatum bonum in se &amp; non 
+          <lb ed="#C" n="15"/>sit iudicatum bonum sibi / voluntas non 
+          ne<lb ed="#C" n="16" break="no"/>cessario fertur in illud. dat duo exempla. 
+          Pri<lb ed="#C" n="17" break="no"/>mum. latro iudicat iustitiam bonam &amp; 
+          iu<lb ed="#C" n="18" break="no"/>dicem bonum: sed quia non iudicat iustitiam 
+          <lb ed="#C" n="19"/>fieri esse sibi bonum / ideo non amat 
+          iudi<lb ed="#C" n="20" break="no"/>cem neque iustitiam. Aliud exemplum est 
+          <lb ed="#C" n="21"/>de demone.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e210">
+          ¶ Tertium dictum. qmuis intelle 
+          <lb ed="#C" n="22"/>ctus iudicet obiectum esse sibi bonum / sed 
+          <lb ed="#C" n="23"/>iudicat precise esse sibi bonum secundum vnam 
+          <lb ed="#C" n="24"/>rationem bonitatis &amp; non secundum 
+          om<lb ed="#C" n="25" break="no"/>nem / vel solum iudicat sibi vtile vel delecta 
+          <lb ed="#C" n="26"/>bile non necessario. tunc voluntas fertur in illud 
+          <lb ed="#C" n="27"/>obiectum. patet: quia tunc ad nihil 
+          deserui<lb ed="#C" n="28" break="no"/>ret libertas voluntatis / non potentia pure 
+          <lb ed="#C" n="29"/>naturalis sicut sensus. nam si ad omne 
+          iudi<lb ed="#C" n="30" break="no"/>cium ostendens aliquid esse bonum 
+          alicui<lb ed="#C" n="31" break="no"/>voluntas necessitaretur ad illud ipsa non 
+          es<lb ed="#C" n="32" break="no"/>set libera.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e236">
+          ¶ Quartum dictum. si obiectum 
+          <lb ed="#C" n="33"/>iudicetur solum secundum rationem 
+          vniuer<lb ed="#C" n="34" break="no"/>salem bonitatis: &amp; non secundum aliquam 
+          <lb ed="#C" n="35"/>rationem particularem: non necessario 
+          sequi<lb ed="#C" n="36" break="no"/>tur operatio in voluntate / seu voluntas non 
+          <lb ed="#C" n="37"/>necessario fertur in illud vt ostenditur esse 
+          po<lb ed="#C" n="38" break="no"/>num / non tamen ratione boni honesti / vti 
+          <lb ed="#C" n="39"/>lis / vel delectabilis. Probat ipse buridanus 
+          <lb ed="#C" n="40"/>da ratio particularis plus mouetiquam vniuersa 
+          <lb ed="#C" n="41"/>lis: sed particularis ratio boni non necessitac 
+          <lb ed="#C" n="42"/>voluntatem vt dicit dictum tertium / igitur 
+          <lb ed="#C" n="43"/>a fortiori nec sola ratio vniuersalis ipsiusbo 
+          <lb ed="#C" n="44"/>ni necessitat voluntatem vt feratur in illud. 
+        </p>
+        <p xml:id="ja4mor-x24098-d1e265">
+          <lb ed="#C" n="45"/>¶ Quintum dictum. quando intellectus 
+          iu<lb ed="#C" n="46" break="no"/>dicat obiectum esse bonum secundum omnin¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>modam rationem bonitatis etiam in specia 
+          <lb ed="#C" n="48"/>li non certitudinaliter sed opinatiue / adhuc 
+          <lb ed="#C" n="49"/>voluntas non necessario fertur in illud / sed 
+          <lb ed="#C" n="50"/>potest discutere vt efficiatur certus. hoc est 
+          <lb ed="#C" n="51"/>si iudicat illud esse bonum secundum vn 
+          iuer<lb ed="#C" n="52" break="no"/>salem rationem bonitatis pariter &amp; 
+          particu<lb ed="#C" n="53" break="no"/>larem / scilicet quod sit honestum vtile &amp; 
+          dele<lb ed="#C" n="54" break="no"/>ctabile: cum hoc tamen dubitat an ita sit non 
+          <lb ed="#C" n="55"/>necessario fertur voluntas in obiectum sic 
+          <lb ed="#C" n="56"/>sub dubio ostensum.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e296">
+          ¶ Vltimum dictum in 
+          <lb ed="#C" n="57"/>quo iacet tota difficultas. Quandocunque 
+          in<lb ed="#C" n="58" break="no"/>tellectus certitudinalcirer &amp; sine dubio aliquo 
+          <lb ed="#C" n="59"/>iudicat aliquod obiectum esse bonum 
+          secun<lb ed="#C" n="60" break="no"/>dum omnimodam rationem bonitatis tam in 
+          <lb ed="#C" n="61"/>vniuersali quam in particulari &amp; nullam inuenit 
+          <lb ed="#C" n="62"/>rationem mali / sed iudicat illud esse 
+          simpli<lb ed="#C" n="63" break="no"/>citer bonum / &amp; similiter secundum 
+          omnen<lb ed="#C" n="64" break="no"/>rationem esse bonum &amp; nullo modo malum 
+          <lb ed="#C" n="65"/>tunc voluntas non potest non ferri in illud 
+          <lb ed="#C" n="66"/>obiectum. &amp; in isto satis concordat 
+          ipsebu<lb ed="#C" n="67" break="no"/>ridanus cum sancto Thoma. &amp; ista est 
+          pro<lb ed="#C" n="68" break="no"/>positio buridani quod si intellectus iudicet 
+          de<lb ed="#C" n="69" break="no"/>tali obiecto certitudinaliter quod sit bonum se 
+          <lb ed="#C" n="70"/>cundum omnimodam rationem bonitatis 
+          <lb ed="#C" n="71"/>tam in particulari quam in vniuersali &amp; nullam 
+          <lb ed="#C" n="72"/>reperit rationem malicie ad tale dictamemn 
+          ne<lb ed="#C" n="73" break="no"/>cessario sequitur bene operari in ipsa volum 
+          <lb ed="#C" n="74"/>tate. &amp; hoc expresse dicit sanctus Thomas. 
+          <lb ed="#C" n="75"/>tamen aliqui volunt eum glosare: imo ipse 
+          <lb ed="#C" n="76"/>metid e. secunde. qu. xt. articulo secundo ait quod 
+          vo<lb ed="#C" n="77" break="no"/>luntas necessitatur ad specificationem actus 
+          <lb ed="#C" n="78"/>non tamen ad exercitium actus / sic scilicet quod 
+          <lb ed="#C" n="79"/>non necessario habet actum seu quod non 
+          neces<lb ed="#C" n="80" break="no"/>sario vult illud / sed potest non velle illud 
+          <lb ed="#C" n="81"/>&amp; suspendere actum suum circa illud. 
+          tamen<lb ed="#C" n="82" break="no"/>non potest nolle illud. &amp; ideo necessitatur 
+          <lb ed="#C" n="83"/>ad non nolendum / &amp; hoc est necessitari ad 
+          <lb ed="#C" n="84"/>specificationem actus. Buridanus enim probat 
+          <lb ed="#C" n="85"/>suum dictum / quia dicit quod vnusquisque 
+          expe<lb ed="#C" n="86" break="no"/>ritur in se quod quando videt &amp; iudicat aliquid 
+          <lb ed="#C" n="87"/>esse sibi simpliciter &amp; secundum omnem 
+          ra<lb ed="#C" n="88" break="no"/>tionem bonum sibi &amp; nullo modo esse 
+          ma<lb ed="#C" n="89" break="no"/>lum nec sibi nec alteri: non potest non velle 
+          <lb ed="#C" n="90"/>illud. Item vt in tertio probauit / quando prae 
+          <lb ed="#C" n="91"/>sentantur per intellectum voluntati duo 
+          bo<lb ed="#C" n="92" break="no"/>na voluntas non potest velle minus relicto 
+          <pb ed="#P" n="136"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>maiori bono. igitur illud quod ostenditur 
+          <lb ed="#C" n="2"/>ei simpliciter &amp; maxime bonum &amp; nullo 
+          mo<lb ed="#C" n="3" break="no"/>do malum necessitabit eam ad illud 
+          volen<lb ed="#C" n="4" break="no"/>dum.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e390">
+          ¶ Item voluntas necessario fertur in finem 
+          <lb ed="#C" n="5"/>in particulari sibi ostensum: igitur ostensio 
+          <lb ed="#C" n="6"/>melioris finis necessitat voluntatem ad omit 
+          <lb ed="#C" n="7"/>tendum minus bonum finem: &amp; 
+          simplici<lb ed="#C" n="8" break="no"/>ter &amp; summe bonus finis necessitat 
+          simplici<lb ed="#C" n="9" break="no"/>ter eam. &amp; hec est sententia buridani quam 
+          <lb ed="#C" n="10"/>cepit etiam a sancto thoma:
+        </p>
+        <p xml:id="ja4mor-x24098-d1e406">
+          ¶ Sed occham 
+          <lb ed="#C" n="11"/>impugnat hanc opinionem. &amp; primo 
+          no<lb ed="#C" n="12" break="no"/>tat quod quattuor modis capitur prudentia. 
+          <lb ed="#C" n="13"/>Vno modo pro notitia directiua operatio 
+          <lb ed="#C" n="14"/>nis siue talis notitia sit vniuersalis siue 
+          par<lb ed="#C" n="15" break="no"/>ticularis siue acquisita per disciplinam 
+          siue<lb ed="#C" n="16" break="no"/>per experientiam. Exemplum / hoc iudicium 
+          <lb ed="#C" n="17"/>benefactori beenefaciendum est / est prudentia / 
+          <lb ed="#C" n="18"/>omnis iracundus est per dulcia verba 
+          miti<lb ed="#C" n="19" break="no"/>gandus / istud iudicium potest haberi per 
+          ex<lb ed="#C" n="20" break="no"/>perientiam. primum vero per doctrinam &amp; 
+          <lb ed="#C" n="21"/>exper ientiam. Alio modo capitur 
+          pruden<lb ed="#C" n="22" break="no"/>tia pro notitia particulari alicuius 
+          particu<lb ed="#C" n="23" break="no"/>laris operationis directiua sumpta ex 
+          vni<lb ed="#C" n="24" break="no"/>uersali notitia seu propositione cum vna 
+          mi<lb ed="#C" n="25" break="no"/>nore singulari. exemplum / vt istud iudicium 
+          <lb ed="#C" n="26"/>huic benefactori benefaciendum est / est 
+          pru<lb ed="#C" n="27" break="no"/>dentia isto modo: quia ex isto vniuersali 
+          om<lb ed="#C" n="28" break="no"/>ni benefactori benefaciendum est cum ista 
+          <lb ed="#C" n="29"/>particulari iste est benefactor potest 
+          inferri<lb ed="#C" n="30" break="no"/>illa. Tertio modo capitur pro notitia parti 
+          <lb ed="#C" n="31"/>culari directiua alicuius operationis 
+          parti<lb ed="#C" n="32" break="no"/>cularis siue habeatur pet experientiam siue 
+          <lb ed="#C" n="33"/>per disciplinam. vt ista. hic iracundus 
+          leni<lb ed="#C" n="34" break="no"/>bus verbis est mitigandus potest haberi vtro 
+          <lb ed="#C" n="35"/>que modo. Quarto modo capitur pro aggre 
+          <lb ed="#C" n="36"/>gato ex omnibus notitiis tam vniuersalibus 
+          <lb ed="#C" n="37"/>quam particularibus directiuis operationum 
+          hu<lb ed="#C" n="38" break="no"/>manarum id est pertinentibus ad vitam huma 
+          <lb ed="#C" n="39"/>nam. Tunc nititur probare contra sanctum 
+          <lb ed="#C" n="40"/>Thomam / quod non sit vnica prudentia 
+          om<lb ed="#C" n="41" break="no"/>nium humanarum operationum / quia cum 
+          <lb ed="#C" n="42"/>prudentia vnius stat error alterius / vt cum 
+          <lb ed="#C" n="43"/>prudentia castitatis stat error temperantie 
+          <lb ed="#C" n="44"/>vel iustitie: igitur non est eadem prudentia 
+          <lb ed="#C" n="45"/>vtranque virtutem dirigens.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e485">
+          ¶ His 
+          supposi<lb ed="#C" n="46" break="no"/>tis ponit aliquas propositiones. Prima pro¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>impugnatione opinionis precedentis. Ad 
+          <lb ed="#C" n="48"/>prudentiam primo modo dictam non 
+          ne<lb ed="#C" n="49" break="no"/>cessario sequitur operari virtuose &amp; 
+          confor<lb ed="#C" n="50" break="no"/>miter ad illam. probatur primo: quia 
+          quan<lb ed="#C" n="51" break="no"/>docunque est aliquis actus qui necessario 
+          ne<lb ed="#C" n="52" break="no"/>cessitate naturali sequitur ad illum cui 
+          con<lb ed="#C" n="53" break="no"/>formatur non est primo laudabilis / sed solum 
+          <lb ed="#C" n="54"/>secundario propter laudationem actus 
+          pri<lb ed="#C" n="55" break="no"/>mi: igitur actus voluntatis non erit primo 
+          <lb ed="#C" n="56"/>laudabilis si necessario sequatur ad actum intel 
+          <lb ed="#C" n="57"/>lectus: sed primo laudabilis esset actus 
+          intel<lb ed="#C" n="58" break="no"/>lectus. &amp; hoc est contra vltimum dictum 
+          Bu<lb ed="#C" n="59" break="no"/>ridani. &amp; eandem rationem sumebamus ad 
+          <lb ed="#C" n="60"/>impugnandum sanctum Thomam de suo 
+          <lb ed="#C" n="61"/>precipere deducto ab actu iudicandi. vnde 
+          <lb ed="#C" n="62"/>si actus voluntatis qui conformatur dictami 
+          <lb ed="#C" n="63"/>ni prudentiali intellectus necessario sequitur 
+          <lb ed="#C" n="64"/>ad illud dictamen / hoc est si ad illud iudicium 
+          <lb ed="#C" n="65"/>quo iudicatur hoc esse bonum necessario 
+          se<lb ed="#C" n="66" break="no"/>quatur electio in voluntate: talis electio non 
+          <lb ed="#C" n="67"/>est primo laudabilis id est laudabilitate propria / 
+          <lb ed="#C" n="68"/>sed hoc est falsum / immo alias exterior actus 
+          <lb ed="#C" n="69"/>adderet bonitatem vel malitiam super inte 
+          <lb ed="#C" n="70"/>riorem quod non est verum. Nam 
+          quan<lb ed="#C" n="71" break="no"/>docunque sunt duo actus &amp; ad primum 
+          ne<lb ed="#C" n="72" break="no"/>cessario sequitur secundus / ille secundus non 
+          <lb ed="#C" n="73"/>est immediate in potestate voluntatis neque 
+          <lb ed="#C" n="74"/>immediate liber / sed libertate prioris: 
+          pro<lb ed="#C" n="75" break="no"/>pterea actus exterior est omnino pure natu 
+          <lb ed="#C" n="76"/>ralis in se. similiter actus sensitiui sunt pure 
+          <lb ed="#C" n="77"/>naturales in se quamuis sint liberi antecedenter 
+          <lb ed="#C" n="78"/>seu in sua causa. sed si ad istud dictamen 
+          ne<lb ed="#C" n="79" break="no"/>cessario sequatur illa volitio: talis erit in se 
+          <lb ed="#C" n="80"/>pure naturalis / quod est falsum / quia 
+          opor<lb ed="#C" n="81" break="no"/>teret concedere quod operationes intellectus sunt 
+          <lb ed="#C" n="82"/>per prius in potestate voluntatis quam operatio 
+          <lb ed="#C" n="83"/>nes ipsius voluntatis. Ideo ad prud entiam 
+          <lb ed="#C" n="84"/>primo modo actualem non necessario sequi 
+          <lb ed="#C" n="85"/>tur recta electio in voluntate. ideo satis 
+          im<lb ed="#C" n="86" break="no"/>pugnatur vltimum dictum Euridani &amp; 
+          tho<lb ed="#C" n="87" break="no"/>me.
+        </p>
+        <p xml:id="ja4mor-x24098-d1e581">
+          ¶ Secunda propositio. ad prudentiam aut 
+          <lb ed="#C" n="88"/>secundo modo aut tertio modo dictam non 
+          <lb ed="#C" n="89"/>necessario sequitur operari virtuose in 
+          vo<lb ed="#C" n="90" break="no"/>luntate. hoc est / ad notitiam singularem 
+          di<lb ed="#C" n="91" break="no"/>rectiuam particularis operationis siue 
+          ha<lb ed="#C" n="92" break="no"/>beatur pet disciplinam siue per experientiam 
+          <pb ed="#P" n="137"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>non necessario sequitur electio voluntatis 
+          <lb ed="#C" n="2"/>conformis illi prudentie. Probatur vt prius 
+          <lb ed="#C" n="3"/>&amp; in sola ista propositione contradicit sancto 
+          <lb ed="#C" n="4"/>Thome &amp; non in prima / quia sanctus Tho. 
+          <lb ed="#C" n="5"/>mas dicit quod voluntas necessario se conformat 
+          <lb ed="#C" n="6"/>dictamini prudentiali in particulari. &amp; dicit 
+          <lb ed="#C" n="7"/>quod non necessitatur ad conformandum se 
+          pru<lb ed="#C" n="8" break="no"/>dentie vniuersali / &amp; ideo conuenit cum 
+          Oc<lb ed="#C" n="9" break="no"/>cham in prima propositione sed non in 
+          secun<lb ed="#C" n="10" break="no"/>da in qua dicit / quod nullo modo necessitatur 
+          <lb ed="#C" n="11"/>a particulari. Et ad auctoritatem Aristo. omnis 
+          <lb ed="#C" n="12"/>malus ignorans. &amp; formatur sic 
+          argumen<lb ed="#C" n="13" break="no"/>tum. non potest esse malum in voluntate quin 
+          <lb ed="#C" n="14"/>sit error in intellectu: igitur nec potest esse 
+          bo<lb ed="#C" n="15" break="no"/>num in voluntate quin sit prudentia in 
+          intel<lb ed="#C" n="16" break="no"/>lectu. igitur nullus potest se difformare 
+          pru<lb ed="#C" n="17" break="no"/>dentie: ergo si habeat perfectam prudentiam 
+          <lb ed="#C" n="18"/>erit perfecta electio. Nam dicit sanctus Tho. 
+          <lb ed="#C" n="19"/>quod prudentia non solum importat noticiam 
+          <lb ed="#C" n="20"/>vniuersalem sed etiam particularem: ideo non 
+          po<lb ed="#C" n="21" break="no"/>test esse mala electio quin sit error in 
+          particu<lb ed="#C" n="22" break="no"/>lari. Ideo dicit / omnis malus ignorans. Ad 
+          <lb ed="#C" n="23"/>istud argumentum quando concederetur solum 
+          pro<lb ed="#C" n="24" break="no"/>bat quod non necessitatur ad specificationem 
+          a<lb ed="#C" n="25" break="no"/>ctus non tamen ad actum / hoc est / solum 
+          pro<lb ed="#C" n="26" break="no"/>bat quod stante prudentia necessitatur voluntas 
+          <lb ed="#C" n="27"/>ad non volendum contrarium vel ad non 
+          nolen<lb ed="#C" n="28" break="no"/>dnm contra illam / ideo non probat qu in posset 
+          <lb ed="#C" n="29"/>se suspendere ab actu conformi / ita quod 
+          rema<lb ed="#C" n="30" break="no"/>neret libertas ad minus contradictionis / &amp; 
+          <lb ed="#C" n="31"/>non probat quin ad minus stante prudentia 
+          <lb ed="#C" n="32"/>posset peccare peccato omissionis. immo 
+          di<lb ed="#C" n="33" break="no"/>co quod etiam peccato transgressionis. Ideo ad 
+          <lb ed="#C" n="34"/>argumentum dato quod non probet omnino 
+          inten<lb ed="#C" n="35" break="no"/>tum)/ranendetur negando antecedens / immo 
+          stan<lb ed="#C" n="36" break="no"/>te prudentia siue prudentiali dictamine 
+          de<lb ed="#C" n="37" break="no"/>aliquo obiecto / stat mala electio de eodem 
+          <lb ed="#C" n="38"/>&amp; auctoritatem exponit Occham in 
+          quar<lb ed="#C" n="39" break="no"/>to / quod omnis malus ignorans saltem 
+          dispositi<lb ed="#C" n="40" break="no"/>ue: quia omnis talis habet dispositionem quam 
+          <lb ed="#C" n="41"/>si continuet incidet in multas ignorantias &amp; 
+          <lb ed="#C" n="42"/>errores / quia malicia hominis excecat intel 
+          <lb ed="#C" n="43"/>lectum. non tamen oportet quod semper sit 
+          exce<lb ed="#C" n="44" break="no"/>catio seu error tunc. Sed est difficulcas 
+          sup<lb ed="#C" n="45" break="no"/>posito quod sit tale iudicium in intellectu sicuc 
+          <lb ed="#C" n="46"/>ponit Euridanus in vltio dicto an stet no¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>litio obiecti / hoc est an voluntas possit 
+          ha<lb ed="#C" n="48" break="no"/>bere nole op oositum. videtur quod non / quia 
+          vo<lb ed="#C" n="49" break="no"/>luntas non potest ferri nisi in bonum. igitur cum 
+          <lb ed="#C" n="50"/>hoc sit iudicatum bonum / sequitur quod non 
+          po<lb ed="#C" n="51" break="no"/>test nolle illud. Respondent comuniter omnes 
+          anti<lb ed="#C" n="52" break="no"/>qui quod non / quia voluntas non potest nolle 
+          ali<lb ed="#C" n="53" break="no"/>quid nisi sub: atione mali / hoc est / non potest 
+          <lb ed="#C" n="54"/>nolle obiectum in quo nulis apparet ratio 
+          <lb ed="#C" n="55"/>malitie / neque velle obiectum in quo nulla 
+          ap<lb ed="#C" n="56" break="no"/>paret ratio bonitatis / &amp; ista est communis 
+          <lb ed="#C" n="57"/>opinio. tamen dicit Occham in fine certii/ 
+          <lb ed="#C" n="58"/>quod potest nolle isto stante. &amp; quando dicitur 
+          <lb ed="#C" n="59"/>quod nullus potest aliquid nolle nisi sub ratio 
+          <lb ed="#C" n="60"/>ne mali / &amp; non potest aliquid velle nisi sub 
+          <lb ed="#C" n="61"/>ratione boni / exponit quod intelligitur quod 
+          nihil<lb ed="#C" n="62" break="no"/>potest velle nisi sub ratione volibilitatis 
+          <lb ed="#C" n="63"/>&amp; nihil potest nolle nisi sub ratione 
+          nolibili<lb ed="#C" n="64" break="no"/>tatis / &amp; dicit quod ratio volibilitatis &amp; 
+          nolibili<lb ed="#C" n="65" break="no"/>tatis est ens: ideo potest illud nolle sub 
+          rain<lb ed="#C" n="66" break="no"/>ne entis: licet de facto nulla ratio mali 
+          appa<lb ed="#C" n="67" break="no"/>reat in illo. &amp; hec dicta de prudentia &amp; 
+          actu<lb ed="#C" n="68" break="no"/>eius sufficiant. iSed quanestio est bona an deuas 
+          <lb ed="#C" n="69"/>possit diligi a nobis secundum vnam 
+          ratio<lb ed="#C" n="70" break="no"/>nem &amp; secundum aliam odiri. &amp; hoc apparet 
+          <lb ed="#C" n="71"/>verum / sicut eiusdem obiecti habetur 
+          scien<lb ed="#C" n="72" break="no"/>tia &amp; opinio per diuersa media. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

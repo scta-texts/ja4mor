@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 29</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 29</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="187"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x35722"><!-- moralia-t3c29 -->
+        <head xml:id="ja4mor-x35722-Hd1e101">Caput 29</head>
+        <head xml:id="ja4mor-x35722-Hd1e103" type="question-title">De punitione peccatorum</head>
+        <p xml:id="ja4mor-x35722-d1e106">
+          <lb ed="#C" n="73"/>¶ De punitione peccatorum. Cap. xxix.
+        </p>
+        <p xml:id="ja4mor-x35722-d1e111">
+          <lb ed="#C" n="74"/>POsitis peccatorum diuisionibus 
+          <lb ed="#C" n="75"/>finaliter restat videre de punitione 
+          <lb ed="#C" n="76"/>peccatorum. &amp; primo an deus 
+          sem<lb ed="#C" n="77" break="no"/>per punsar quecunque peccata citra 
+          <lb ed="#C" n="78"/>condignum: &amp; an sit eadem proportio 
+          pe<lb ed="#C" n="79" break="no"/>narum qualis est proportio culparum. &amp; iste 
+          <lb ed="#C" n="80"/>sunt due precipue difficultates in hac 
+          mate<lb ed="#C" n="81" break="no"/>ria. Quantum ad primum est apparentia quod non / 
+          <lb ed="#C" n="82"/>&amp; arguitur primo sic. aliquando pena est 
+          pe<lb ed="#C" n="83" break="no"/>ior quam culpa sit mala: ergo deus non punit 
+          ci<lb ed="#C" n="84" break="no"/>tra condignum immo supra condignum. 
+          <lb ed="#C" n="85"/>antecedens patet / pena damni quam habent 
+          <lb ed="#C" n="86"/>paruuli est carentia beatitudinis debite 
+          ines<lb ed="#C" n="87" break="no"/>se: sed illa est peior quam carentia iustitie 
+          origi<lb ed="#C" n="88" break="no"/>nalis debite inesse: quia beatitudo est 
+          meli<lb ed="#C" n="89" break="no"/>or quam iustitia originalis. ergo etiam carentia 
+          <lb ed="#C" n="90"/>seu priuatio beatitudiuis est peior quam 
+          priua<lb ed="#C" n="91" break="no"/>tio iustitie originalis. consequentia tenet / 
+          <lb ed="#C" n="92"/>quia vt in pluribus supposito debito priua¬ 
+          <pb ed="#P" n="188"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tio melioris habitus est peior quam priuatio 
+          ha<lb ed="#C" n="2" break="no"/>bitus minus boni: ergo videtur quod 
+          paruuli<lb ed="#C" n="3" break="no"/>decedentes cum originali / supra condignum 
+          <lb ed="#C" n="4"/>puniantur. Quantum ad secundam 
+          difficul<lb ed="#C" n="5" break="no"/>tatem. videlicet an sit eadem proportio 
+          pe<lb ed="#C" n="6" break="no"/>narum &amp; culparum. apparet quod non / &amp; 
+          ca<lb ed="#C" n="7" break="no"/>pio duos scilicet sortem &amp; platonem. sortes 
+          de<lb ed="#C" n="8" break="no"/>cedit in duobus peccatis scilicet in originali &amp; 
+          <lb ed="#C" n="9"/>mortaliscilicet simplici fornicatione / &amp; plato 
+          de<lb ed="#C" n="10" break="no"/>cedit precise in vno mortali scilicet simplici 
+          for<lb ed="#C" n="11" break="no"/>nicatione eque graui cum fornicatione 
+          sor<lb ed="#C" n="12" break="no"/>tis. isto casu sortes decedit in pluribus 
+          pecca<lb ed="#C" n="13" break="no"/>tis quam prolato / &amp; vnum istorum peccatorum est 
+          <lb ed="#C" n="14"/>eque graue sicut peccatum platois: &amp; tamen 
+          <lb ed="#C" n="15"/>sortes non plus punitur quam prolato. Patet / 
+          sor<lb ed="#C" n="16" break="no"/>tes non plus punitur quam plato pena damni in 
+          <lb ed="#C" n="17"/>mo equaeliter: nequoe plus punitur quam plato pena 
+          sen<lb ed="#C" n="18" break="no"/>sus (qum pena sensus solum mortali correspondet) 
+          <lb ed="#C" n="19"/>ergo simplicier sortes non plus punitur quam punia 
+          <lb ed="#C" n="20"/>tur plato: ergo non oportet quod secundum 
+          propor<lb ed="#C" n="21" break="no"/>tionem peccatorum in quibus decedunt 
+          ali<lb ed="#C" n="22" break="no"/>qui duo sit proportio penarum quibus 
+          pu<lb ed="#C" n="23" break="no"/>niuntur.
+        </p>
+        <p xml:id="ja4mor-x35722-d1e209">
+          ¶ Pro solutione istarum difficulta 
+          <lb ed="#C" n="24"/>tum notandum quod in peccato actuali tria sunt 
+          <lb ed="#C" n="25"/>consideranda. Primum est ipsum peccatum 
+          <lb ed="#C" n="26"/>quo actualiter peccatur siue ille actus 
+          pecca<lb ed="#C" n="27" break="no"/>ti. secundum est indignitas ad beaticudinem / 
+          <lb ed="#C" n="28"/>&amp; dignitas ad penam aliquam seu 
+          obliga<lb ed="#C" n="29" break="no"/>tio seu reatus quod idem est / qui reatus 
+          con<lb ed="#C" n="30" break="no"/>sequitur ipsum peccatum / &amp; remanet in 
+          pec<lb ed="#C" n="31" break="no"/>catore transeunte actu peccati. Tertium est 
+          ip<lb ed="#C" n="32" break="no"/>sa pena que postea inffigitur ratione 
+          pecca<lb ed="#C" n="33" break="no"/>ti precedentis etiam posterior adminus 
+          na<lb ed="#C" n="34" break="no"/>tura ipso reatu. &amp; inter ista est ordo talis quod 
+          <lb ed="#C" n="35"/>primum est peius quam secundum videlicet 
+          ac<lb ed="#C" n="36" break="no"/>tus peccati vel peccatum siue omissio siue 
+          con<lb ed="#C" n="37" break="no"/>missio est peius quam indignitas ad vitam 
+          eter<lb ed="#C" n="38" break="no"/>nam &amp; quam dignitas ad penam siue sensus siue 
+          <lb ed="#C" n="39"/>damni qua efficitur dignus: &amp; illud secundum 
+          <lb ed="#C" n="40"/>est pena primi / immo primum est etiam 
+          pe<lb ed="#C" n="41" break="no"/>na sui ipsius. patet / quia primum es: peccatum 
+          <lb ed="#C" n="42"/>habet quandam malitiam in se seclusa etiam 
+          <lb ed="#C" n="43"/>malitia reatus / ita quod si ex illo actuali 
+          pecca<lb ed="#C" n="44" break="no"/>to(quod est possibile)/ non sequaeretur talis 
+          re<lb ed="#C" n="45" break="no"/>atus: adhuc illud primum esset malum in se / 
+          <lb ed="#C" n="46"/>&amp; fugibile. &amp; secundumscilicet reatus ad eternam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>penam: vel indignitas glorie future sequitur 
+          <lb ed="#C" n="48"/>&amp; oritur precise ex malitia actus. ergo illud 
+          <lb ed="#C" n="49"/>primumsiet malitia actualis peccati est 
+          fugi<lb ed="#C" n="50" break="no"/>bilius quam secundum id est reatus ad penam 
+          eter<lb ed="#C" n="51" break="no"/>nam. quemadmodum notitia premissarum est 
+          <lb ed="#C" n="52"/>perfectior quam notitia conclusionis: ita illud 
+          <lb ed="#C" n="53"/>primum ad quod sequitur aliud: est peius &amp; 
+          <lb ed="#C" n="54"/>fugibilius quam secundum. Vtra est notandum 
+          <lb ed="#C" n="55"/>quod illud secundum est pena. Vnde duplex est 
+          <lb ed="#C" n="56"/>penascilicet pena damni&amp; pena sensus in actua 
+          <lb ed="#C" n="57"/>li peccato. preterea duplex est pena scilicet 
+          con<lb ed="#C" n="58" break="no"/>tracta: &amp; inflicta. pena inflicta / est illa quam 
+          <lb ed="#C" n="59"/>deus infigit / vel per se vel mediantibus 
+          de<lb ed="#C" n="60" break="no"/>monibus &amp; causis secundis / vt pena sensus 
+          <lb ed="#C" n="61"/>quam patiuntur damnati. Sed pena 
+          contra<lb ed="#C" n="62" break="no"/>cta seu derelicta seu permissa (quod idem est 
+          <lb ed="#C" n="63"/>est illud quod sequitur propter ablationem 
+          <lb ed="#C" n="64"/>auxilii dei specialis seu propter derelictionem / 
+          <lb ed="#C" n="65"/>vel permissionem a deo factam. Nam ratio 
+          <lb ed="#C" n="66"/>ne peccati precedentis deus aufert suum 
+          au<lb ed="#C" n="67" break="no"/>xilium speciale a creatura / &amp; permittit illam 
+          <lb ed="#C" n="68"/>agere quicquid vult contra rectam rationem / 
+          <lb ed="#C" n="69"/>&amp; illud peccatum perpetratum ratione 
+          ab<lb ed="#C" n="70" break="no"/>lationis auxilii specialis vel derelictionis: 
+          seu<lb ed="#C" n="71" break="no"/>illud bonum quod non agit quod alias ageret 
+          <lb ed="#C" n="72"/>vocatur pena contracta seu derelicta seu 
+          pr<lb ed="#C" n="73" break="no"/>missa / vt sortes cadens in mortale / habet 
+          pe<lb ed="#C" n="74" break="no"/>nam infictam: &amp; cum hoc deus eum 
+          derelin<lb ed="#C" n="75" break="no"/>quit non ipsum adiuuando / &amp; permittit eum 
+          <lb ed="#C" n="76"/>exire in malas operationes / puta in odium 
+          <lb ed="#C" n="77"/>sui / in murmurationem contra deum: in 
+          esti<lb ed="#C" n="78" break="no"/>mation em quod iniuste punitur: &amp; nihil 
+          boni<lb ed="#C" n="79" break="no"/>agit / omissio illoruin bonorum est sibi 
+          ma<lb ed="#C" n="80" break="no"/>la &amp; actus sunt pene contracte &amp; non 
+          infli<lb ed="#C" n="81" break="no"/>cte a deo. Cum ergo queritur / vtrum aliquis 
+          <lb ed="#C" n="82"/>puniatur semper citra condignum. Dico 
+          pri<lb ed="#C" n="83" break="no"/>mo: quod pena inflicta semper punitur quis 
+          ci<lb ed="#C" n="84" break="no"/>tra condignum immo non posset deus de 
+          sua<lb ed="#C" n="85" break="no"/>potentia punire peccatum ad condignum 
+          <lb ed="#C" n="86"/>pena inflicta. Patet / deus non potest facere 
+          <lb ed="#C" n="87"/>quod pena inflicta sit peccatum &amp; malum 
+          cul<lb ed="#C" n="88" break="no"/>pe: sed solum malum penale. sed sic est quod quo 
+          <lb ed="#C" n="89"/>cunque malo pene inflicte quodcunque malum 
+          <lb ed="#C" n="90"/>culpe est in infinitum peius &amp; fugibilius. 
+          er<lb ed="#C" n="91" break="no"/>go deus non potest facere quod pena inflicta 
+          pu<lb ed="#C" n="92" break="no"/>niatur ad condignum immo in infinitum 
+          <pb ed="#P" n="189"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>minus citra condignum. nam implicat 
+          con<lb ed="#C" n="2" break="no"/>tradictionem quod sit pena inflicta &amp; sit 
+          pecca<lb ed="#C" n="3" break="no"/>tum / immo de necessitate: si est inflicta est 
+          tan<lb ed="#C" n="4" break="no"/>tum pena: sed implicat contradictionem quod 
+          <lb ed="#C" n="5"/>inter duo sit equalitas: &amp; quod vnum sit 
+          culpa<lb ed="#C" n="6" break="no"/>&amp; aliud pena. immo quicunque gradus cul 
+          <lb ed="#C" n="7"/>pe est in infinitum peior quam infinita pena: 
+          si<lb ed="#C" n="8" break="no"/>cut quilibet gradus albedinis est in infinitum 
+          <lb ed="#C" n="9"/>perfectior infinita nigredine: sed inter actum 
+          <lb ed="#C" n="10"/>peccati &amp; illud quod est solum penale nul 
+          <lb ed="#C" n="11"/>la est proportio / immo vnum excedit alid 
+          <lb ed="#C" n="12"/>improportionabiliter. ideo non potest 
+          fie<lb ed="#C" n="13" break="no"/>ri quod inter illasit equalitas. igitur. Sed 
+          diffi<lb ed="#C" n="14" break="no"/>cultas est vtrum sit aliqua pena permissa / dere 
+          <lb ed="#C" n="15"/>licta / vel contracta / aliquando ita fugibilis 
+          <lb ed="#C" n="16"/>sicut peccatum cuius est pena. dico quod sic / &amp; 
+          <lb ed="#C" n="17"/>deus non est auctor talis pene: sed ille qu 
+          pec<lb ed="#C" n="18" break="no"/>cat. ideo non est inconueniens peccatorem 
+          <lb ed="#C" n="19"/>propter demeritum minoris peccati cadere 
+          <lb ed="#C" n="20"/>in maius peccatum / &amp; per consequens non 
+          <lb ed="#C" n="21"/>est inconueniens quod pena contracta excedat 
+          <lb ed="#C" n="22"/>illud peccatum cuius est pena. immo Dio 
+          <lb ed="#C" n="23"/>ny. in fine quarti dicit quod damnati grauius 
+          <lb ed="#C" n="24"/>peccant in inferno quam fecerunt in via / nec est 
+          <lb ed="#C" n="25"/>in conueniens quantum ad penam contractam 
+          <lb ed="#C" n="26"/>quod illa sit peior quam culpa. cum ergo queritur 
+          <lb ed="#C" n="27"/>an puniatur citra condignum / dico quod sic 
+          pe<lb ed="#C" n="28" break="no"/>na inficta: sed pena contracta aut permissa 
+          <lb ed="#C" n="29"/>non est inconueniens quod puniatur ad 
+          condi<lb ed="#C" n="30" break="no"/>gnum immo supra condignum. ita quod aliquam 
+          <lb ed="#C" n="31"/>pena eius sit fugibilior quam fuerit peccatum 
+          prae<lb ed="#C" n="32" break="no"/>cedens. sed pena inflicta semper est minor quam 
+          <lb ed="#C" n="33"/>fuerit culpa. nam quicquid non est culpa quam 
+          <lb ed="#C" n="34"/>tuncunque fuerit penale: est in infinitum minus 
+          <lb ed="#C" n="35"/>quam quecunque culpa quantuncunque parua. hoc 
+          <lb ed="#C" n="36"/>est si tota latitudo pene poneretur ex vna 
+          per<lb ed="#C" n="37" break="no"/>te: &amp; tota latitudo culpe ex altera: tunc dico 
+          <lb ed="#C" n="38"/>quod minimus gradus culpe in infinitum 
+          exce<lb ed="#C" n="39" break="no"/>dit totam latitudinem pene &amp; est in 
+          infini<lb ed="#C" n="40" break="no"/>tum fugibilior quam tota latitudo pene inficte 
+          <lb ed="#C" n="41"/>ideo non potest cul pa quantum ad penam 
+          infli<lb ed="#C" n="42" break="no"/>ctam ad condignum puniri. &amp; sic necessario 
+          <lb ed="#C" n="43"/>semper punitur citra condignum. Sed 
+          con<lb ed="#C" n="44" break="no"/>tra hoc arguitur sic / sit sortes qui peccato 
+          a<lb ed="#C" n="45" break="no"/>liquo peccauit / pro tali peccato duplici 
+          pe<lb ed="#C" n="46" break="no"/>na punitur scilicet pena damni / &amp; pena sensus. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>Nam pena damni qua punitur / est carentia 
+          <lb ed="#C" n="48"/>beatitudinis. &amp; illa est sorti peior quam sua 
+          culpa<lb ed="#C" n="49" break="no"/>ergo punitur pr sua culpa supra codignum. consequentia est 
+          <lb ed="#C" n="50"/>certa. patet antecedens / aliquis actus in hac via 
+          <lb ed="#C" n="51"/>elicitus est eque bonus in suo genere sicut 
+          ip<lb ed="#C" n="52" break="no"/>sa culpaest mala in suo genere. quia potest 
+          <lb ed="#C" n="53"/>elici actus contrarius cum tanto conatu sicut 
+          <lb ed="#C" n="54"/>elicitur culpa. sed sic est quod beatitudo quocum 
+          <lb ed="#C" n="55"/>que actu bono in hac vita elicito est melior: 
+          <lb ed="#C" n="56"/>ergo eius carentia erit peior quam sit iste actus 
+          <lb ed="#C" n="57"/>malus in hac vita elicitus. vel sic / stat actum 
+          <lb ed="#C" n="58"/>esse ita bonum in genere bonitatis sicut cul 
+          <lb ed="#C" n="59"/>pa est mala in genere malitie. sed beatitudo 
+          <lb ed="#C" n="60"/>est melior elicienti actum quam sit ei actus bonus. 
+          <lb ed="#C" n="61"/>ergo etiam carentia illius beatitudinis erit 
+          <lb ed="#C" n="62"/>peior isti quam sit sua culpa quam committit in 
+          <lb ed="#C" n="63"/>hac vita. Exem plum. sit sortes qui pro hac 
+          <lb ed="#C" n="64"/>hora tenetur diligere platonem / ipse non 
+          di<lb ed="#C" n="65" break="no"/>ligit. beatitudo quam haberet pro actu 
+          di<lb ed="#C" n="66" break="no"/>lectionis esset ei melior quam actus dilectionis 
+          <lb ed="#C" n="67"/>quo dilexisset platonem: ergo carentia dile 
+          <lb ed="#C" n="68"/>ctionis platonis que est ei culpa est minor quam 
+          <lb ed="#C" n="69"/>carentia visionis dei que est beatitudo: &amp; 
+          per<lb ed="#C" n="70" break="no"/>consequens punitur supra condignum. Pro 
+          <lb ed="#C" n="71"/>solutione iam dictum est. &amp; dico iterum quod 
+          <lb ed="#C" n="72"/>nunquam aliqua pena sensus est ita fugibilis 
+          si<lb ed="#C" n="73" break="no"/>cut quecunque culpa quantumcunque parua. 
+          <lb ed="#C" n="74"/>Secundo dico quod nunquam pena damni que no 
+          <lb ed="#C" n="75"/>est culpa / est eque mala sicut culpa. Vnde 
+          <lb ed="#C" n="76"/>stat aliquam priuationem esse culpam in 
+          dam<lb ed="#C" n="77" break="no"/>nato: sed numquam pura penaest ita fugibilis quam. 
+          <lb ed="#C" n="78"/>tumcumque magna sicut minima culpa. Et ad 
+          <lb ed="#C" n="79"/>argumentum / sortes pro carentia 
+          dilectio<lb ed="#C" n="80" break="no"/>nis prolatonis punietur carentia visionis 
+          dic<lb ed="#C" n="81" break="no"/>uine que erit sibi peior quam culpa / nego quia 
+          <lb ed="#C" n="82"/>carentia beatitudinis nunquam est culpa. &amp; ad 
+          <lb ed="#C" n="83"/>probationem / beatitudo foret sorti melior 
+          <lb ed="#C" n="84"/>quam dilectio platonis. ergo carentia beatitudi 
+          <lb ed="#C" n="85"/>nis est sorti peior quam carentia dilectionis 
+          pla<lb ed="#C" n="86" break="no"/>tonis: concedo antecedens / &amp; distingo 
+          con<lb ed="#C" n="87" break="no"/>sequens: vel si ille due carentie considerentur 
+          <lb ed="#C" n="88"/>solum per modum carentie: &amp; isto modo 
+          nul<lb ed="#C" n="89" break="no"/>la illarum est cul pa: sed solum pena. sed si vna 
+          <lb ed="#C" n="90"/>istarum consideretur in ratione culpe inquantum 
+          <lb ed="#C" n="91"/>est carentia debiti inesse / dico quod illa est 
+          peior<lb ed="#C" n="92" break="no"/>que est carentia minus boni scilcet carentia dile 
+          <pb ed="#P" n="190"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ctionis platonis in sorte in casu posito: &amp; 
+          li<lb ed="#C" n="2" break="no"/>cet sit carentia minoris boni respectu 
+          caren<lb ed="#C" n="3" break="no"/>tie beatitudinis: sed quia illa est carentia 
+          ali<lb ed="#C" n="4" break="no"/>cuius debiti ad quod debitum ille qui caret 
+          <lb ed="#C" n="5"/>obligatur sub pena peccati. &amp; carentia 
+          bea<lb ed="#C" n="6" break="no"/>titudinis non est huiusmodi carentia 
+          secun<lb ed="#C" n="7" break="no"/>dum quod consideratur sub ratione debiti. ideo 
+          <lb ed="#C" n="8"/>alia carentia que est sub ratione debiti est 
+          cul<lb ed="#C" n="9" break="no"/>pa &amp; per consequens peior. sed inquantum 
+          ca<lb ed="#C" n="10" break="no"/>rentia / est minus mala: quia minoris boni est 
+          <lb ed="#C" n="11"/>carentia quam carent ia beatitudinis: &amp; inquantum 
+          <lb ed="#C" n="12"/>culpa punitur. &amp; per consequens habetur 
+          sem<lb ed="#C" n="13" break="no"/>per quod pena inflicta est minor: neque tantum 
+          fu<lb ed="#C" n="14" break="no"/>gibilis sicut culpa. Quantum ad aliud vtrum 
+          <lb ed="#C" n="15"/>videlicet deus semper seruet eandem 
+          propor<lb ed="#C" n="16" break="no"/>tionem penarum quanta est culparum. Dif. 
+          <lb ed="#C" n="17"/>ficultas huius quesiti est de pena damni. vtrum 
+          <lb ed="#C" n="18"/>vnus plus puniatur pena danni quam alter. hoc 
+          <lb ed="#C" n="19"/>concesso penes quid attenditur maioritas 
+          <lb ed="#C" n="20"/>pene damni in vno: &amp; in altero. vel penes 
+          <lb ed="#C" n="21"/>maiorem gloriam ad quam erant 
+          ordinati<lb ed="#C" n="22" break="no"/>vel penes culpam. Est apparentia quod sit 
+          ma<lb ed="#C" n="23" break="no"/>i or pena damni in vno quam in altero. nam 
+          par<lb ed="#C" n="24" break="no"/>uuli non tantum puniuntur pena damni / 
+          <lb ed="#C" n="25"/>sicut adulti: ergo est maior in vno quam in 
+          alte<lb ed="#C" n="26" break="no"/>ro. Patet antecedens / precipua pars damna 
+          <lb ed="#C" n="27"/>tionis / &amp; precipua pena est pena damni / &amp; 
+          <lb ed="#C" n="28"/>pena damni est fugibilior quam pena sensus. 
+          er<lb ed="#C" n="29" break="no"/>go illi qui damnantur ex culpis propriis 
+          <lb ed="#C" n="30"/>plus puniuntur pena damni quam decedentes 
+          <lb ed="#C" n="31"/>paruuli in solo originali. Quantum ad hoc 
+          <lb ed="#C" n="32"/>dico quod vna pena damni est peior in vno quam 
+          <lb ed="#C" n="33"/>in alio. Secundo dico quod peioritas illius 
+          pe<lb ed="#C" n="34" break="no"/>ne damni non est attendenda penes praemium 
+          <lb ed="#C" n="35"/>quo alias fuit aliquis dignus qui punitur. 
+          <lb ed="#C" n="36"/>Primum probatum est de paruulis. 
+          Secun<lb ed="#C" n="37" break="no"/>dum patet / quia priuatio beatitudinis in illo 
+          <lb ed="#C" n="38"/>qui fuit dignus maiori praemio non est peior quam in 
+          <lb ed="#C" n="39"/>illo qui fuit dignus minori. patet. gentiles 
+          <lb ed="#C" n="40"/>&amp; paruuli nun quam fuerunt dignibeatitudine 
+          <lb ed="#C" n="41"/>ergo malitia pene damni non est attendenda 
+          <lb ed="#C" n="42"/>penes bonitatem premii quo alias fuerunt 
+          <lb ed="#C" n="43"/>digni. Exemplum / sit sortes qui fuit in 
+          gra<lb ed="#C" n="44" break="no"/>tia maiori in duplo quam prlato / nichilominus 
+          <lb ed="#C" n="45"/>cadit a gratia &amp; dignitate praemii per 
+          simpli<lb ed="#C" n="46" break="no"/>cem fornicationem. &amp; plato per adulterium. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>non est dicendum quod sortes puniatur plus 
+          pe<lb ed="#C" n="48" break="no"/>na damni quam plato: quia alias plus 
+          punirefpro<lb ed="#C" n="49" break="no"/>minori culpa quam alius pro maiori. &amp; tamen 
+          <lb ed="#C" n="50"/>argumentum concluderet hoc efficaciter / 
+          si<lb ed="#C" n="51" break="no"/>illa pena damn i esset attendenda penes 
+          ma<lb ed="#C" n="52" break="no"/>ius premium quo alias fuit dignus qui 
+          pu<lb ed="#C" n="53" break="no"/>nitur. Dico tertio cum Diony. quod malitia 
+          il<lb ed="#C" n="54" break="no"/>lius pene est attendenda penescausam ratio 
+          <lb ed="#C" n="55"/>ne cuius est inflicta illa pena vel carentia / hoc 
+          <lb ed="#C" n="56"/>est dictu / si alicui infligatur propter maiorem 
+          <lb ed="#C" n="57"/>culpam infligetur ei maior / &amp; est ei peior quam 
+          <lb ed="#C" n="58"/>illi cui infigitur pro minori culpa. Pena enim 
+          <lb ed="#C" n="59"/>dicit ordinationem ad culpam. Nam 
+          pri<lb ed="#C" n="60" break="no"/>uatio beatitudinis non est mihi pena: quia 
+          <lb ed="#C" n="61"/>non priuor propter culpam. Similiter / si 
+          de<lb ed="#C" n="62" break="no"/>us creasset hominem in puris naturalibus: 
+          <lb ed="#C" n="63"/>&amp; non conferret illi suam beatitudinem 
+          seu<lb ed="#C" n="64" break="no"/>visionem claram: non esset illi pena talis 
+          pri<lb ed="#C" n="65" break="no"/>uatio. quia pena dicit cespectum ad culpam 
+          <lb ed="#C" n="66"/>ita quod priuatio non est pena nisi propter cul 
+          <lb ed="#C" n="67"/>pam praecedentem. &amp; inde in paruulis illa 
+          pri<lb ed="#C" n="68" break="no"/>uatio beatitudinis est pena ipspis propter cul 
+          <lb ed="#C" n="69"/>pam precedentem. Vnde quando illa est 
+          pro<lb ed="#C" n="70" break="no"/>pter maiorem culpam est maior pena: &amp; 
+          si<lb ed="#C" n="71" break="no"/>propter maiorem culpam in duplo erit 
+          pe<lb ed="#C" n="72" break="no"/>ior in duplo vt sortes decedit in peccato 
+          du<lb ed="#C" n="73" break="no"/>plo ad peccatum platonis. tunc priuatio bea 
+          <lb ed="#C" n="74"/>titudinis est sorti in duplo peior quam platoni. 
+          <lb ed="#C" n="75"/>Resolutorie habeturquod pena damni dicitur 
+          <lb ed="#C" n="76"/>maior vel minor vel equalis ex causa propter 
+          <lb ed="#C" n="77"/>quam infligitur: &amp; non ex debito ad maiorem 
+          <lb ed="#C" n="78"/>vel minorem gloriamT Eodem modo dicendumes 
+          <lb ed="#C" n="79"/>de peccato omissionis quod mensuratur penescausam 
+          ex<lb ed="#C" n="80" break="no"/>quae orifrscilicet obligationem / sed quaestio tunc vnde oritur 
+          <lb ed="#C" n="81"/>maioritas culpe / dicitur quod ex multis / ex 
+          obie<lb ed="#C" n="82" break="no"/>cto / ex intensione / ex circunstanciis / sed quanestio est 
+          de<lb ed="#C" n="83" break="no"/>odio dei &amp; partibus eius. LEt ista pauca 
+          suffi<lb ed="#C" n="84" break="no"/>ciant circa materias pertactas in generali tamn 
+          <lb ed="#C" n="85"/>virtutum quam vitiorum. 
+        </p>
+        <p xml:id="ja4mor-x35722-d1e761">
+          <lb ed="#C" n="86"/>¶ Moralium acutissimi doctoris 
+          cheologi<lb ed="#C" n="87" break="no"/>Magistri Iacobi Almain Finis.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 18</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 18</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="162"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x30108"><!-- moralia-t3c18 -->
+        <head xml:id="ja4mor-x30108-Hd1e101">Caput 18</head>
+        <head xml:id="ja4mor-x30108-Hd1e103" type="question-title">De actu exteriori an habeat bonitatem aut 
+          malitiam distinctam ab actu interiori a quo 
+          imperatur</head>
+        <p xml:id="ja4mor-x30108-d1e106">
+          <pb ed="#P" n="162"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ De actu exteriori an habeat bonitatem aut 
+          <lb ed="#C" n="2"/>malitiam distinctam ab actu interiori a quo 
+          <lb ed="#C" n="3"/>imperatur. Cap. xviii 
+        </p>
+        <p xml:id="ja4mor-x30108-d1e119">
+          <lb ed="#C" n="4"/>COnsequenter est quinta 
+          difficul<lb ed="#C" n="5" break="no"/>tas circa eandem diffinitionem 
+          pec<lb ed="#C" n="6" break="no"/>caci. Vtrum in ipso facto vel 
+          con<lb ed="#C" n="7" break="no"/>misso sit aliquid malitie vltra 
+          ma<lb ed="#C" n="8" break="no"/>litiam ipsius concupiti. hoc est querere / vtrum 
+          <lb ed="#C" n="9"/>actus exterior habeat malitiam distinctam 
+          a<lb ed="#C" n="10" break="no"/>malitia actus interioris. hoc est an actus 
+          ex<lb ed="#C" n="11" break="no"/>terior addat aliquid bonitatis vlmalitie 
+          ac<lb ed="#C" n="12" break="no"/>tui interiori. Pro quo notandum quod est 
+          con<lb ed="#C" n="13" break="no"/>trouersia inter docto. vnde Sco. &amp; post 
+          ip<lb ed="#C" n="14" break="no"/>firmatiuam quod sic. Sed pro parte negatiua quam 
+          <lb ed="#C" n="15"/>communiter tenetur ponuntur propositio 
+          <lb ed="#C" n="16"/>nes. Prima. lpsum factum vel ipsum dictum 
+          <lb ed="#C" n="17"/>solum ita quod non includitur actus interior est 
+          <lb ed="#C" n="18"/>peccatum: patet. verum est dicere / hoc opus 
+          <lb ed="#C" n="19"/>est mendacium: igitur hoc opus est peccatum 
+          <lb ed="#C" n="20"/>Similiter hoc opus est dictum vel factum 
+          con<lb ed="#C" n="21" break="no"/>tra legem dei: igitur est peccatum. patet: 
+          a<lb ed="#C" n="22" break="no"/>diffinitione ad diffinitum. tamen Dionv. 
+          <lb ed="#C" n="23"/>dicit oppositum in fine secundi / quod nullum 
+          <lb ed="#C" n="24"/>opus est peccatum / nisi simul includatur 
+          ac<lb ed="#C" n="25" break="no"/>tus interior voluntatis. ita quod nititur proba 
+          <lb ed="#C" n="26"/>re quod nullus actus exterior per se sumptus id est 
+          <lb ed="#C" n="27"/>sine interiori nullo modo est bonus vel 
+          ma<lb ed="#C" n="28" break="no"/>lus. Pro cuius probatione supponit / quod nul. 
+          <lb ed="#C" n="29"/>la operatio pure naturalis est peccatum: quia 
+          <lb ed="#C" n="30"/>propter naturalia nec laudamur nec 
+          vitupe<lb ed="#C" n="31" break="no"/>ramur. secundo supponit quod posita volitoe 
+          <lb ed="#C" n="32"/>efficaciter imperante actum exteriorem quod 
+          pu<lb ed="#C" n="33" break="no"/>re naturaliter sequitur illa operatio ad illam 
+          <lb ed="#C" n="34"/>volitionem efficacicer imperatiuam illius 
+          <lb ed="#C" n="35"/>sicut calor naturaliter sequitur ad ignem quia 
+          <lb ed="#C" n="36"/>si non / deus posset vnam prohibere altera 
+          <lb ed="#C" n="37"/>permissa. inducitur ad hoc auctoritas 
+          augu<lb ed="#C" n="38" break="no"/>stini: scilicet quod membra possunt dicere 
+          vo<lb ed="#C" n="39" break="no"/>luntati quod deus ea subiecit voluntati taliter 
+          <lb ed="#C" n="40"/>quod necesse habent parere voluntati / Ideo 
+          ip<lb ed="#C" n="41" break="no"/>sa membra obediendo voluntati obseruant 
+          <lb ed="#C" n="42"/>legem eis a deo traditam ideo dicunt volum 
+          <lb ed="#C" n="43"/>tati / tu sola mereberis vr demereberis. Hoc 
+          <lb ed="#C" n="44"/>supposito sic arguit Dionysius / hec est 
+          ope<lb ed="#C" n="45" break="no"/>ratio pure naturalis vt probatum est: igitur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>non est peccatum. quod sit operatio pure 
+          natu<lb ed="#C" n="47" break="no"/>ralis. patet: quia posita sua causa de 
+          necessi<lb ed="#C" n="48" break="no"/>tate ponitur: ita quod non est in potestate 
+          cau<lb ed="#C" n="49" break="no"/>se quin ponatur: ergo est effectus pure 
+          natu<lb ed="#C" n="50" break="no"/>ralis / ideo non est peccatum. Respondetur 
+          <lb ed="#C" n="51"/>secundum eum quod ille qui habet vtrunque 
+          ac<lb ed="#C" n="52" break="no"/>tum tam interiorem quam exteriorem non 
+          pec<lb ed="#C" n="53" break="no"/>cat pluribus peccatis quam ille qui habet solum 
+          <lb ed="#C" n="54"/>interiorem. hoc tamen est contra 
+          commu<lb ed="#C" n="55" break="no"/>nem modum dicendi. &amp; argumentum eius 
+          <lb ed="#C" n="56"/>non est difficile cum arguit: hoc est effecenctus 
+          <lb ed="#C" n="57"/>pure naturalis. Dico quod verum est in se / sed 
+          <lb ed="#C" n="58"/>est liber in sua causa. Ideo argumentum 
+          be<lb ed="#C" n="59" break="no"/>ne probat quod non habet propriam malitiam 
+          <lb ed="#C" n="60"/>aut bonitatem: sed est malus malitia sue 
+          cau<lb ed="#C" n="61" break="no"/>se / scilicet volitionis efficaciter imperatiue. 
+          <lb ed="#C" n="62"/>relinquitur ergo prima propositio vera scilicet 
+          <lb ed="#C" n="63"/>quod opus exterius est peccatum. Ex qua 
+          sequi<lb ed="#C" n="64" break="no"/>tur correlarie quod qui peccat exteriori &amp; 
+          inte<lb ed="#C" n="65" break="no"/>riori actibus magis peccat extensiue.
+        </p>
+        <p xml:id="ja4mor-x30108-d1e258">
+          ¶ 
+          Se<lb ed="#C" n="66" break="no"/>cunda propositio in qua iacet difficultas. 
+          <lb ed="#C" n="67"/>illud peccatum exterius non habet malitiam 
+          <lb ed="#C" n="68"/>distinctam a malitia actus interioris. ideo non 
+          <lb ed="#C" n="69"/>est malus actus nisi extrinsece. vnde malitia 
+          <lb ed="#C" n="70"/>actus positiui non est nisi actus positiuus: 
+          <lb ed="#C" n="71"/>sed malitia actus exterioris est ipse actus 
+          inte<lb ed="#C" n="72" break="no"/>rior a quo imperatur. patet sic: albedo dicitur 
+          <lb ed="#C" n="73"/>esse alicuius albi / qua posita dicitur album &amp; 
+          <lb ed="#C" n="74"/>qua remota non dicitur album. lta actu 
+          inte<lb ed="#C" n="75" break="no"/>riori posito exterior est malus &amp; secluso non 
+          <lb ed="#C" n="76"/>est malus: ergo eius malitia qua denomina 
+          <lb ed="#C" n="77"/>tur formaliter malus est actus interior / sed 
+          <lb ed="#C" n="78"/>actus interior malus est malitia suimet &amp; est 
+          <lb ed="#C" n="79"/>etiam malitia actus exterioris &amp; per 
+          conse<lb ed="#C" n="80" break="no"/>quens est vnica malitia illorum duorum 
+          ac<lb ed="#C" n="81" break="no"/>tuum. Ratio Dion vsi in est sufficiens ad 
+          pro<lb ed="#C" n="82" break="no"/>bandum quod actus exterior non habet liberta 
+          <lb ed="#C" n="83"/>tem nisi libertatem actus interioris: &amp; fit 
+          so<lb ed="#C" n="84" break="no"/>lum libere antecedenter id est in illo interio 
+          <lb ed="#C" n="85"/>ri qui libere elicitur / &amp; necessario ad illum 
+          <lb ed="#C" n="86"/>sequitur exterior: ergo in se non habet 
+          lau<lb ed="#C" n="87" break="no"/>dem vel vituperium: sed solum in suo ante 
+          <lb ed="#C" n="88"/>cedente &amp; in sua causa.
+        </p>
+        <p xml:id="ja4mor-x30108-d1e311">
+          ¶ Contra hanc 
+          posi<lb ed="#C" n="89" break="no"/>tionem sunt multa argumenta / &amp; fortiora 
+          <lb ed="#C" n="90"/>tangam: sed prius ponitur tertia 
+          proposi<lb ed="#C" n="91" break="no"/>tio Quis actus exterior non habeat boni¬ 
+          <pb ed="#P" n="163"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tatem aut malitiam super interiorem 
+          tamen<lb ed="#C" n="2" break="no"/>in aliquibus actibus puta satisfactoriis 
+          ma<lb ed="#C" n="3" break="no"/>gis satisfacimus per vtrunqe: ita quod magis 
+          sa<lb ed="#C" n="4" break="no"/>tisfacit qui ponit vtrunque actum tam 
+          interio<lb ed="#C" n="5" break="no"/>rem quam exteriorem simul / ita quod quo ad 
+          meri<lb ed="#C" n="6" break="no"/>tum accidentale / &amp; ad rationem satisfactiui 
+          <lb ed="#C" n="7"/>actus exterior addit propriam bonitatem cum 
+          <lb ed="#C" n="8"/>magis mereatur accidentaliter &amp; magis 
+          sa<lb ed="#C" n="9" break="no"/>tisfaciat qui illos simul habet quam qui solum 
+          in<lb ed="#C" n="10" break="no"/>teriorem / sed non in ratione bonitatis 
+          pro<lb ed="#C" n="11" break="no"/>prie.
+        </p>
+        <p xml:id="ja4mor-x30108-d1e348">
+          ¶ Arguitur sic. secluso interiori actu ad 
+          <lb ed="#C" n="12"/>huc exterior est malus: ergo. consequentia 
+          <lb ed="#C" n="13"/>est nota. antecedens patet: sit sortes qui 
+          de<lb ed="#C" n="14" break="no"/>facto vult ire ad ecclesiam propter vanam 
+          <lb ed="#C" n="15"/>gloriam / vel vt occidat inimicum. iam am 
+          <lb ed="#C" n="16"/>bulatio est mala: vt patet ex prima 
+          proposi<lb ed="#C" n="17" break="no"/>tione / continuet illam ambulationem 
+          inter<lb ed="#C" n="18" break="no"/>rumpendo illam volitionem: ambulatio 
+          <lb ed="#C" n="19"/>adhuc est mala: &amp; tamen interior actus est 
+          de<lb ed="#C" n="20" break="no"/>positus: ergo secluso interiori actu &amp; 
+          depo<lb ed="#C" n="21" break="no"/>sito adhuc remanet exterior malus
+        </p>
+        <p xml:id="ja4mor-x30108-d1e372">
+          ¶ Eodem 
+          <lb ed="#C" n="22"/>modo probatur de bonitate. sortes vult 
+          di<lb ed="#C" n="23" break="no"/>cere horas propter deum / non cogitat de deo 
+          <lb ed="#C" n="24"/>pro omni tempore quo dicit &amp; dicendo beane 
+          <lb ed="#C" n="25"/>agit: ergo illa operatio exterior est bona 
+          se<lb ed="#C" n="26" break="no"/>clusa interiori imperante. ¶ltem aliquis 
+          ex<lb ed="#C" n="27" break="no"/>passione secluso quocunque actu voluntatis 
+          <lb ed="#C" n="28"/>libere elicito occidit / stat quod solum ex 
+          motu<lb ed="#C" n="29" break="no"/>sensitiuo moueantur potentie executiue / quam 
+          <lb ed="#C" n="30"/>uis sanctus Tho. dicat oppositum: hoc 
+          sup<lb ed="#C" n="31" break="no"/>posito illa occisio est peccatum / &amp; tamen non 
+          <lb ed="#C" n="32"/>est actus interior sibi correspondens qui sit 
+          <lb ed="#C" n="33"/>peccatum: ergo secluso quocunque 
+          interiori<lb ed="#C" n="34" break="no"/>adhuc exterior est peccatum. immo 
+          marti<lb ed="#C" n="35" break="no"/>nus nititur probare in libro de temperantia 
+          <lb ed="#C" n="36"/>quod aliquando est actus interior bonus &amp; ex 
+          <lb ed="#C" n="37"/>terior malus / vt existens in bello emittit 
+          sa<lb ed="#C" n="38" break="no"/>gittam vt occidat inimicum fidei non 
+          tamen<lb ed="#C" n="39" break="no"/>bene adhibet diligentiam an sit aliquis 
+          infi<lb ed="#C" n="40" break="no"/>delis. velle sagittare ad occidendum in 
+          imi<lb ed="#C" n="41" break="no"/>cum fidei est actus bonus: &amp; tamem illa sagit 
+          <lb ed="#C" n="42"/>tatio est peccatum &amp; est imperata ab 
+          actuin<lb ed="#C" n="43" break="no"/>teriori bono: ergo stat quod actus exterior sit 
+          <lb ed="#C" n="44"/>malus sine malitia actus interioris. Ad hoc 
+          <lb ed="#C" n="45"/>argumentum cum dicitur quod opus exterius 
+          <lb ed="#C" n="46"/>aliquando est malum sine interiori / primo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>concedo quod aliquando est malum quando est 
+          <lb ed="#C" n="48"/>solum omissioexterior. vnde tenendo quod 
+          ip<lb ed="#C" n="49" break="no"/>se appetitus sensitiuus sufficit mouere poten 
+          <lb ed="#C" n="50"/>tiam executiuam ad opus exterius / talis 
+          ope<lb ed="#C" n="51" break="no"/>ratio exterior manet &amp; causatur nisi 
+          reprima<lb ed="#C" n="52" break="no"/>tur / &amp; talis operatio est mala malitia 
+          omif<lb ed="#C" n="53" break="no"/>sionis / quia omittit habere motum 
+          repressi<lb ed="#C" n="54" break="no"/>uum actus appetitus sensitiui / &amp; non est 
+          ma<lb ed="#C" n="55" break="no"/>la malitia actus interioris imperantis illam 
+          <lb ed="#C" n="56"/>operationem extetiorem. Concedo 
+          vlteri<lb ed="#C" n="57" break="no"/>us quod dato quod remaneat ille motus sensitiuus 
+          <lb ed="#C" n="58"/>&amp; cum hoc eliciat actum voluntatis liberum 
+          <lb ed="#C" n="59"/>conformiter ad illum motum sensitiuum / vt 
+          <lb ed="#C" n="60"/>ex sensualitate mouetur ad occidendum &amp; 
+          <lb ed="#C" n="61"/>cum hoc habet velle liberum occidendi / tunc 
+          <lb ed="#C" n="62"/>illa operatio exterior est mala duabus 
+          mali<lb ed="#C" n="63" break="no"/>tiis / scilicet malitia operationis interioris 
+          il<lb ed="#C" n="64" break="no"/>lam imperantis &amp; malitia omissionis. ideo 
+          <lb ed="#C" n="65"/>est peior saltem extensiue id est pluribus 
+          mali<lb ed="#C" n="66" break="no"/>tiis mala quam actus imperans interior. Ad 
+          secun<lb ed="#C" n="67" break="no"/>dum dico quod si non continuet interiorem nec 
+          <lb ed="#C" n="68"/>habeat omissionem actus interioris quam 
+          te<lb ed="#C" n="69" break="no"/>netur habere: illa operatio non est amplius 
+          <lb ed="#C" n="70"/>bona neque mala / vt ait Occham in tertio. vt 
+          <lb ed="#C" n="71"/>sortes continuans horas non continuando 
+          <lb ed="#C" n="72"/>actum interiorem nihil meretur de nouo / &amp; 
+          <lb ed="#C" n="73"/>illa continuatio non est bona bonitate que 
+          <lb ed="#C" n="74"/>sit presens / quia omnis bonitas est in 
+          affectu<lb ed="#C" n="75" break="no"/>&amp; in casu non est bonitas in ipso affectu / 
+          si<lb ed="#C" n="76" break="no"/>vero dicatur bonus vmalus malitia 
+          vrbo<lb ed="#C" n="77" break="no"/>nitate preterita que infuit hoc stat ad 
+          nomen<lb ed="#C" n="78" break="no"/>sed si non continuet actum interiorem cum 
+          <lb ed="#C" n="79"/>exteriori: nihil merebitur de nouo. Secundo 
+          <lb ed="#C" n="80"/>arguitur sic: sequitur quod volitio medii 
+          neces<lb ed="#C" n="81" break="no"/>sarii ad aliquem finem non haberet malitiam 
+          <lb ed="#C" n="82"/>super malitiam volitionis efficacis finis: sed 
+          <lb ed="#C" n="83"/>hoc est falsum. patet sequela. ad volitionem 
+          <lb ed="#C" n="84"/>efficacem finis cum iudicio certo de aliquo 
+          <lb ed="#C" n="85"/>medio necessario requisito ad illum finem 
+          <lb ed="#C" n="86"/>quod tale sit necessarium / ita naturaliter 
+          se<lb ed="#C" n="87" break="no"/>quitur volitio medii sicut ad volitionem 
+          effi<lb ed="#C" n="88" break="no"/>cacem imperatiuam operationis exterioris 
+          <lb ed="#C" n="89"/>sequitur illa operatio exterior si non ponatur 
+          <lb ed="#C" n="90"/>impedimentum: ergo illa volitio medii non 
+          <lb ed="#C" n="91"/>est plus in se libera qua sit operatio exterior / sed 
+          <lb ed="#C" n="92"/>solum antecedenter / puta in sua causa. vt si¬ 
+          <pb ed="#P" n="164"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>velim efficaciter sanitatem &amp; efficior certus 
+          <lb ed="#C" n="2"/>quod ad illam habendam necessaria est potio 
+          a<lb ed="#C" n="3" break="no"/>mara naturaliter ad illa duo sequitur 
+          voli<lb ed="#C" n="4" break="no"/>tio potionis amare / &amp; non est in potestate 
+          <lb ed="#C" n="5"/>mea continuata volitione efficaci finis quin 
+          <lb ed="#C" n="6"/>velim medium: ergo non habebit bonitatem 
+          <lb ed="#C" n="7"/>aut malitiam super finem ipsum. sed quod hoc 
+          <lb ed="#C" n="8"/>sit falsum / probatum est supra / cum volitio 
+          <lb ed="#C" n="9"/>finis est bona &amp; electio medii mala.
+        </p>
+        <p xml:id="ja4mor-x30108-d1e554">
+          ¶ Quamn 
+          <lb ed="#C" n="10"/>tum ad hoc argumentum Occham in prima 
+          <lb ed="#C" n="11"/>distinctione primi / &amp; in tertio quindecima 
+          <lb ed="#C" n="12"/>distinctione concederet quod si esset aliqua 
+          vo<lb ed="#C" n="13" break="no"/>litio efficax alicuius finis &amp;c. quod in casu 
+          pre<lb ed="#C" n="14" break="no"/>dicto talis volit io medii non habet malitiam 
+          <lb ed="#C" n="15"/>distinctam aut bonitatem a bonitat e vir 
+          ma<lb ed="#C" n="16" break="no"/>litia finis &amp; iudicii / quod iudicium potest 
+          <lb ed="#C" n="17"/>esse malum extrinsece. vnde dicit quod si sit 
+          ali<lb ed="#C" n="18" break="no"/>qua virgo que habeat volitionem 
+          efficacen<lb ed="#C" n="19" break="no"/>non desistendi a virginitate pro quocunque 
+          <lb ed="#C" n="20"/>contra iudicium rationis. &amp; in ipsa sit 
+          certi<lb ed="#C" n="21" break="no"/>tudo quod non poterit conseruare nisi per 
+          mor<lb ed="#C" n="22" break="no"/>tem. naturaliter sequitur in illa virgine 
+          vo<lb ed="#C" n="23" break="no"/>litio m ortis subeunde &amp; nullam penitus 
+          ha<lb ed="#C" n="24" break="no"/>bet bon itatem propriam. Et cum probatur 
+          <lb ed="#C" n="25"/>oppositum / quia aliquando stat volitionem 
+          <lb ed="#C" n="26"/>finis bonam &amp; volitionem medii malam. 
+          <lb ed="#C" n="27"/>dico quod nunquam stat quando illa electio 
+          neces<lb ed="#C" n="28" break="no"/>sario sequirur ad illam volitionem finis. sed 
+          <lb ed="#C" n="29"/>sepe habemus multas electiones que non 
+          <lb ed="#C" n="30"/>necessario sequuntur ad intentionem seu 
+          vo<lb ed="#C" n="31" break="no"/>litionem finis: vt volo efficaciter 
+          subneni<lb ed="#C" n="32" break="no"/>re pro ximo possum illi subuenire &amp; de meo 
+          <lb ed="#C" n="33"/>&amp; de alieno / tunc si velim subuenire de alie 
+          <lb ed="#C" n="34"/>no &amp; ad hoc non necessitor ad subueniendum 
+          <lb ed="#C" n="35"/>de meo vel de alieno / ideo eliciendo 
+          voli<lb ed="#C" n="36" break="no"/>tionem subueniendi de alieno talis non 
+          ne<lb ed="#C" n="37" break="no"/>cessario sequitur ad volitionem efficacem 
+          fi<lb ed="#C" n="38" break="no"/>nis / ideo in tali casu habet propriam malitiam 
+          <lb ed="#C" n="39"/>&amp; volitio finis est bona &amp; medi i mala. 
+          Di<lb ed="#C" n="40" break="no"/>co etiam quod stat volitionem efficacem esse ac 
+          <lb ed="#C" n="41"/>licuius finis &amp; st at habere volitionem 
+          me<lb ed="#C" n="42" break="no"/>dii ad illum finem que quidem volitio 
+          me<lb ed="#C" n="43" break="no"/>dii mere libere elicitur / quia stat elicere non 
+          <lb ed="#C" n="44"/>habendo iudicium quod tale medium sit 
+          neces<lb ed="#C" n="45" break="no"/>sarium ad illum finem / sed stantibus istis duo 
+          <lb ed="#C" n="46"/>bus puta quod volitio finis sit bona / &amp; quod ha¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>beatur iudicium rectum de aliquo medio ne 
+          <lb ed="#C" n="48"/>cessario ad illum finem / non stat volitionem 
+          <lb ed="#C" n="49"/>medii esse malam / immo ista tria repugnant 
+          <lb ed="#C" n="50"/>volitio finis est bona / &amp; iudicium de medio 
+          <lb ed="#C" n="51"/>necessario est rectum / &amp; volitio circa tale 
+          me<lb ed="#C" n="52" break="no"/>dium est mala.
+        </p>
+        <p xml:id="ja4mor-x30108-d1e652">
+          ¶ Contra. sit sortes qui non 
+          <lb ed="#C" n="53"/>teneatur nunc subuenire proximo: quia non 
+          <lb ed="#C" n="54"/>est in extrema necessitate nihilominus vult 
+          <lb ed="#C" n="55"/>efficaciter subuenire / querit medium vt sub 
+          <lb ed="#C" n="56"/>ueniat / inquisito medio reperit quod non 
+          po<lb ed="#C" n="57" break="no"/>test subuenire nisi capiendo alienum / 
+          ecce<lb ed="#C" n="58" break="no"/>ista volitio finis est bona / &amp; istud iudicium 
+          <lb ed="#C" n="59"/>non est malum / non possum proximum 
+          re<lb ed="#C" n="60" break="no"/>leuare nisi capiam alienum / immo tale iudi 
+          <lb ed="#C" n="61"/>cium est verum / neque imperatur a mala 
+          vo<lb ed="#C" n="62" break="no"/>litione / &amp; tamem illa volitio qua volo 
+          cape<lb ed="#C" n="63" break="no"/>re a proximo vt subueniam est mala / quia 
+          <lb ed="#C" n="64"/>furtum. ergo adhuc stat quod volitio finis non 
+          <lb ed="#C" n="65"/>sit mala &amp; iudicium non sit malum / immo 
+          <lb ed="#C" n="66"/>verum: &amp; tamen volitio medii sit mala. 
+        </p>
+        <p xml:id="ja4mor-x30108-d1e685">
+          <lb ed="#C" n="67"/>¶ Dico ad hoc quod superueniente iudicio 
+          cer<lb ed="#C" n="68" break="no"/>to non possum releuare proximum nisi 
+          ca<lb ed="#C" n="69" break="no"/>piendo a proximo. illa volitio efficax finis 
+          <lb ed="#C" n="70"/>est mala: &amp; eodem precepto quo teneor non 
+          <lb ed="#C" n="71"/>capere a proximo teneor desistere ab illa 
+          voli<lb ed="#C" n="72" break="no"/>tione finis / &amp; si continuetur erit mala. patet. 
+          <lb ed="#C" n="73"/>Omnis libera continuatio alicuiuss ad quod 
+          <lb ed="#C" n="74"/>necessario sequitur aliquid contra preceptum 
+          <lb ed="#C" n="75"/>dei &amp; scienter illud est malum / sed ad 
+          voli<lb ed="#C" n="76" break="no"/>tionem efficacem finis in predicto casu sequitur 
+          <lb ed="#C" n="77"/>aliquid contra preceptum diuinum: scilicet 
+          <lb ed="#C" n="78"/>volitio capie ndi alienum: ergo illa 
+          conti<lb ed="#C" n="79" break="no"/>nuatio libera illius volitionis circa talem 
+          fi<lb ed="#C" n="80" break="no"/>nem est mala / &amp; sic volitio illius medii non 
+          <lb ed="#C" n="81"/>habet malitiam nisi malitiam volitionis 
+          fi<lb ed="#C" n="82" break="no"/>nis / &amp; est mala malitia furti &amp; stat eandem 
+          <lb ed="#C" n="83"/>volitionem numero continuatam superue 
+          <lb ed="#C" n="84"/>nientibus diuersis iudiciis habere diuersas 
+          <lb ed="#C" n="85"/>malitias scilicet malitiam furti &amp; 
+          homicidii<lb ed="#C" n="86" break="no"/>Exemplum: sortes vult efficaciter seruare 
+          vi<lb ed="#C" n="87" break="no"/>tam platiois / superuenit iudicium quod non 
+          <lb ed="#C" n="88"/>potest seruare nisi mentiendo / talis volitio 
+          <lb ed="#C" n="89"/>continuata est mala malitia mendacii. &amp; apd 
+          <lb ed="#C" n="90"/>istam opinionem numquam efficitur volitio 
+          me<lb ed="#C" n="91" break="no"/>dii mala quin prius volitio finis fuerit 
+          ma<lb ed="#C" n="92" break="no"/>la / &amp; tenetur supersedere a volitione finis. 
+          <pb ed="#P" n="165"/>
+          <cb ed="#P" n="a"/>
+        </p>
+        <p xml:id="ja4mor-x30108-d1e749">
+          <lb ed="#C" n="1"/>¶ Forte replicaret aliquis / sit sortes qui 
+          ha<lb ed="#C" n="2" break="no"/>bet volitionem efficacemi a. finis / Inquirit 
+          <lb ed="#C" n="3"/>media &amp; requirit duo / &amp; habet iudiciumquod 
+          <lb ed="#C" n="4"/>necessario oportet per alterum istorum 
+          con<lb ed="#C" n="5" break="no"/>sequi illum finem / &amp; quod quodlibet illorum 
+          <lb ed="#C" n="6"/>est sufficiens &amp; nullum istorum necessarium: 
+          <lb ed="#C" n="7"/>sed quod est necesse per alterum istorum 
+          conse<lb ed="#C" n="8" break="no"/>qui finem / &amp; illa duo media sint. becc. tunc 
+          ar<lb ed="#C" n="9" break="no"/>gnitur sic. cum volitione efficaci. a. finis non 
+          <lb ed="#C" n="10"/>necessario elicit volitionem. b. medii / nec 
+          <lb ed="#C" n="11"/>c. medii &amp; volo quod tam. be. quam.c. sint media 
+          pr<lb ed="#C" n="12" break="no"/>hibita / tunc necessitatur ad aliquam volitio 
+          <lb ed="#C" n="13"/>nem eliciendam: ergo necessitabitur sortes 
+          <lb ed="#C" n="14"/>ad eliciendum &amp; quamcunque eliciat 
+          pecca<lb ed="#C" n="15" break="no"/>bit nouo peccato libere in se. nego quod 
+          neces<lb ed="#C" n="16" break="no"/>sitatur ad aliquam volitionem eliciendam: 
+          <lb ed="#C" n="17"/>quia potest adhuc consulere quod ipsorum 
+          <lb ed="#C" n="18"/>sit vtilius ad illum finem consequendum / 
+          <lb ed="#C" n="19"/>vt volo efficaciter ire Romam / iudico quod 
+          o<lb ed="#C" n="20" break="no"/>portet transire per. a. vel. be. non necessitor 
+          <lb ed="#C" n="21"/>ad vnam volitionem circa aliquem istorum 
+          <lb ed="#C" n="22"/>locorum: quia possum consulere antequam 
+          eli<lb ed="#C" n="23" break="no"/>ciam volitionem circa quemcunque istorum 
+        </p>
+        <p xml:id="ja4mor-x30108-d1e801">
+          <lb ed="#C" n="24"/>¶ Aliter dicunt quod volitio medii superaddit 
+          <lb ed="#C" n="25"/>ad malitiam finis / &amp; non est idem sicut de 
+          o<lb ed="#C" n="26" break="no"/>pere exteriori quamuis naturaliter sequatur 
+          vo<lb ed="#C" n="27" break="no"/>litio medii ad volitionem efficacem finis / 
+          <lb ed="#C" n="28"/>tamen est aliquid dissimile / quia seclusa 
+          vo<lb ed="#C" n="29" break="no"/>litione finis volitio medii potest conserua 
+          <lb ed="#C" n="30"/>ri / sed seclusa volitione imperatiua 
+          efficaci<lb ed="#C" n="31" break="no"/>operationis exterioris: illa operatio 
+          exterior<lb ed="#C" n="32" break="no"/>nihil plus habet libertatis que dependet ab 
+          <lb ed="#C" n="33"/>interiori imperante / sed tota libertas 
+          voli<lb ed="#C" n="34" break="no"/>tionis medii non dependet omnino &amp; 
+          to<lb ed="#C" n="35" break="no"/>taliter a volitione &amp; libertate finis. ideo 
+          il<lb ed="#C" n="36" break="no"/>la volitio medii habet aliquid libertatis in se / 
+          <lb ed="#C" n="37"/>&amp; vterque modus est probabilis: sed primus 
+          <lb ed="#C" n="38"/>probabilior. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

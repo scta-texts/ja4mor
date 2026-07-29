@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 8</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 8</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="50"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x05621"><!-- moralia-t1c8 -->
+        <head xml:id="ja4mor-x05621-Hd1e101">Caput 8</head>
+        <head xml:id="ja4mor-x05621-Hd1e103" type="question-title">De circumstantia obiecti</head>
+        <p xml:id="ja4mor-x05621-d1e106">
+          <lb ed="#C" n="42"/>¶ De circunstantia obiecti. Cap. viii. 
+        </p>
+        <p xml:id="ja4mor-x05621-d1e111">
+          <lb ed="#C" n="43"/>SEquitur modo videre de circunstantia 
+          <lb ed="#C" n="44"/>materie siue obiecti. hoc est circa quian 
+          <lb ed="#C" n="45"/>actus voluntatis fertur. vnde vt dicit san 
+          <lb ed="#C" n="46"/>ctus Thomas praecipue circunstantie at 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tendende sunt circunstantia obiecti &amp; circunstantia 
+          <lb ed="#C" n="48"/>finis. Ratio est. quia penes diuersitatem 
+          specifi<lb ed="#C" n="49" break="no"/>cam obiecti variatur distinctio specifica virtutis 
+          <lb ed="#C" n="50"/>&amp; vicii. Similiter penes diuersitatem 
+          specifi<lb ed="#C" n="51" break="no"/>cam finium variatur species actus: si non nature 
+          <lb ed="#C" n="52"/>saltem moris &amp; nature quando ille finis est 
+          <lb ed="#C" n="53"/>partiale obiectum. sed alie circunstantie a circun 
+          <lb ed="#C" n="54"/>stantia obiecti &amp; finis aliquando variant speciem: 
+          <lb ed="#C" n="55"/>moris: aliquando non / ideo iste due scilicet 
+          obie<lb ed="#C" n="56" break="no"/>cti &amp; finis praecipue sunt inter ceteras. Occasione 
+          <lb ed="#C" n="57"/>huius difficultatis trita quaestio queritur. vtrum 
+          <lb ed="#C" n="58"/>magnitudo seu pluralitas seu perfectio 
+          obie<lb ed="#C" n="59" break="no"/>cti augeat malitiam actus mali. hoc est / si sint 
+          <lb ed="#C" n="60"/>duo actus quorum vnus fertur praecise super vnum 
+          <lb ed="#C" n="61"/>obiectum: alter super plura: vel vnus sup 
+          obie<lb ed="#C" n="62" break="no"/>ctum minus perfectum: alter super perfectius an 
+          semper<lb ed="#C" n="63" break="no"/>secunqus actus sit grauior quam primus / &amp; hoc 
+          cete<lb ed="#C" n="64" break="no"/>ris omnibus aliis paribus puta cum equaeli 
+          intentio<lb ed="#C" n="65" break="no"/>ne &amp; conatu. &amp;c. vt sortes vult occidere 
+          <lb ed="#C" n="66"/>vnum hominem &amp; plato duos eadem volitione 
+          <lb ed="#C" n="67"/>an volitio platonis sit peior. similiter 
+          sor<lb ed="#C" n="68" break="no"/>tes vult furari paruum quod / &amp; plato magnum 
+          <lb ed="#C" n="69"/>quid: an plato plus peccet. Arguitur quod non. 
+          <lb ed="#C" n="70"/>plato qu plus furatur hent maius incitatiuum ad 
+          fu<lb ed="#C" n="71" break="no"/>randum quam sortes: ergo minus peccat. tenet 
+          conse<lb ed="#C" n="72" break="no"/>quentia. dicit Augusti. &amp; recitat magister in 
+          <lb ed="#C" n="73"/>quarto / plus peccat quam fornicatur cum turpi quam quo cum 
+          <lb ed="#C" n="74"/>pulchra: quia hent minus allectiuum.
+        </p>
+        <p xml:id="ja4mor-x05621-d1e185">
+          ¶ Secundo sequi 
+          <lb ed="#C" n="75"/>tur quod posset dari actus infinite malitie virer 
+          gra<lb ed="#C" n="76" break="no"/>uitatis. Patet sic. si velle occidere duos sit 
+          <lb ed="#C" n="77"/>grauius peccatum quam velle occidere vnum: ergo vel 
+          <lb ed="#C" n="78"/>le occidere infinitos est infinite malitie. Idem 
+          ar<lb ed="#C" n="79" break="no"/>gumentum communiter fit ad probandum quod peccatam in deum est 
+          <lb ed="#C" n="80"/>ifinite malitie / cum ipsum inpximum est aliquantule 
+          <lb ed="#C" n="81"/>malitie &amp; in alterum meliorem commissum maioris 
+          <lb ed="#C" n="82"/>malitie: ergo in deum quo est infinite bonitatis erit 
+          <lb ed="#C" n="83"/>infinite malitie. Occasione huius quaerit 
+          mona<lb ed="#C" n="84" break="no"/>chus / capiendo duos de quorum vno habeo 
+          <lb ed="#C" n="85"/>probabilitatem moralem quod est in peccato: de 
+          al<lb ed="#C" n="86" break="no"/>tero vero quod est in grtia. si quis habeat duas 
+          <lb ed="#C" n="87"/>volitiones formaliter executiuas quam vult 
+          oc<lb ed="#C" n="88" break="no"/>cidere sortem in pecato scitum probabilitate 
+          morali<lb ed="#C" n="89" break="no"/>&amp; platonem in gratia / quam illarum est grauior: &amp; 
+          ar<lb ed="#C" n="90" break="no"/>guit quod sit illa qua vult occidere sortem 
+          sci<lb ed="#C" n="91" break="no"/>tum esse in peccato mortali: quia est causa 
+          il<lb ed="#C" n="92" break="no"/>lius damnationis eterne. In oppositum 
+          <pb ed="#P" n="51"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>arguitur. prolato est persona dignior quam sortes 
+          <lb ed="#C" n="2"/>cum sitingratia: ergo iniuria est grauior. 
+          Se<lb ed="#C" n="3" break="no"/>cundo querit. sit ita quod vterque istorum sit in 
+          <lb ed="#C" n="4"/>extrema necessitate: &amp; non possum 
+          succur<lb ed="#C" n="5" break="no"/>rere nisi alteri istorum si succurram platoni sum 
+          <lb ed="#C" n="6"/>causa danationis alterius / si sorti poterit 
+          pe<lb ed="#C" n="7" break="no"/>nitere / &amp; alter moritur tantum corporaliter 
+          <lb ed="#C" n="8"/>&amp; non eternaliter. igitur. Quantum ad 
+          pri<lb ed="#C" n="9" break="no"/>mum cum querebatur an circunstantia 
+          obiecti<lb ed="#C" n="10" break="no"/>aggrauat: dico quod sic. vt qui vult plus fura 
+          <lb ed="#C" n="11"/>ri / ceteris paribus plus peccat quam ille qu vult 
+          <lb ed="#C" n="12"/>furari minus. ad Argumentum. quo furatur plus 
+          vl<lb ed="#C" n="13" break="no"/>qu fornicatur cum pulchra / habet maius 
+          allecti<lb ed="#C" n="14" break="no"/>uum. conceditur. ergo ille qua vult fornicari 
+          cum<lb ed="#C" n="15" break="no"/>turpi plus peccat. verum est ergo ille qu vult 
+          fu<lb ed="#C" n="16" break="no"/>rari plus minus peccat. nego consequentiam. &amp; 
+          <lb ed="#C" n="17"/>ratio est / quia quamuis allici sit circunstantia diminuens: est 
+          <lb ed="#C" n="18"/>tame altera magis aggrauans in obiecto scilicet 
+          danni<lb ed="#C" n="19" break="no"/>ficatio: sed qui fornicatur ceteris omnibus aliis 
+          <lb ed="#C" n="20"/>paribus praeterquam quod vna est pulchra alia turpis 
+          mi<lb ed="#C" n="21" break="no"/>nus peccat qua fornicatur cum pulchra: quia ndo est 
+          nisi<lb ed="#C" n="22" break="no"/>circunstantia alliciens. sed incasude furto est vnum 
+          <lb ed="#C" n="23"/>aliud in obiecto quod magis aggrauat quam illud 
+          <lb ed="#C" n="24"/>alliciens diminuet. Ad aliud de volitione 
+          oc<lb ed="#C" n="25" break="no"/>cidendi / negatur consequentia / &amp; ad probationem 
+          <lb ed="#C" n="26"/>volitio occidendi duos est peior volitione 
+          oc<lb ed="#C" n="27" break="no"/>cidendi vnum / concedo. &amp; volitio occidendi qnet 
+          <lb ed="#C" n="28"/>tuor quam tres &amp; si in infinitum. nego consequentiam 
+          <lb ed="#C" n="29"/>quia non oportet quod si sint infinita quorum secundum 
+          <lb ed="#C" n="30"/>excedit primum in aliquam proportione &amp; tertium 
+          se<lb ed="#C" n="31" break="no"/>cundum: &amp; sic in infinitum quod volitio cadens super 
+          <lb ed="#C" n="32"/>mile excedat &amp;c. sed si sint infinita quorum 
+          se<lb ed="#C" n="33" break="no"/>cundum excedat primum in aliquam proportione: &amp; in 
+          <lb ed="#C" n="34"/>tanta proportione quartum excedit secundum &amp;c. 
+          si<lb ed="#C" n="35" break="no"/>esset aliquod excedens quodlibet illorum 
+          es<lb ed="#C" n="36" break="no"/>set infinitum: sed in proposito licet secundum 
+          exce<lb ed="#C" n="37" break="no"/>dit primum: tamen non excedit in infinitum / 
+          li<lb ed="#C" n="38" break="no"/>cet dupletur vna circunstantia cetere non 
+          <lb ed="#C" n="39"/>duplantur non sufficit quod vna aggrauans 
+          du<lb ed="#C" n="40" break="no"/>pletur: sed requiritur quod omnes 
+          aggrauan<lb ed="#C" n="41" break="no"/>tes duplentur. ideo malitia secunde super 
+          pri<lb ed="#C" n="42" break="no"/>mam non ageret in duplum. quapropter 
+          vo<lb ed="#C" n="43" break="no"/>litio occidendi duos non est in duplo 
+          peior<lb ed="#C" n="44" break="no"/>quam volitio occidendi vnum: nec volitio 
+          oc<lb ed="#C" n="45" break="no"/>cidendi quattuor non est in duplo peior 
+          vo<lb ed="#C" n="46" break="no"/>litione occidendi duos. Contra. aduinus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>habetur quod volitio occidendi duos est per 
+          ali<lb ed="#C" n="48" break="no"/>quam latitudinem malitie peior volitione 
+          oc<lb ed="#C" n="49" break="no"/>cidendi vnum: ergo volitio occidendi quat 
+          <lb ed="#C" n="50"/>tuor duplabitur in malitia respectu volitio 
+          <lb ed="#C" n="51"/>nis occidendi duos. ergo quamuis non sit 
+          peior<lb ed="#C" n="52" break="no"/>in duplo volitione occidendi duos: est 
+          ta<lb ed="#C" n="53" break="no"/>men dupla volitione occidendi vnum. Si 
+          voli<lb ed="#C" n="54" break="no"/>tio occidendi duos est peior per duplam 
+          lati<lb ed="#C" n="55" break="no"/>tudinem malitie scilicet propter duplex obiectum 
+          <lb ed="#C" n="56"/>volitio occidendi quattuor erit peior per 
+          du<lb ed="#C" n="57" break="no"/>plam latitudinem malitie. &amp; ita in infinitum. 
+          er<lb ed="#C" n="58" break="no"/>go non euades propositum. nego. quia volitio 
+          <lb ed="#C" n="59"/>occidendi duos distinctius fertur in duos 
+          ho<lb ed="#C" n="60" break="no"/>mines quam volitio occidendi mille. &amp; penes 
+          <lb ed="#C" n="61"/>hoc quod est distinctius ferri attenditur etiam 
+          <lb ed="#C" n="62"/>grauitas peccati: &amp; ideo quamuis dupletur 
+          cir<lb ed="#C" n="63" break="no"/>cunstantia obiecti / non oportet quod malitia 
+          <lb ed="#C" n="64"/>dupletur. TVidetur quod ista consequentia sit 
+          bona<lb ed="#C" n="65" break="no"/>hic actus in infinitum augetur in malitia 
+          ex<lb ed="#C" n="66" break="no"/>parte vnius circunstantie / ergo est infinite 
+          <lb ed="#C" n="67"/>malus. patet / hec circunstantia seorsum est in 
+          <lb ed="#C" n="68"/>infinitum mala / igitur totus actus. 
+        </p>
+        <p xml:id="ja4mor-x05621-d1e381">
+          <lb ed="#C" n="69"/>¶ Quantum ad aliud de bono &amp; malo / an 
+          <lb ed="#C" n="70"/>tenear subuenire bono derelicto malo. 
+          di<lb ed="#C" n="71" break="no"/>cit monachus quod occisio mali est peior quam 
+          oc<lb ed="#C" n="72" break="no"/>cisio boni / quia non solum est causa mortis 
+          <lb ed="#C" n="73"/>corporalis: sed etiam damnationis / qui 
+          au<lb ed="#C" n="74" break="no"/>tem occidit bonum non est causa nisi 
+          mor<lb ed="#C" n="75" break="no"/>tis corporalis. Eodem modo dicit ad secundum / quod 
+          <lb ed="#C" n="76"/>potius teneor subuenire malo quam bono: quia 
+          <lb ed="#C" n="77"/>subueniendo malo sum causa salutis &amp; 
+          ani<lb ed="#C" n="78" break="no"/>me &amp; corporis. &amp; quamuis non subueniendo bono 
+          <lb ed="#C" n="79"/>sit vna circunstantia que aggrauat scilicet 
+          <lb ed="#C" n="80"/>bonitas: est tamen alia circunstantia in alio 
+          <lb ed="#C" n="81"/>scilicet damnatio que magis aggrauat quam 
+          cir<lb ed="#C" n="82" break="no"/>cunstantia boni. sed vbi non haberem probabili 
+          <lb ed="#C" n="83"/>tatem moralem quod esset in pecato: deberem 
+          ci<lb ed="#C" n="84" break="no"/>tius subuenire bono. &amp; sic de circunstantia 
+          <lb ed="#C" n="85"/>obiecti sufficiat. THec solutio monachinon 
+          <lb ed="#C" n="86"/>placet quia alias nunquam liceret repellere vim 
+          <lb ed="#C" n="87"/>vi quando constat de iniusto aggressu 
+          im<lb ed="#C" n="88" break="no"/>petentis / &amp; propterea ego non sum causa 
+          <lb ed="#C" n="89"/>nisi per accidens / quia est de per se in sua 
+          po<lb ed="#C" n="90" break="no"/>testate non damnari &amp; non in mea. 
+          <lb ed="#C" n="91"/>De circunstantia temporis. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

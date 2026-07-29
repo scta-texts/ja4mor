@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 13</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 13</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="64"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x08734"><!-- moralia-t1c13 -->
+        <head xml:id="ja4mor-x08734-Hd1e101">Caput 13</head>
+        <head xml:id="ja4mor-x08734-Hd1e103" type="question-title">De bonitate et malitia actuum moralium</head>
+        <p xml:id="ja4mor-x08734-d1e106">
+          <lb ed="#C" n="74"/>¶ De bonitate &amp; malitia actuum 
+          mora<lb ed="#C" n="75" break="no"/>lium. Cap. XIII
+        </p>
+        <p xml:id="ja4mor-x08734-d1e113">
+          <lb ed="#C" n="76"/>COnsequenter viden aum est 
+          <lb ed="#C" n="77"/>quid sit bonitas actus: &amp; 
+          <lb ed="#C" n="78"/>quid malitia. Et primo sic 
+          <lb ed="#C" n="79"/>prima propositio. Boni 
+          <lb ed="#C" n="80"/>tas actus nihil aliud est quam 
+          <lb ed="#C" n="81"/>conformitas actus libere 
+          <lb ed="#C" n="82"/>eliciti ad dictamen rectum 
+          <lb ed="#C" n="83"/>seu verum: cum debitis circunstantiis. &amp; hoc 
+          <lb ed="#C" n="84"/>habet Scotus. xl. distinctione secundi. Duram 
+          <lb ed="#C" n="85"/>dus. xxx viii. Vnde breuiter bonitas actus 
+          ni<lb ed="#C" n="86" break="no"/>hil aliud est quam actus bonus.
+        </p>
+        <p xml:id="ja4mor-x08734-d1e139">
+          ¶ Contra / Iacob 
+          <lb ed="#C" n="87"/>bene moraliter agebat volendo 
+          cognosce<lb ed="#C" n="88" break="no"/>re Lyam quam credebat esse suam. talis 
+          vo<lb ed="#C" n="89" break="no"/>tio erat bona moraliter: &amp; tamen non erat 
+          <lb ed="#C" n="90"/>conformis dictamini recto: sed errori 
+          inuincibi<lb ed="#C" n="91" break="no"/>li quo credebat illam esse suam: ergo ad bonita 
+          <lb ed="#C" n="92"/>tem actus non requritur quod sit conformis dictamini¬ 
+          <pb ed="#P" n="65"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>prudentiali vero. Simile argumentum fit de 
+          da<lb ed="#C" n="2" break="no"/>tione elemosine illi quem credo esse 
+          paupe<lb ed="#C" n="3" break="no"/>rem: iudico quod est ei subueniendum: &amp; non 
+          <lb ed="#C" n="4"/>est ignorantia culpabilis / volo huic subue 
+          <lb ed="#C" n="5"/>nire / talis volitio non est conformis vero 
+          di<lb ed="#C" n="6" break="no"/>ctamini immo errori.
+        </p>
+        <p xml:id="ja4mor-x08734-d1e173">
+          ¶ Pro solutione notam 
+          <lb ed="#C" n="7"/>dum quod triplex est modus dicendi. Dicit 
+          Du<lb ed="#C" n="8" break="no"/>randus quod talis volitio erat bona: &amp; 
+          confor<lb ed="#C" n="9" break="no"/>mis dictamini vero cilicet isti / ista est a me 
+          cogno<lb ed="#C" n="10" break="no"/>scenda &amp; non est error: quia si est 
+          inuincibi<lb ed="#C" n="11" break="no"/>lis non est error. Aliter dicit ocham quod quam 
+          <lb ed="#C" n="12"/>uis iudicium particulare sit falsum: tamen 
+          <lb ed="#C" n="13"/>habebat iudicium vniuersale quod est 
+          ve<lb ed="#C" n="14" break="no"/>rum / scilicet istud omnis vxor mea est a 
+          me<lb ed="#C" n="15" break="no"/>cognoscenda / &amp; ad bonitatem moralem 
+          suf<lb ed="#C" n="16" break="no"/>ficit secundum eum conformitas ad 
+          dicta<lb ed="#C" n="17" break="no"/>men vniuer sale quamuis dictamen particulare 
+          <lb ed="#C" n="18"/>sit falsum. Aliter dicit magister Martinus 
+          <lb ed="#C" n="19"/>quod talis habebat duo iuditia / vnum scilicet 
+          <lb ed="#C" n="20"/>omnis vxor mea est a me cognoscenda. &amp; 
+          se<lb ed="#C" n="21" break="no"/>cundum est / ista est a me cognoscenda: &amp; 
+          con<lb ed="#C" n="22" break="no"/>sequenter duas volitiones ad illa duo 
+          iudi<lb ed="#C" n="23" break="no"/>cia conformes. Primum iudicium erat verum 
+          <lb ed="#C" n="24"/>&amp; volitio illi conformis erat bona: &amp; 
+          secun<lb ed="#C" n="25" break="no"/>dum iudicium erat falsum: &amp; volitio illi 
+          con<lb ed="#C" n="26" break="no"/>formis erat mala: quia inimediate executiua 
+          <lb ed="#C" n="27"/>operationis / mala inquam moraliter: sed non 
+          in<lb ed="#C" n="28" break="no"/>putabiliter: propterea quod ignorantia 
+          inuin<lb ed="#C" n="29" break="no"/>cibilis excusabat non a malitia morali: sed ab 
+          <lb ed="#C" n="30"/>imputabilit ate. Ideo respondendo ad 
+          argu<lb ed="#C" n="31" break="no"/>mentum secundum opinionem Durandi 
+          <lb ed="#C" n="32"/>que videtur probabilior: dicitur quod sicut 
+          ex<lb ed="#C" n="33" break="no"/>falso sequitur verum quod similiter dicitur / 
+          iu<lb ed="#C" n="34" break="no"/>dicium quo iudico de Cicerone non 
+          indi<lb ed="#C" n="35" break="no"/>genti quod est ei danda el emosina: quia credo 
+          <lb ed="#C" n="36"/>eum esse pauperem illud dictamen quamuis sequae 
+          <lb ed="#C" n="37"/>tur ex falso est tamen verum. Contra. sit pla 
+          <lb ed="#C" n="38"/>to iudicans Ciceroni non esse dandam 
+          ele<lb ed="#C" n="39" break="no"/>mosinam. &amp; si sortes credens Ciceronem esse 
+          <lb ed="#C" n="40"/>pauperem / iudicat quod est ei danda elemosina. 
+          <lb ed="#C" n="41"/>illa duo sunt contraria: ergo vnum est verum 
+          <lb ed="#C" n="42"/>scilicet platonis. &amp; aliud falsum. ergo. 
+          Di<lb ed="#C" n="43" break="no"/>co quod si plato habeat tale iudicium / non est 
+          <lb ed="#C" n="44"/>ab aliquo Ciceroni danda elemosina tale est 
+          <lb ed="#C" n="45"/>falsum: sed si habeat tale iudicium / non est 
+          a<lb ed="#C" n="46" break="no"/>me danda elemosina Ciceroni tale est verum: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; tunc non contradicit iudicio sortis: sed 
+          se<lb ed="#C" n="48" break="no"/>habent illa impertinenter: &amp; nullo modo 
+          <lb ed="#C" n="49"/>contradictorie.
+        </p>
+        <p xml:id="ja4mor-x08734-d1e271">
+          ¶ Visum est ergo penes quid 
+          <lb ed="#C" n="50"/>attenditur bonitas actus moralis. sed queri 
+          <lb ed="#C" n="51"/>tur penes quid attenditur maior bonitas in 
+          <lb ed="#C" n="52"/>vno / quam in altero. Respondet monachus quod 
+          <lb ed="#C" n="53"/>maior bonitas non attenditur penes hoc quod 
+          <lb ed="#C" n="54"/>est esse magis conforme dictamini recto. 
+          vl<lb ed="#C" n="55" break="no"/>penes hoc quod est esse magis intensum: vel 
+          pe<lb ed="#C" n="56" break="no"/>nes hoc quod est posse acceptari ad maius 
+          pre<lb ed="#C" n="57" break="no"/>mium eternum vel tem porale. patet primum 
+          <lb ed="#C" n="58"/>Nulla ratio est magis vera quam altera sicut vnum 
+          <lb ed="#C" n="59"/>verum non est magis verum quam aliud / sicut 
+          pro<lb ed="#C" n="60" break="no"/>positio contingens non est magis vera quam 
+          ne<lb ed="#C" n="61" break="no"/>cessaria. igitur. Neque penes secundum. nam 
+          <lb ed="#C" n="62"/>stat actum magis intensum esse minus 
+          meri<lb ed="#C" n="63" break="no"/>torium quam minus intensum. vt stat actum 
+          di<lb ed="#C" n="64" break="no"/>ligendi deum remissum esse magis 
+          merito<lb ed="#C" n="65" break="no"/>rium actu intensiori diligendi proximum. 
+          <lb ed="#C" n="66"/>Neque penes tertium. patet quocumque premio 
+          <lb ed="#C" n="67"/>dato potest acceptari ad maius. seud( dicit 
+          mo<lb ed="#C" n="68" break="no"/>nachus) attenditur penes hoc quod de facto ad 
+          <lb ed="#C" n="69"/>maius premium eternum vel temporale 
+          ac<lb ed="#C" n="70" break="no"/>ceptatur. Contra hoc arguitur. quamuis adeo 
+          <lb ed="#C" n="71"/>pro actu meritorio nullum esset promissum 
+          <lb ed="#C" n="72"/>premium: nihilominus vnus actus essec 
+          al<lb ed="#C" n="73" break="no"/>tero melior moraliter. ergo quamuis actus 
+          mo<lb ed="#C" n="74" break="no"/>rales non acceptentur ad premium vel 
+          tem<lb ed="#C" n="75" break="no"/>porale vel eternum: ad huc aliqui essent 
+          ce<lb ed="#C" n="76" break="no"/>teris meliores. ergo excessus bonitatis non 
+          <lb ed="#C" n="77"/>attenditur penes hoc quod acceptatur ad 
+          ma<lb ed="#C" n="78" break="no"/>ius vel minus premium. Item sequitur quod 
+          ac<lb ed="#C" n="79" break="no"/>tus acceptatus ad premium eternum esset in 
+          <lb ed="#C" n="80"/>infinitum melior quam acceptatus ad 
+          tempora<lb ed="#C" n="81" break="no"/>le. ideo dicitur quod attenditur penes hoc quod est 
+          <lb ed="#C" n="82"/>esse conforme dictamini prudentiali 
+          secun<lb ed="#C" n="83" break="no"/>dum meliores circunstantias. puta quia 
+          cir<lb ed="#C" n="84" break="no"/>ca melius obiectum vel ad meliorem finem 
+          <lb ed="#C" n="85"/>ordinatum: &amp; sic de circunstantiis scilicet 
+          mo<lb ed="#C" n="86" break="no"/>di / loci &amp;c. sed circunstantie obiecti &amp; finis 
+          <lb ed="#C" n="87"/>sunt precipue. Alia propositio. malitia actus 
+          <lb ed="#C" n="88"/>non est difformitas ad dictamen verum 
+          ac<lb ed="#C" n="89" break="no"/>tu existens. patet. nam aliquis potest 
+          pecca<lb ed="#C" n="90" break="no"/>re se conformando dictamini vero &amp; etiam 
+          <lb ed="#C" n="91"/>erroneo. igitur illa malitia vniuersaliter non 
+          <lb ed="#C" n="92"/>est illa difformitas ad dictamen verum actu 
+          <pb ed="#P" n="66"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>existens. Tertia propositio. vt actus sit 
+          ma<lb ed="#C" n="2" break="no"/>lus nec requiritur nec sufficit quod sit difformis 
+          <lb ed="#C" n="3"/>dictamini quod si inesset: esset verum. Secum 
+          <lb ed="#C" n="4"/>da pars patet. puta quod non sufficit. nam 
+          vo<lb ed="#C" n="5" break="no"/>litio Iacob secundum Durandum &amp; Ocham 
+          <lb ed="#C" n="6"/>non erat mala: sed merebatur per illam / &amp; 
+          <lb ed="#C" n="7"/>tamen illa erat difformis dictamini quod 
+          si<lb ed="#C" n="8" break="no"/>infuisset: fuisset verum / ergo non sufficit ad 
+          <lb ed="#C" n="9"/>malitiam moralem quod actus sit difformis 
+          di<lb ed="#C" n="10" break="no"/>ctamini quod si inesset / esset verum. prima 
+          <lb ed="#C" n="11"/>pars patet. puta quod nec illud requiratur. nam 
+          <lb ed="#C" n="12"/>aliqua volitio que elicitur contra 
+          dictamen<lb ed="#C" n="13" break="no"/>erroneum est mala moraliter. patet. sortes 
+          <lb ed="#C" n="14"/>dictat quod mentiendum est / &amp; nihilominus 
+          <lb ed="#C" n="15"/>nult mentiri. talis nolitio est mala: &amp; tamen 
+          <lb ed="#C" n="16"/>non est difformis alicui dictam ini quod 
+          es<lb ed="#C" n="17" break="no"/>set verum si inesset. ergo vt actus sit malus 
+          <lb ed="#C" n="18"/>non requiritur quod sit difformis dictamini quod 
+          <lb ed="#C" n="19"/>de facto esset verum si inesset. Ideo ad 
+          viden<lb ed="#C" n="20" break="no"/>dum quid requiritur &amp; sufficiat ad malitiam 
+          <lb ed="#C" n="21"/>moralem ponitur propositio trimembris 
+          <lb ed="#C" n="22"/>que talis est. Vt aliquis actus sit malus 
+          mo<lb ed="#C" n="23" break="no"/>raliter requiritur &amp; sufficit quod sit difformis 
+          <lb ed="#C" n="24"/>dictamini actu existenti. vel existenti 
+          credi<lb ed="#C" n="25" break="no"/>to vero. vrquod sit difformis dictamini quod 
+          <lb ed="#C" n="26"/>si inesset / esset verum &amp; non habetur igno 
+          <lb ed="#C" n="27"/>rantia inuincibilis. &amp; ista vltima pars 
+          poni<lb ed="#C" n="28" break="no"/>tur propter casum de Iacob &amp; de illo qui dat 
+          <lb ed="#C" n="29"/>elemosinam diuiti quem credit pauperem. 
+          <lb ed="#C" n="30"/>Et omnes malitie morales reducuntur ad 
+          ali<lb ed="#C" n="31" break="no"/>quod istorum trium membrorum. quia 
+          om<lb ed="#C" n="32" break="no"/>nis malitia est difformitas actus libere 
+          elici<lb ed="#C" n="33" break="no"/>ti ad rectam rationem / vel ad illam que 
+          pu<lb ed="#C" n="34" break="no"/>tatur recta / vel ad aliquam que esset recta si 
+          ines<lb ed="#C" n="35" break="no"/>set cuius non habetur ignorantia 
+          inuincibi<lb ed="#C" n="36" break="no"/>lis opposita. TMihi videtur quod sufficit ad 
+          ma<lb ed="#C" n="37" break="no"/>litiam moralem quod sit contra dictamen 
+          actu<lb ed="#C" n="38" break="no"/>in existens vel quod si inesset esset verum si non 
+          <lb ed="#C" n="39"/>esset ignorantia inuincibilis. TQuerit 
+          Oc<lb ed="#C" n="40" break="no"/>cham. iii. quolibeto. qu. xv. vtrum illa 
+          conformi<lb ed="#C" n="41" break="no"/>tas &amp; difformitas sit aliqui distinctum ab actibus 
+          <lb ed="#C" n="42"/>conformibus vel difformibus / vel an sit 
+          ipse<lb ed="#C" n="43" break="no"/>met actus conformis vel difformis. Quantum 
+          <lb ed="#C" n="44"/>ad illam conformitatem apud Scotum &amp; 
+          rea<lb ed="#C" n="45" break="no"/>les illa conformitas est respectus. sed pro nunc 
+          <lb ed="#C" n="46"/>dico quod conformitas nihil aliud est quam actus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>conformis: quia opposito dato ille actus 
+          pos<lb ed="#C" n="48" break="no"/>set libere elici: &amp; non esse bonus. patet. deus 
+          <lb ed="#C" n="49"/>non necessitatur ad coagendum productio 
+          <lb ed="#C" n="50"/>ni illius respectus. difficultas est de 
+          diffor<lb ed="#C" n="51" break="no"/>mitate. vnde sco. in.d ii. d. xxx vi. ponit. iiii. 
+          <lb ed="#C" n="52"/>per ordinem. Primum quod malitia non est 
+          pri<lb ed="#C" n="53" break="no"/>uatio boni nature. vnde bonum nature non 
+          <lb ed="#C" n="54"/>est aliud quam habilitas naturalis ad bonum. 
+          <lb ed="#C" n="55"/>Dixerunt aliqui quod omme malum aliquid 
+          adi<lb ed="#C" n="56" break="no"/>mit de illa habilitate ad bonum. contra quos 
+          <lb ed="#C" n="57"/>arguit Sco. &amp; precipua eius ratio est ista. 
+          se<lb ed="#C" n="58" break="no"/>cundum peccatum potest esse eque graue cum 
+          <lb ed="#C" n="59"/>primo / ergo aufert tantam quantitatem 
+          de<lb ed="#C" n="60" break="no"/>bono nature sicut primum. &amp; tunc per 
+          ap<lb ed="#C" n="61" break="no"/>plicationem finitorum peccatorum 
+          totali<lb ed="#C" n="62" break="no"/>ter auferretur illud bonum nature. quod est 
+          <lb ed="#C" n="63"/>falsum. ergo malitia actus non est priuatio 
+          <lb ed="#C" n="64"/>boni nature. Secundo dicit quod non est 
+          priua<lb ed="#C" n="65" break="no"/>tio boni gratuiti: quia veniale habet 
+          mali<lb ed="#C" n="66" break="no"/>tiam: &amp; tamen gratuita non priuat. Tertio malitia 
+          <lb ed="#C" n="67"/>non est priuatio boni hbitus oppositi 
+          producibif<lb ed="#C" n="68" break="no"/>ex oppositis actibus: quia cum actu peccati stat 
+          inten<lb ed="#C" n="69" break="no"/>sissimus habitus actuum oppositorum. Sed quarto 
+          <lb ed="#C" n="70"/>ditur quod malitia actus est priuatio rectitudinis 
+          de<lb ed="#C" n="71" break="no"/>bite inesse tali actui. patet. omnis creatura est 
+          <lb ed="#C" n="72"/>debitrix deo quod actus suos eliciat 
+          conformi<lb ed="#C" n="73" break="no"/>ter ad dictamen rectum. Et insequendo 
+          Oc<lb ed="#C" n="74" break="no"/>cham conformitas est ipse actus conformis 
+          <lb ed="#C" n="75"/>ideo ponitur prima propositio. Non 
+          que<lb ed="#C" n="76" break="no"/>libet malitia cuiuscumque actus est priuatio 
+          re<lb ed="#C" n="77" break="no"/>ctitudinis debite inesse illi actui / vt malitia 
+          <lb ed="#C" n="78"/>odii dei / vel volitio furandi non est priua 
+          <lb ed="#C" n="79"/>tio rectitudinis debite inesse illi actui. patet 
+          <lb ed="#C" n="80"/>illi actui nulla potest esse rectitudo. Tum 
+          pri<lb ed="#C" n="81" break="no"/>mo / dicit Occham quod rectitudo non est nisi 
+          <lb ed="#C" n="82"/>actus rectus: &amp; nulla rectitudo est apta nata 
+          <lb ed="#C" n="83"/>inesse illi actui: ergo malitia non est carentia 
+          <lb ed="#C" n="84"/>rectitudinis debite inesse actui. Tum 
+          secun<lb ed="#C" n="85" break="no"/>do. &amp; est apparentius argumentum occhanm 
+          <lb ed="#C" n="86"/>Est impossibile quod volitioni furandi vel 
+          o<lb ed="#C" n="87" break="no"/>dii dei insit rectitudo: cum sit actus intrinse 
+          <lb ed="#C" n="88"/>ce vitiosus. ergo nullus obligatur ad 
+          dan<lb ed="#C" n="89" break="no"/>dam rectitudinem illi actui. consequentia 
+          <lb ed="#C" n="90"/>patet. cum nullus obligetur ad 
+          impossibi<lb ed="#C" n="91" break="no"/>le. igitur. Secunda propositio. malitia actus T 
+          <lb ed="#C" n="92"/>seu difformitas: non est priuatio rectitudi¬ 
+          <pb ed="#P" n="67"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nis debite inesse voluntati vniuersaliter. 
+          pa<lb ed="#C" n="2" break="no"/>tet. possibile est quod sortes velit furari pro 
+          ten<lb ed="#C" n="3" break="no"/>pore pro quo non obligatur ad nolitionem 
+          <lb ed="#C" n="4"/>contrariam: certum est quod non obligor pro 
+          <lb ed="#C" n="5"/>omni tempore diligere platonem. lignetur 
+          <lb ed="#C" n="6"/>tempus quo non obligor: &amp; in illo illum 
+          <lb ed="#C" n="7"/>odiam. quo facto malitia odii non est priua 
+          <lb ed="#C" n="8"/>tio rectitudinis protunc debite inesse volum 
+          <lb ed="#C" n="9"/>tati: patet. si malitia istius actus sit priuatio 
+          <lb ed="#C" n="10"/>rectitudinis debite inesse voluntati maxime 
+          <lb ed="#C" n="11"/>esset priuatio rectitudinis amoris platonis 
+          <lb ed="#C" n="12"/>sed talis rectitudo non est pro nunc debita: 
+          <lb ed="#C" n="13"/>quia non teneor pro nunc ad amandum 
+          pla<lb ed="#C" n="14" break="no"/>tonem: ergo. Secundo. si malitia cuiuscumque 
+          <lb ed="#C" n="15"/>actus esset priuatio: sequetur quod malitia illius 
+          <lb ed="#C" n="16"/>peccati transgressionis esset precise omissio 
+          <lb ed="#C" n="17"/>&amp; sic non foret peius transgredi &amp; 
+          omitte<lb ed="#C" n="18" break="no"/>re simul quam solum omittere. patet. si malitia 
+          <lb ed="#C" n="19"/>sit solum illa priuatio. ergo non foret peius 
+          <lb ed="#C" n="20"/>&amp;c. quod est falsum. ergo non cuiuslibet 
+          ac<lb ed="#C" n="21" break="no"/>tus mali malitia est priuatio rectitudinis 
+          de<lb ed="#C" n="22" break="no"/>bite inesse voluntati. Tertia propositio. 
+          ali<lb ed="#C" n="23" break="no"/>quando malitia est priuatio rectitudinis 
+          pr<lb ed="#C" n="24" break="no"/>tunc debite. patet tum primo. cuiuslibet 
+          o<lb ed="#C" n="25" break="no"/>missionis malitia est priuatio rectitudinis 
+          pro<lb ed="#C" n="26" break="no"/>tunc debite: quia omissio est priuatio actus 
+          <lb ed="#C" n="27"/>recti. Tum secundo. stat aliquem actum esse 
+          <lb ed="#C" n="28"/>malum non propter positionem male 
+          cir<lb ed="#C" n="29" break="no"/>cunstantie: sed duntaxat propterd efectum 
+          bo<lb ed="#C" n="30" break="no"/>ne circunstantie. vt sortes pro aliquo 
+          tem<lb ed="#C" n="31" break="no"/>pore non solum tenetur subuenire pauperi 
+          <lb ed="#C" n="32"/>sed etiam propter deum. Ideo si subueniat 
+          <lb ed="#C" n="33"/>etiam non propter malum finem solum 
+          o<lb ed="#C" n="34" break="no"/>mittendo circunstantiam bonam scilicet propter 
+          <lb ed="#C" n="35"/>deum talis actus est malus / &amp; malitia illius 
+          <lb ed="#C" n="36"/>est priuatio rectitudinis pro tunc debite in 
+          <lb ed="#C" n="37"/>esse actui vel voluntati. Ideo dicit Occham 
+          <lb ed="#C" n="38"/>tria. primum quod non semper malitia actus est 
+          <lb ed="#C" n="39"/>priuatio rectitudinis debite inesse actui. 
+          se<lb ed="#C" n="40" break="no"/>cundum / non semper est priuatio rectitudinis debite 
+          <lb ed="#C" n="41"/>inesse voluntati. tertium. aliquando est priuatio 
+          re<lb ed="#C" n="42" break="no"/>ctitudinis debite inesse actui vel voluntati. 
+          <lb ed="#C" n="43"/>TIngeniosissime impugnat occham 
+          Sco<lb ed="#C" n="44" break="no"/>tum in hac materia: sed videtur quod non 
+          suffi<lb ed="#C" n="45" break="no"/>ciunt ponderationes posite quia st ante 
+          con<lb ed="#C" n="46" break="no"/>scientia dictante quod est mentiendum iocose¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; posita nolitione qua nolo mentiri 
+          ioco<lb ed="#C" n="48" break="no"/>se talis actus est malus &amp; tamen ibi non est 
+          <lb ed="#C" n="49"/>carentia rectitudinis debite inesse actui vel 
+          <lb ed="#C" n="50"/>voluntati / &amp; eodem modo de odio 
+          plato<lb ed="#C" n="51" break="no"/>nis in casulibri pro pterea aliquid est 
+          adden<lb ed="#C" n="52" break="no"/>dum scilicet vel positio malitie debite non 
+          <lb ed="#C" n="53"/>inesse. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 21</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 21</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="82"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x12554"><!-- moralia-t1c21 -->
+        <head xml:id="ja4mor-x12554-Hd1e101">Caput 21</head>
+        <head xml:id="ja4mor-x12554-Hd1e103" type="question-title">De concursu habituum adactus</head>
+        <p xml:id="ja4mor-x12554-d1e106">
+          <lb ed="#C" n="20"/>¶ De concursu habituum 
+          <lb ed="#C" n="21"/>adactus. Cap. xxi.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e113">
+          <lb ed="#C" n="22"/>REstat nunc videre ad quos actus 
+          con<lb ed="#C" n="23" break="no"/>currit habitus. vtrum habitus 
+          so<lb ed="#C" n="24" break="no"/>lum concurrat ad actus eiusdem 
+          spe<lb ed="#C" n="25" break="no"/>ciei: cum illis ex quibus genitus 
+          <lb ed="#C" n="26"/>est. vel vtrum aliquando concurrat ad actus 
+          <lb ed="#C" n="27"/>differentes specie ab illis quibus est genitus 
+        </p>
+        <p xml:id="ja4mor-x12554-d1e129">
+          <lb ed="#C" n="28"/>¶ Primo notandum. vt dicit Occham in 
+          ter<lb ed="#C" n="29" break="no"/>tio. quod dupliciter habitus concurrit ad actum. 
+          <lb ed="#C" n="30"/>Vno modo immediate / hoc est dictu 
+          con<lb ed="#C" n="31" break="no"/>currit ad actum taliter quod non concurrit per 
+          <lb ed="#C" n="32"/>prius ad alterum effectum quam ad illum. Alio 
+          <lb ed="#C" n="33"/>modo mediate. hoc est immediate 
+          concur<lb ed="#C" n="34" break="no"/>rit ad alterum actum: &amp; iste alter concurrit 
+          <lb ed="#C" n="35"/>ad istum secundum. ideo habitus concurrit 
+          <lb ed="#C" n="36"/>mediate ad illum / vt habitus pricipiorum 
+          <lb ed="#C" n="37"/>concurrit ad habitum conclusionis: &amp; im 
+          <lb ed="#C" n="38"/>mediate ad actum siue assensnm 
+          principio<lb ed="#C" n="39" break="no"/>rum: &amp; assensus principiorum im mediate 
+          <lb ed="#C" n="40"/>ad assensum conclusionis: sic mediate 
+          habi<lb ed="#C" n="41" break="no"/>tus premissarum concurrit ad habitum 
+          con<lb ed="#C" n="42" break="no"/>clusionis vbi tam actus premissarum quam actus 
+          <lb ed="#C" n="43"/>conclusionis mediat. pari forma habitus 
+          fi<lb ed="#C" n="44" break="no"/>nis concurrit ad actum medii mediate: &amp; 
+          in<lb ed="#C" n="45" break="no"/>mediate ad actum finis.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e172">
+          ¶ Hoc supposito 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>ponitur talis propositio communis apud 
+          <lb ed="#C" n="47"/>docto. quod habitus nunquam concurrit immedia 
+          <lb ed="#C" n="48"/>te nisi ad actus eiusdem speciei cum illis ex i 
+          <lb ed="#C" n="49"/>quibus genitus est: sed mediate bene 
+          concur<lb ed="#C" n="50" break="no"/>rit ad actus differentes specie: sicut dictum est 
+          <lb ed="#C" n="51"/>de habitu principiorum &amp; conclusionis quod 
+          <lb ed="#C" n="52"/>differunt specie. Probatur propositio 
+          assun<lb ed="#C" n="53" break="no"/>pta. nun quam habitus concurrit ad actus nisi sint 
+          <lb ed="#C" n="54"/>intensiui saltem intem sius reddant habitum 
+          <lb ed="#C" n="55"/>intensiorem: sed actus differentes specie a prae 
+          <lb ed="#C" n="56"/>cedentibus actibus non possunt 
+          produce<lb ed="#C" n="57" break="no"/>re partem eiusdem speciei in habitu cum 
+          par<lb ed="#C" n="58" break="no"/>te quam precedentes produxerunt. nam 
+          si<lb ed="#C" n="59" break="no"/>sint actus differentes specie habebunt 
+          effe<lb ed="#C" n="60" break="no"/>ctus differentes specie: ideo effectus adequa 
+          <lb ed="#C" n="61"/>tus productus ab istis erit alterius speciei ab 
+          <lb ed="#C" n="62"/>effectu adequato pro ducto ab aliis specie 
+          dif<lb ed="#C" n="63" break="no"/>ferentibus: quia nulla causa pure naturalis 
+          <lb ed="#C" n="64"/>habet effectus adequatos differentes specie 
+          <lb ed="#C" n="65"/>ergo propositum verum. TProbatur aliter 
+          <lb ed="#C" n="66"/>hec propositio da oppositum vnus habitus 
+          <lb ed="#C" n="67"/>inclinat in actus alterius speciei ab actu a quo 
+          <lb ed="#C" n="68"/>emersit / sequitur quod inclinabit in omnem 
+          ac<lb ed="#C" n="69" break="no"/>tum. patet non est maior ratio quod in vnum 
+          <lb ed="#C" n="70"/>quam in alium / ergo si in vnum potest etiam in 
+          <lb ed="#C" n="71"/>alium poterit. TContra hoc arguitur ex 
+          con<lb ed="#C" n="72" break="no"/>muni resolutione doctorum. Amor 
+          alicu<lb ed="#C" n="73" break="no"/>ius obiecti causatus ex notitia intuitiua 
+          dif<lb ed="#C" n="74" break="no"/>fert spen ab amore causato ex notitia 
+          abstra<lb ed="#C" n="75" break="no"/>ctiua. vnde dicit Sco. in quarto distinctione. 
+          <lb ed="#C" n="76"/>xlix. quod fruitio beatifica differt specie a 
+          frui<lb ed="#C" n="77" break="no"/>tione vie: quia vna causatur mediante 
+          noti<lb ed="#C" n="78" break="no"/>tia intuitiua / alia vero mediante notitis 
+          ob<lb ed="#C" n="79" break="no"/>scura. Similiter. sortes ex notitia intuitiua 
+          <lb ed="#C" n="80"/>platonis dilexit eum. iam habet habitum acqui 
+          <lb ed="#C" n="81"/>situm diligendi eum. lit plato absens: &amp; 
+          ha<lb ed="#C" n="82" break="no"/>beat notitiam abstractiuam. ipse sortes 
+          fer<lb ed="#C" n="83" break="no"/>uentius diligit quam si nunquam dilexisset. ergo 
+          ha<lb ed="#C" n="84" break="no"/>bitus concurrit ad actum diligendi: &amp; talis 
+          <lb ed="#C" n="85"/>actus differt specie ab actibus diligendi exquo 
+          <lb ed="#C" n="86"/>bus talis habitus genitus est: ergo habitus 
+          <lb ed="#C" n="87"/>concurrit ad actum differentem specie illis 
+          <lb ed="#C" n="88"/>a quibus emersit.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e270">
+          ¶ Preterea. sit sortes qui 
+          <lb ed="#C" n="89"/>prius vidit platonem frequenter: &amp; 
+          iudica<lb ed="#C" n="90" break="no"/>bat platonem esse per illam notitiam 
+          intui<lb ed="#C" n="91" break="no"/>tiuam. iam platioe absente / per illam abstra 
+          <pb ed="#P" n="83"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ctiuam iudicabit euidenter polatonem fuisse 
+          <lb ed="#C" n="2"/>&amp; ad istud iudicium non sufficiunt notitie 
+          <lb ed="#C" n="3"/>abstractiue cum intellectu: ergo concurrit 
+          <lb ed="#C" n="4"/>aliquid aliud: &amp; non videtur quid sit illud 
+          <lb ed="#C" n="5"/>preter habitum: ergo habitus concurrit ad 
+          <lb ed="#C" n="6"/>illud iudicium quo iudicat prolatonem fuisse: 
+          <lb ed="#C" n="7"/>&amp; tale differt specie ab illo iud icio ex quo 
+          <lb ed="#C" n="8"/>hintus est genitus: nam ista duo iudicia quibus 
+          iu<lb ed="#C" n="9" break="no"/>dico platonem esse &amp; platonem fuisse specie 
+          dif<lb ed="#C" n="10" break="no"/>ferunt / ergo habitus &amp;c. Et istud argumentum est 
+          <lb ed="#C" n="11"/>multum apparens: &amp; videtur concludere. 
+          <lb ed="#C" n="12"/>Si dicas quod ad istud iudicium causandum 
+          pla<lb ed="#C" n="13" break="no"/>to fuit / sufficit notitia abstractiua: tunc 
+          infe<lb ed="#C" n="14" break="no"/>ram quod talis esset per se nota. quod est falsum: 
+          <lb ed="#C" n="15"/>quia ad per se notam sufficiunt intuitiue 
+          vr<lb ed="#C" n="16" break="no"/>abstractiue terminorum. certum est quod si 
+          sor<lb ed="#C" n="17" break="no"/>tes prius iudicauerat platonem esse quando 
+          <lb ed="#C" n="18"/>videbat eum / &amp; iam aduertat. iudicat quod 
+          pla<lb ed="#C" n="19" break="no"/>to fuit immo iuramento affirmaret: &amp; est 
+          ei<lb ed="#C" n="20" break="no"/>euidenter notum / ad istud iudicium 
+          causan<lb ed="#C" n="21" break="no"/>dum non sufficiunt notitie abst ractiue: quia 
+          <lb ed="#C" n="22"/>tunc essent per se nota vt dictum est. ergo 
+          <lb ed="#C" n="23"/>aliquid aliud concurrit: &amp; non videtur 
+          nisi<lb ed="#C" n="24" break="no"/>habitus. ergo habitus concurrit ad actus 
+          dif<lb ed="#C" n="25" break="no"/>ferentes specie ab illis ex quibus genitus est 
+          <lb ed="#C" n="26"/>Item dicit magister Martinus in prima que 
+          <lb ed="#C" n="27"/>stione de fortitudine conclusione septima 
+          <lb ed="#C" n="28"/>quod habitus fortitudinis aggressiue vt 
+          habi<lb ed="#C" n="29" break="no"/>tus generatus ex frequentibus volitionibus 
+          <lb ed="#C" n="30"/>volo fortiter aggredi inimicos immediate 
+          <lb ed="#C" n="31"/>concurrit ad actum fortitudinis confusum 
+          <lb ed="#C" n="32"/>puta ad istum actum / agendum est fortiter. 
+          <lb ed="#C" n="33"/>qui tamen differt specie a primo actu / quando 
+          se<lb ed="#C" n="34" break="no"/>cundus actus fertur super aliud obiectum quam 
+          <lb ed="#C" n="35"/>primus actus / ergo habitus aliquando 
+          con<lb ed="#C" n="36" break="no"/>currit ad actus differentes specie ad illis ex 
+          <lb ed="#C" n="37"/>quibus genitus est.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e364">
+          ¶ Vnde apparentia est: 
+          <lb ed="#C" n="38"/>quod vbi habitus habet pro partiali obiecto 
+          ob<lb ed="#C" n="39" break="no"/>iectum alterius actus ab illo a quo genitus 
+          <lb ed="#C" n="40"/>est: quod concurrit immediate ad illos astus: quo 
+          <lb ed="#C" n="41"/>quidem diuerse sunt speciei / cum diuersorum 
+          <lb ed="#C" n="42"/>sint obiectorum. Similiter habitus medio 
+          <lb ed="#C" n="43"/>rum &amp; finis qui est vnicus: vt tenet Martinus 
+          <lb ed="#C" n="44"/>conformiter ad Gregorium: concurrit 
+          im<lb ed="#C" n="45" break="no"/>mediate ad actus mediorum: &amp; ad actus 
+          fi<lb ed="#C" n="46" break="no"/>nis: &amp; ad actus vtriusque simul: quitamen om¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nes differunt specie adinuincem.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e390">
+          ¶ 
+          Respon<lb ed="#C" n="48" break="no"/>detur ad illud argumentum de sorte qui 
+          iu<lb ed="#C" n="49" break="no"/>dicat euidenter platonem fuisse quem 
+          fre<lb ed="#C" n="50" break="no"/>quenter intuitiue vidit. concedo cotum quod 
+          <lb ed="#C" n="51"/>ipse sic euidenter iudicat. &amp; nego quod hoc sit 
+          <lb ed="#C" n="52"/>ab habitu ibi derelicto: sed dico quod nisi 
+          re<lb ed="#C" n="53" break="no"/>cordetur se alias sortem esse: &amp; se iudicasse 
+          sor<lb ed="#C" n="54" break="no"/>tem esse nunquam assentiet illi propositioni / sed 
+          <lb ed="#C" n="55"/>ista ratio quam potest habere sufficit ad hoc 
+          <lb ed="#C" n="56"/>scilicet recordat io quod alias vidit eum. Vnde 
+          <lb ed="#C" n="57"/>bene sequitur. alias euidenter iudicaui 
+          sor<lb ed="#C" n="58" break="no"/>tem esse. ergo sortes tunc fuit. si iam recordor 
+          me<lb ed="#C" n="59" break="no"/>alias iudicasse / per istam rationem possum 
+          <lb ed="#C" n="60"/>habere iudicium euidens consequentis / 
+          pu<lb ed="#C" n="61" break="no"/>ta quod sortes fuit.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e423">
+          ¶ Replicatur sic. quaro a quo 
+          <lb ed="#C" n="62"/>causatur iste assensus quo iudico me alias 
+          sor<lb ed="#C" n="63" break="no"/>tem vidisse / vel ex solis notitiis 
+          apprehensi<lb ed="#C" n="64" break="no"/>uis abstractiuis de iudicio preterito. 
+          vTcau<lb ed="#C" n="65" break="no"/>satur ab aliquo alio. si primum: ergo illa erit 
+          <lb ed="#C" n="66"/>mihi per se nota. quia sufficiunt 
+          apprehen<lb ed="#C" n="67" break="no"/>siue abstractiue per te. &amp; non habeo nisi 
+          no<lb ed="#C" n="68" break="no"/>titias abstractiuas: quia tale iudicium non est / 
+          <lb ed="#C" n="69"/>immo non habeo nisi abstractiuam illius 
+          <lb ed="#C" n="70"/>iudicii preteriti. ergo oportet dicere quod 
+          iu<lb ed="#C" n="71" break="no"/>dicium causatur partialiter ex habitu 
+          de<lb ed="#C" n="72" break="no"/>relicto &amp; causato ex illis assensibus quibus 
+          <lb ed="#C" n="73"/>iudicabam sortem esse euidenter: &amp; isti actus 
+          <lb ed="#C" n="74"/>differunt specie ab actibus precedentibus. 
+          <lb ed="#C" n="75"/>Vel sic. &amp; clarius. ergo oportet dicere quod 
+          il<lb ed="#C" n="76" break="no"/>lud iudicium quo nunc iudico sortem 
+          fuis<lb ed="#C" n="77" break="no"/>se vel vidisse causatur ex habitu derelicto. 
+          <lb ed="#C" n="78"/>sed ille est causatus ex actu alterius speciei: 
+          <lb ed="#C" n="79"/>scilicet ex assensu causato a nocitia intuitiua 
+          <lb ed="#C" n="80"/>extremorum quam sit actus ad quem nunc 
+          con<lb ed="#C" n="81" break="no"/>currit. igitur habitus concurrit ad actus 
+          dif<lb ed="#C" n="82" break="no"/>ferentes specie ab illis ex quibus genitus est 
+          <lb ed="#C" n="83"/>Dico breuiter. quod argumentum non 
+          conclu<lb ed="#C" n="84" break="no"/>dit contra modernos dicentes quod 
+          proposi<lb ed="#C" n="85" break="no"/>tio de presenti &amp; de preterito differunt 
+          spe<lb ed="#C" n="86" break="no"/>cie: &amp; similiter assensus earum differunt 
+          spe<lb ed="#C" n="87" break="no"/>cie. Vbi tamen argumenta ista nullius essent 
+          <lb ed="#C" n="88"/>difficultatis apud antiquos tenentes quod est 
+          <lb ed="#C" n="89"/>idem iudicium propositionis de presenti / 
+          <lb ed="#C" n="90"/>&amp; de preterito / &amp; quod ille propositiones non 
+          <lb ed="#C" n="91"/>differunt specie. Tunc diceretur quod causatur 
+          <lb ed="#C" n="92"/>illud iudicium ab habitu derelicto. &amp; quod il¬ 
+          <pb ed="#P" n="84"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>li duo assensus sunt eiusdem speciei. Vnde 
+          <lb ed="#C" n="2"/>tamen pro opinione modernorum 
+          conce<lb ed="#C" n="3" break="no"/>dendum est quod aliquis habitus immediate 
+          con<lb ed="#C" n="4" break="no"/>currit ad actus diuersarum specierum. &amp; hoc 
+          <lb ed="#C" n="5"/>non est inconueniens: quando illi duo actus 
+          <lb ed="#C" n="6"/>habent idem obiectum totale: vt est in 
+          pro<lb ed="#C" n="7" break="no"/>posito. nam ille propositiones de 
+          presenti<lb ed="#C" n="8" break="no"/>&amp; de preterito sunt quodammodo eedem. 
+          <lb ed="#C" n="9"/>&amp; sunt idem obiectum: licet assensus sint 
+          di<lb ed="#C" n="10" break="no"/>uersi specie. Et similiter soluitur primum 
+          ar<lb ed="#C" n="11" break="no"/>gumentum. quando sortes amatur ex 
+          noti<lb ed="#C" n="12" break="no"/>tia intuitiua que postea est abstractiua: est idem 
+          <lb ed="#C" n="13"/>obiectum totale secundum eandem rationem. 
+          <lb ed="#C" n="14"/>quia ille due notitie scilicet abstractiua &amp; 
+          in<lb ed="#C" n="15" break="no"/>tuitiua sunt synonime / licet differant specie 
+          <lb ed="#C" n="16"/>Conceditur illatum: quando est penitus idem 
+          <lb ed="#C" n="17"/>obiectum sub eadem ratione: vt ibi sortes 
+          <lb ed="#C" n="18"/>visus intuitiue: &amp; abstractiue semper est idem: 
+          <lb ed="#C" n="19"/>&amp; iidem amores illi qui de eo habentur sunt 
+          <lb ed="#C" n="20"/>eiusdem obiecti. licet sint inter se diuersi 
+          spe<lb ed="#C" n="21" break="no"/>cie. &amp; ideo non inconuenit quod idem habitus 
+          <lb ed="#C" n="22"/>concurrat ad illos actus. Similiter non 
+          incon<lb ed="#C" n="23" break="no"/>uenit habitum concurrere ad actus 
+          differen<lb ed="#C" n="24" break="no"/>tes specie: quando illi actus sunt obiectorum 
+          <lb ed="#C" n="25"/>que sunt partialia obiecta habitus: vt visum 
+          <lb ed="#C" n="26"/>est. Si autem non esset totale obiectum: vfvnum 
+          <lb ed="#C" n="27"/>non includeretur in alio secundum eandem 
+          <lb ed="#C" n="28"/>rationem: vel est totale obiectum: secundum 
+          <lb ed="#C" n="29"/>diuersas rationes. vt in amore &amp; odio 
+          alicu<lb ed="#C" n="30" break="no"/>ius vnus habitus nunquam concurrit partialiter 
+          <lb ed="#C" n="31"/>ad actus differentes specie.
+        </p>
+        <p xml:id="ja4mor-x12554-d1e564">
+          ¶ Est igitur 
+          re<lb ed="#C" n="32" break="no"/>gula generalis. Nunquam habitus concurrit 
+          in<lb ed="#C" n="33" break="no"/>mediate ad actus differentes specie nisi illi 
+          ac<lb ed="#C" n="34" break="no"/>tus sint de eodem obiecto: vel vnius 
+          obie<lb ed="#C" n="35" break="no"/>ctum sit partiale obiectum obiecti habitus: 
+          <lb ed="#C" n="36"/>vel obiecta vtriusque sint partialia obiecta 
+          ha<lb ed="#C" n="37" break="no"/>bitus. quoniam tunc non inconuenit. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

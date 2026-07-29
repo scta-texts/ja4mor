@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 6</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 6</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="139"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x25197"><!-- moralia-t3c6 -->
+        <head xml:id="ja4mor-x25197-Hd1e101">Caput 6</head>
+        <head xml:id="ja4mor-x25197-Hd1e103" type="question-title">De subiecto virtutum moralium</head>
+        <p xml:id="ja4mor-x25197-d1e106">
+          <lb ed="#C" n="74"/>¶ De subiecto virtutum moralium. Cape. VI.
+        </p>
+        <p xml:id="ja4mor-x25197-d1e111">
+          <lb ed="#C" n="75"/>VIsum est de obiecto virtutis 
+          mo<lb ed="#C" n="76" break="no"/>ralis: &amp; quod vniuscuiusque virtutis 
+          <lb ed="#C" n="77"/>moralis indifferenter obiectum 
+          po<lb ed="#C" n="78" break="no"/>cest esse operatio vel passio. Iam 
+          <lb ed="#C" n="79"/>consequenter queritur de subiecto virtutum 
+          <lb ed="#C" n="80"/>moralium. Vtrum sint in ratione vel in 
+          ap<lb ed="#C" n="81" break="no"/>petitu sensitiuo. Opinio sancti Thome 
+          pri<lb ed="#C" n="82" break="no"/>ma secunde questione quinquag 
+          esimasex<lb ed="#C" n="83" break="no"/>ta / articulis quarto &amp; sexto consist it in duo 
+          <lb ed="#C" n="84"/>bus punctis. Primum. Alique virtutes sunt 
+          <lb ed="#C" n="85"/>ponende in appetitu sensitiuo. Secundum / 
+          <lb ed="#C" n="86"/>Omnes virtutes morales que sunt ad 
+          seip<lb ed="#C" n="87" break="no"/>sum que scilicet inclinant ad bonum sibi: sunt 
+          <lb ed="#C" n="88"/>in appetitu sensitiuo / vt sunt fortitudo / &amp; 
+          <lb ed="#C" n="89"/>temperantia / &amp; omnes quam sunt ad deum &amp; 
+          pro<lb ed="#C" n="90" break="no"/>ximum vt iusticia sunt in voluntate. Dicit 
+          <lb ed="#C" n="91"/>ente in illo sexto articulo praeallegato quod 
+          virtu<lb ed="#C" n="92" break="no"/>tes quam ordinant affectum hominis in deum vel in pro 
+          <lb ed="#C" n="93"/>ximum sunt in voluntate sicut in subiecto 
+          <pb ed="#P" n="140"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>vt charitas: iusticia &amp; huiusmodi: sed ille quae 
+          <lb ed="#C" n="2"/>ordinant ad bonum proprium ipsius volentis 
+          <lb ed="#C" n="3"/>sicut fortitudo &amp; temperantia que sunt 
+          circa<lb ed="#C" n="4" break="no"/>passiones sunt subiectiue in appetitu 
+          sensi<lb ed="#C" n="5" break="no"/>tiuo. Patet primum dictum eius. Quandocumque 
+          <lb ed="#C" n="6"/>aliqua operatio procedit ab aliqua potentia 
+          <lb ed="#C" n="7"/>secundum quod mouetur ab altera potentia: vt 
+          <lb ed="#C" n="8"/>operatio illa sit perfecta oportet vtramque illa 
+          <lb ed="#C" n="9"/>rum potentiarum &amp; mouentis &amp; mote esse 
+          <lb ed="#C" n="10"/>perfectam. Vnde in quarto articulo prealle 
+          <lb ed="#C" n="11"/>gato querit sanctus Thomas vtrum 
+          irascibi<lb ed="#C" n="12" break="no"/>lis &amp; concupiscibilis possint esse subiectum 
+          <lb ed="#C" n="13"/>virtutis. Respondet quod irascibilis &amp; 
+          concu<lb ed="#C" n="14" break="no"/>piscibilis dupliciter possunt considerari. Vno 
+          <lb ed="#C" n="15"/>modo secundum se inquantum partes 
+          appeti<lb ed="#C" n="16" break="no"/>tus sensiciui: &amp; hoc modo non competit eis quod 
+          <lb ed="#C" n="17"/>sint subiectum vrtutis / quia huiusmodi vires 
+          <lb ed="#C" n="18"/>sunt communes nobis &amp; brutis. Alio modo 
+          <lb ed="#C" n="19"/>considerantur inquantum participant rationem: 
+          <lb ed="#C" n="20"/>&amp; per hoc quod sunt nate rationi obedire / &amp; sic 
+          <lb ed="#C" n="21"/>possunt esse subiectum virtutis humane. quod 
+          <lb ed="#C" n="22"/>enim in irascibili &amp; concupiscibili sint alique 
+          <lb ed="#C" n="23"/>virtutes. Patet: actus enim qui progreditur ab 
+          <lb ed="#C" n="24"/>vna potentia secundum quod est ab alia mota non 
+          <lb ed="#C" n="25"/>potest esse perfectus nisi vtraque potentia sit 
+          <lb ed="#C" n="26"/>bne disposita ad actum / sicut actus artificis non 
+          <lb ed="#C" n="27"/>potest esse congruus nisi etiam artifex sit bene 
+          <lb ed="#C" n="28"/>dispositus ad agendum &amp; etiam ipsum 
+          instru<lb ed="#C" n="29" break="no"/>mentum / alias non operetur operationem 
+          <lb ed="#C" n="30"/>perfectam / sed vt iste operationes procedentes 
+          <lb ed="#C" n="31"/>a potentia sensitiua secundum quod mouetur 
+          a<lb ed="#C" n="32" break="no"/>potentia rationali / vt operationes fortitudis 
+          <lb ed="#C" n="33"/>&amp; temperantie sint perfecte requritur quod 
+          per<lb ed="#C" n="34" break="no"/>ficiatur &amp; ratio &amp; appetitus sensitiuus: sed 
+          <lb ed="#C" n="35"/>in ordine ad istam operationem non perficitur 
+          <lb ed="#C" n="36"/>appetitus sensitiuus nec ratio nisi per 
+          habi<lb ed="#C" n="37" break="no"/>tus virtuosos: ergo oportet de necessitate 
+          <lb ed="#C" n="38"/>ponere in potentia sensitiua secundum quod est 
+          <lb ed="#C" n="39"/>a ratione mota habitus perficientes illam ad 
+          <lb ed="#C" n="40"/>bene agendum: &amp; non solum in ratione: &amp; quia 
+          <lb ed="#C" n="41"/>bona dispositio potentie mouentis mote at 
+          <lb ed="#C" n="42"/>te nditur secundum conformitatem ad potentiam 
+          <lb ed="#C" n="43"/>mouentem: ideo virtus (dicit Thomas) quam est 
+          <lb ed="#C" n="44"/>in irascibili &amp; concupiscibili nihil aliud est quam 
+          <lb ed="#C" n="45"/>quandam hintualis conformitas istarum potentiarum ad 
+          <lb ed="#C" n="46"/>rationem.
+        </p>
+        <p xml:id="ja4mor-x25197-d1e259">
+          ¶ Quantum ad secundum dictum eius 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>dicit in articulo vltimo quando aliqua potem 
+          <lb ed="#C" n="48"/>tia est ex se / id est ex propria ratione 
+          poten<lb ed="#C" n="49" break="no"/>tie sufficiens ad actum: non indiget habitu per 
+          <lb ed="#C" n="50"/>ficiente. se d quando est ex se in sufficiens: iam 
+          indi<lb ed="#C" n="51" break="no"/>get habitu perficiente. Vnde quantum ad bonum 
+          <lb ed="#C" n="52"/>proprium voluntas nostra est ex sua natura 
+          <lb ed="#C" n="53"/>sufficiens / quia quilibet appetit bonum 
+          pro<lb ed="#C" n="54" break="no"/>prium / ideo quantum ad virtutes que respiciunt 
+          <lb ed="#C" n="55"/>bonum proprium non oportet illas ponere 
+          <lb ed="#C" n="56"/>in voluntate sed in appetitu sensitiuo: sed 
+          <lb ed="#C" n="57"/>appetitus sensitiuus non est ex se sufficiens 
+          <lb ed="#C" n="58"/>ad bonum rationis. igitur. Nam si quod 
+          bo<lb ed="#C" n="59" break="no"/>num inmineat homini volendum quod 
+          exce<lb ed="#C" n="60" break="no"/>dat proportionem volentis siue quantum ad totam 
+          <lb ed="#C" n="61"/>speciem humanam sicut bonum diuinum quod 
+          <lb ed="#C" n="62"/>transcendit limites humane nature: siue quantum 
+          <lb ed="#C" n="63"/>ad indiuiduum sicut bonum proximi ibi 
+          vo<lb ed="#C" n="64" break="no"/>luntas indiget virtute / &amp; ideo 
+          huiusmodi<lb ed="#C" n="65" break="no"/>virtutes quam ordinant affectum hominis in deum 
+          <lb ed="#C" n="66"/>vel in proximum sunt in voluntate vt dictum 
+          <lb ed="#C" n="67"/>est.
+        </p>
+        <p xml:id="ja4mor-x25197-d1e310">
+          ¶ Vnde voluntas non est ex ratione 
+          pro<lb ed="#C" n="68" break="no"/>pria sufficiens ad bonum rationis circa deum 
+          <lb ed="#C" n="69"/>vel proximum / ideo oportet in illa ponere 
+          ha<lb ed="#C" n="70" break="no"/>bitus perficientes illam in ordine ad bonum 
+          <lb ed="#C" n="71"/>rationis prout respicit deum &amp; proximum / &amp; 
+          <lb ed="#C" n="72"/>sola iusticia est talis habitus. igitur: &amp; sic 
+          san<lb ed="#C" n="73" break="no"/>ctus Thomas iusticiam in voluntate: &amp; ceteras 
+          <lb ed="#C" n="74"/>duas ponit in appetitu sensitiuo. Contra hoc 
+          <lb ed="#C" n="75"/>arguitur. sequeretur quod in potentia sensitiua 
+          <lb ed="#C" n="76"/>siue in organo corporeo esset ponenda 
+          vir<lb ed="#C" n="77" break="no"/>tus. Patet consequentia. notum est quod ab ipsa 
+          vir<lb ed="#C" n="78" break="no"/>tute corporea / puta a potentia executiua 
+          procen<lb ed="#C" n="79" break="no"/>dit operatio secundum quod mouetur ab ipsa 
+          ra<lb ed="#C" n="80" break="no"/>tione vt datio elemo syne / vt ambulatio ad 
+          <lb ed="#C" n="81"/>ecclesiam: sed in ratione sancti Tho. 
+          assumeba<lb ed="#C" n="82" break="no"/>rur / quandocunque aliqua operatio procedit 
+          <lb ed="#C" n="83"/>ab aliqua potentia secundum quod mouetur ab 
+          <lb ed="#C" n="84"/>altera oportet vtramque illarum esse perfectam ad 
+          <lb ed="#C" n="85"/>hoc quod operatio sit perfecta: ergo cum ista 
+          am<lb ed="#C" n="86" break="no"/>bulatio vel datio elemosyne procedat a potem 
+          <lb ed="#C" n="87"/>tia executiua secundum quod mota a ratione: 
+          ne<lb ed="#C" n="88" break="no"/>cesse est vtramque esse perfectam vt operatio sit per 
+          <lb ed="#C" n="89"/>fecta. Vel sic format argumentum san. Tho. 
+          <lb ed="#C" n="90"/>Dicit Augustinus in libro de moribus 
+          eccle<lb ed="#C" n="91" break="no"/>sie quod virtus non est in corpore sed in anima 
+          <lb ed="#C" n="92"/>eo quod anima corpus regit. Vnde quod aliquis corpo¬ 
+          <pb ed="#P" n="141"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>re bene vtatur totum refertur ad animam / sicut 
+          <lb ed="#C" n="2"/>simihi auriga obtemperans equos quibus 
+          pre<lb ed="#C" n="3" break="no"/>est recte regit hoc totum mihi debetur: sed 
+          si<lb ed="#C" n="4" break="no"/>cut anima regit corpus: ita etiam ratio regit 
+          ap<lb ed="#C" n="5" break="no"/>petitum sensitiuum: ergo totum rationali parti de 
+          <lb ed="#C" n="6"/>betur quod irascibilis &amp; concupiscibilis recte 
+          re<lb ed="#C" n="7" break="no"/>gantur / sed virtus est qua recte viuitur. igitur 
+          <lb ed="#C" n="8"/>virtus non est in irascibili &amp; concupiscibili. sed 
+          <lb ed="#C" n="9"/>solum in parte rationali.
+        </p>
+        <p xml:id="ja4mor-x25197-d1e391">
+          ¶ Ad hoc 
+          respon<lb ed="#C" n="10" break="no"/>det ipse quod alia ratione regitur corpus ab anima: 
+          <lb ed="#C" n="11"/>&amp; irascibilis &amp; concupiscibilis a ratione. 
+          cor<lb ed="#C" n="12" break="no"/>pus enim ad nutum obedit anime absque 
+          contra<lb ed="#C" n="13" break="no"/>dictione in his in quibus natum est ab anima 
+          mo<lb ed="#C" n="14" break="no"/>ueri. Ideo philosophus primo politicorum 
+          <lb ed="#C" n="15"/>dicit quod anima regit corpus principatu 
+          despoti<lb ed="#C" n="16" break="no"/>co: sicut dns seruum. ideo totus motus 
+          cor<lb ed="#C" n="17" break="no"/>poris refertur ad animam / &amp; propter hoc in 
+          corpo<lb ed="#C" n="18" break="no"/>re non est virtus sed solum in anima. sed irascibilis 
+          <lb ed="#C" n="19"/>&amp; concupiscibilis non obediunt ad nutum rationi / 
+          <lb ed="#C" n="20"/>sed habent proprios motus suos quibus interdum 
+          <lb ed="#C" n="21"/>rationi repugnant. vnde in eodem libro 
+          phi<lb ed="#C" n="22" break="no"/>losophus dicit quod ratioregit irascibilem &amp; 
+          con<lb ed="#C" n="23" break="no"/>cupiscibilem principatu politico / quo scili 
+          <lb ed="#C" n="24"/>cet reguntur liberi qui habent in aliquibus 
+          pro<lb ed="#C" n="25" break="no"/>priam virtutem. &amp; propter hoc etiam oportet in 
+          <lb ed="#C" n="26"/>irascibili &amp; concupiscibili esse aliquas virtutes 
+          <lb ed="#C" n="27"/>quibus bene disponantur ad actum. hec Tho. 
+          <lb ed="#C" n="28"/>Ideo vbi vna potentia operatur secundum quod 
+          mo<lb ed="#C" n="29" break="no"/>ta ab altera: &amp; potest resistere potentie mouemn 
+          <lb ed="#C" n="30"/>ti oportet ponere virtutem in vtraque: sed quando 
+          <lb ed="#C" n="31"/>omnino obedit / &amp; non potest resistere imprio 
+          <lb ed="#C" n="32"/>superioris potentie mouentis non oportet 
+          po<lb ed="#C" n="33" break="no"/>nere virtutem in vtraque / sed solum in potentia 
+          <lb ed="#C" n="34"/>mouente &amp; non in mota. Occham in tertio 
+          <lb ed="#C" n="35"/>questione decima nititur hoc impugnare &amp; 
+          <lb ed="#C" n="36"/>ponit aliqua dicta. Primum in quo concordat 
+          <lb ed="#C" n="37"/>cum Tho. est / in sensu est ponendus habitus 
+          <lb ed="#C" n="38"/>Secundum / ille habitus non est proprie 
+          vir<lb ed="#C" n="39" break="no"/>tus. Tertium / in voluntate est ponendus 
+          ha<lb ed="#C" n="40" break="no"/>bitus respectu omnim respectu quorum est 
+          ponen<lb ed="#C" n="41" break="no"/>dus in sensu: &amp; istud tertium dictum / &amp; 
+          se<lb ed="#C" n="42" break="no"/>cundum sunt contra sanctum in homam. 
+          Quar<lb ed="#C" n="43" break="no"/>tum / solus ille habitus est proprie virtus. 
+        </p>
+        <p xml:id="ja4mor-x25197-d1e467">
+          <lb ed="#C" n="44"/>¶ Primum dictum probatur. quando 
+          ali<lb ed="#C" n="45" break="no"/>qua potentia sic se habet quod ante 
+          frequenta<lb ed="#C" n="46" break="no"/>tionem actuum difficulter exibat in illos / &amp; 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>facile in contrarios / &amp; post 
+          frequentatio<lb ed="#C" n="48" break="no"/>nem facile exit: in tali est ponendus habitus 
+          <lb ed="#C" n="49"/>determinans illam potentiam. sed ipse 
+          sen<lb ed="#C" n="50" break="no"/>sus ante frequentationem actuum difficulter 
+          exi<lb ed="#C" n="51" break="no"/>bat in aliquos actus &amp; faciliter in contrarios 
+          <lb ed="#C" n="52"/>&amp; postea faciliter. Patet / quando aliquis est 
+          so<lb ed="#C" n="53" break="no"/>lum continens antequam sit temperatus habet actus 
+          <lb ed="#C" n="54"/>voluntatis quibus respuit obiectum intem 
+          <lb ed="#C" n="55"/>perantie &amp; actus concupiscentie / &amp; per 
+          frequen<lb ed="#C" n="56" break="no"/>tationem actuum per im perium voluntatis 
+          supa<lb ed="#C" n="57" break="no"/>tur illa concupiscentia in sensualitate &amp; 
+          pro<lb ed="#C" n="58" break="no"/>ducitur tandem actus quo respuebat per 
+          impri<lb ed="#C" n="59" break="no"/>um voluntatis obiectum intemperantie. Tunc 
+          <lb ed="#C" n="60"/>arguitur sic / post frequentationem istorum 
+          a<lb ed="#C" n="61" break="no"/>ctuum respuitiuorum quos habet continens cum 
+          <lb ed="#C" n="62"/>difficultare: postea facile exit potentia 
+          sen<lb ed="#C" n="63" break="no"/>sualis in illos actus: quia presentato obiecto 
+          <lb ed="#C" n="64"/>intemperantie respuet sensus sine magna 
+          con<lb ed="#C" n="65" break="no"/>trapugnatione. ergo post frequentationem 
+          <lb ed="#C" n="66"/>actuum facile exit sensus: &amp; difficulter ante 
+          <lb ed="#C" n="67"/>exibat. &amp; ista est tota &amp; precipua ratio 
+          Oc<lb ed="#C" n="68" break="no"/>cham propter quam ponit habitus in 
+          sen<lb ed="#C" n="69" break="no"/>sualitate. Alia ratio / caro concupiscit aduer 
+          <lb ed="#C" n="70"/>sus spiritum id est concupiscit aliquid quod 
+          ra<lb ed="#C" n="71" break="no"/>tio respuit. ergo oportet de necessitate 
+          po<lb ed="#C" n="72" break="no"/>nere habitum in sensu. &amp; alterum in appeti 
+          <lb ed="#C" n="73"/>tu rationali respuitiuo. Similiter econtrario 
+          <lb ed="#C" n="74"/>stat voluntatem aliquid appetere: &amp; sensum 
+          <lb ed="#C" n="75"/>respuere illud / &amp; voluntas post illam 
+          respui<lb ed="#C" n="76" break="no"/>tionem sensualem facile &amp; ante difficulter 
+          <lb ed="#C" n="77"/>exibat. ergo signum est quod in sensu est 
+          habi<lb ed="#C" n="78" break="no"/>tus sicut in ipsa voluntate. Diceret aliquis / 
+          <lb ed="#C" n="79"/>in potentia pure naturali non ponitur 
+          ha<lb ed="#C" n="80" break="no"/>bitus: sed sensus est potentia pure naturalis 
+          <lb ed="#C" n="81"/>igitur. Dico quod sensus in se est potentia 
+          pu<lb ed="#C" n="82" break="no"/>re naturalis / &amp; libera per participationem 
+          <lb ed="#C" n="83"/>sicut etiam intellectus dicitur pocentia libe 
+          <lb ed="#C" n="84"/>ra per participationem. sed intellectus 
+          inquan<lb ed="#C" n="85" break="no"/>tum intellectus est potentia pure naturalis. 
+          <lb ed="#C" n="86"/>Vnde in illa potentia pure naturali id est que 
+          <lb ed="#C" n="87"/>precise determinatur ad vnum actum siue ad 
+          <lb ed="#C" n="88"/>vnam operationem non ponitur habitus: sed 
+          <lb ed="#C" n="89"/>in aliis pure naturalibus in se &amp; libere per 
+          par<lb ed="#C" n="90" break="no"/>ticipationem que non determinantur 
+          preci<lb ed="#C" n="91" break="no"/>se ad vnam operationem potest poni 
+          habi<lb ed="#C" n="92" break="no"/>tus. &amp; de facto ponitur vt in intellectu &amp; sensu. 
+          <pb ed="#P" n="142"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>lNo intelligo qumo imaginaris quodin intellectu 
+          <lb ed="#C" n="2"/>non sit ponendus habitus in quantum intellectus 
+          <lb ed="#C" n="3"/>quia alias non esset aliquis habitus scientificus 
+          <lb ed="#C" n="4"/>vel opinatiuus postquam est productiuus 
+          illo<lb ed="#C" n="5" break="no"/>rum in quantum intellectus ex quo non requirit 
+          <lb ed="#C" n="6"/>concursum voluntatis ad talium effectuum 
+          produ<lb ed="#C" n="7" break="no"/>ctionem. nec valet dicere quod requiritur concursus 
+          <lb ed="#C" n="8"/>voluntatis antecedenter. vel saltem volun 
+          <lb ed="#C" n="9"/>tas posset impedire ne prducantur effectus diuer 
+          <lb ed="#C" n="10"/>tando a causa: sic esset dicendum quod omnes effectus 
+          <lb ed="#C" n="11"/>intellectus essent participatiue liberi: &amp; sic 
+          <lb ed="#C" n="12"/>de actu appetitus sensitiui. &amp; hoc apparet 
+          di<lb ed="#C" n="13" break="no"/>cendum forte diceres respectu scientie 
+          intelle<lb ed="#C" n="14" break="no"/>ctus non est determinatus ad vnum / quia potest in 
+          <lb ed="#C" n="15"/>oppositum scilicet in opinionem: sed secus est 
+          <lb ed="#C" n="16"/>de apprehensione simplici quam non habet 
+          contra<lb ed="#C" n="17" break="no"/>rium / nec sufficit quod potest in oppositum 
+          priua<lb ed="#C" n="18" break="no"/>tiue: quia alias lapis posset in oppositum 
+          de<lb ed="#C" n="19" break="no"/>scensus. quicquid sit / mihi videtur quod satis est quod 
+          <lb ed="#C" n="20"/>ille potentie pet in oppositum priuatiue ex 
+          li<lb ed="#C" n="21" break="no"/>bertate alterius potentie cui subduntur natura 
+          <lb ed="#C" n="22"/>liter / secus est de lapideT.
+        </p>
+        <p xml:id="ja4mor-x25197-d1e630">
+          ¶ Secundum dictum 
+          <lb ed="#C" n="23"/>probatur scilicet quod habitus positus in 
+          sensu<lb ed="#C" n="24" break="no"/>non est proprie virtus. Patet sic / actus 
+          sensiti<lb ed="#C" n="25" break="no"/>uus non est proprie virtus. ergo nec 
+          habi<lb ed="#C" n="26" break="no"/>tus. Patet consequentia / habitus non dicitur 
+          <lb ed="#C" n="27"/>virtus nisi propter actum ad quem inclinat / immo 
+          <lb ed="#C" n="28"/>tota ratio quare habitus dicitur virtus est: 
+          <lb ed="#C" n="29"/>quia inclinat ad actum. antecedens patet. 
+          a<lb ed="#C" n="30" break="no"/>ctus sensitiuus non est proprie liber: sed 
+          secun<lb ed="#C" n="31" break="no"/>dum quod imperatur a voluntate: ergo non est 
+          <lb ed="#C" n="32"/>proprie actus virtutis: quia de ratione actus 
+          vir<lb ed="#C" n="33" break="no"/>tutis est quod sit libere elicitus &amp; quanto magis 
+          li<lb ed="#C" n="34" break="no"/>bere tanto magis accedit ad virtutem. 
+          Pre<lb ed="#C" n="35" break="no"/>terea actus sensitiuus manens idem 
+          successi<lb ed="#C" n="36" break="no"/>ue potest esse bonus &amp; malus secundum quod a 
+          diuer<lb ed="#C" n="37" break="no"/>sis volitionibus imparatur: &amp; semper est idem 
+          <lb ed="#C" n="38"/>actus imparatus in sensu quemadmodum est idem 
+          <lb ed="#C" n="39"/>actus eundi ad ecclesiam a quacumque volitione 
+          <lb ed="#C" n="40"/>impretur. Item est inuariatus. ergo non est 
+          secun<lb ed="#C" n="41" break="no"/>dum se bonus. quauis ergo in sensu sit 
+          ponen<lb ed="#C" n="42" break="no"/>dus habitus / ille tamen non est proprie virtus 
+          pro<lb ed="#C" n="43" break="no"/>pter habitum voluntatis. &amp; ista ratio 
+          suffi<lb ed="#C" n="44" break="no"/>cienter probat quod non est proprie habitus 
+          vir<lb ed="#C" n="45" break="no"/>tuosus in sensu. Tertium dictum probatur sic. 
+          re<lb ed="#C" n="46" break="no"/>spectu omnium respectu quorum ponitur habi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tus in sensu voluntas est indeterminata quod 
+          <lb ed="#C" n="48"/>scilicet potest velle illa vel nolle: quia 
+          respe<lb ed="#C" n="49" break="no"/>ctu omnium obiectorum sensitiuorum est indeter 
+          <lb ed="#C" n="50"/>minata ad volendum illa vel nolendum / potest 
+          <lb ed="#C" n="51"/>enim in istum actum &amp; incontrarium. Tunc argui 
+          <lb ed="#C" n="52"/>tur sic. omnis potentia in determinata ad 
+          ali<lb ed="#C" n="53" break="no"/>quos actus ex frequenti elicitione acquirit habntum 
+          <lb ed="#C" n="54"/>determinate inclinantem illam ad illos. sed 
+          vo<lb ed="#C" n="55" break="no"/>luntas respectu omnium respectu quorum ponitur 
+          <lb ed="#C" n="56"/>habitus in sensu est indeterminata quantum ad 
+          <lb ed="#C" n="57"/>exercitium &amp; specificationem actus: ergo 
+          causa<lb ed="#C" n="58" break="no"/>bitur in voluntate habitus inclinans illam ad 
+          alte<lb ed="#C" n="59" break="no"/>rum illorum obiectorum. &amp; non video magnam 
+          <lb ed="#C" n="60"/>apparentiam in oppositum. vt praesentato 
+          obie<lb ed="#C" n="61" break="no"/>cto fortitudinis vult aggredi / potest nolle ag 
+          <lb ed="#C" n="62"/>gredi. ergo voluntas est indeterminata ad 
+          al<lb ed="#C" n="63" break="no"/>terum istorum / &amp; ex frequenti volitione aggre 
+          <lb ed="#C" n="64"/>diendi causatur habitus determinans ipsam ad 
+          <lb ed="#C" n="65"/>aggressum. &amp; ista est tota ratio quaere ponitur 
+          ha<lb ed="#C" n="66" break="no"/>bitus in potentia: quia est indeterminata &amp; 
+          per<lb ed="#C" n="67" break="no"/>frequentationem actuum determinatur. 
+          Quar<lb ed="#C" n="68" break="no"/>tum dictum probatur / quod solus habitus 
+          volunta<lb ed="#C" n="69" break="no"/>tis est proprie virtus. Patet / solus actus est 
+          pro<lb ed="#C" n="70" break="no"/>prie virtuosus qu estin mediate liber: ergo 
+          so<lb ed="#C" n="71" break="no"/>lus ille habitus est proprie virtus. fatetur ergo 
+          <lb ed="#C" n="72"/>Occham cum. S. Tho. quod in sensu est 
+          ponen<lb ed="#C" n="73" break="no"/>dus habitus: &amp; est magna apparentia ad hoc / sed 
+          <lb ed="#C" n="74"/>quod talis habitus in sensu non habeat hintum 
+          sibi<lb ed="#C" n="75" break="no"/>randentem in voluntate: falsum est. &amp; quod talis 
+          ha<lb ed="#C" n="76" break="no"/>bitus in sensu existens sit proprie virtus: etiam 
+          <lb ed="#C" n="77"/>hoc est falsum contraS. Tho. TPlacet 
+          optime<lb ed="#C" n="78" break="no"/>sententia Occham: sed videtur quod supaddendum 
+          <lb ed="#C" n="79"/>est scilicet quod sit ponendus habitus in 
+          poten<lb ed="#C" n="80" break="no"/>tia executiua sicut in potentia sensitiua / quia 
+          ex<lb ed="#C" n="81" break="no"/>perimur ex actu citharisandi generatur 
+          ha<lb ed="#C" n="82" break="no"/>bilitas in digitis / quare ergo non ponetur 
+          habi<lb ed="#C" n="83" break="no"/>tus in illis?T
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

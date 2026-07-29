@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 14</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 14</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="156"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x28770"><!-- moralia-t3c14 -->
+        <head xml:id="ja4mor-x28770-Hd1e101">Caput 14</head>
+        <head xml:id="ja4mor-x28770-Hd1e103" type="question-title">De peccatis. de diffinitione et
+          diuisione ipsorum</head>
+        <p xml:id="ja4mor-x28770-d1e106">
+          <pb ed="#P" n="156"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ De peccatis. de diffinitione &amp; 
+          <lb ed="#C" n="2"/>diuisione ipsorum. 
+          <lb ed="#C" n="3"/>Capi. XIIII 
+        </p>
+        <p xml:id="ja4mor-x28770-d1e119">
+          <lb ed="#C" n="4"/>IN superioribus visum est de 
+          vir<lb ed="#C" n="5" break="no"/>tutibus in genere &amp; in 
+          commu<lb ed="#C" n="6" break="no"/>ni / &amp; de operationibus virtuo 
+          <lb ed="#C" n="7"/>sis / &amp; de habitibus virtutum 
+          tam<lb ed="#C" n="8" break="no"/>theologicis quam humanis tam in 
+          <lb ed="#C" n="9"/>tellectiuis quam affectiuis: &amp; de distinctionibus 
+          <lb ed="#C" n="10"/>illarum inter se. consequenter videndum est 
+          <lb ed="#C" n="11"/>de peccatis. Primo quid peccatum. Secundo 
+          <lb ed="#C" n="12"/>de multiplici peccatorum diuisione. Tertio 
+          <lb ed="#C" n="13"/>de differentia inter membra illarum 
+          diuisio<lb ed="#C" n="14" break="no"/>num. Quarto de grauitate &amp; pena 
+          respon<lb ed="#C" n="15" break="no"/>dente illis peccatis. Qtum ad primum / 
+          pec<lb ed="#C" n="16" break="no"/>catum communiter diffinitur ab Augustino 
+          <lb ed="#C" n="17"/>Est dictum vel factum vel concupitum 
+          con<lb ed="#C" n="18" break="no"/>tra legem dei. Pro cuius declaratione primo 
+          <lb ed="#C" n="19"/>videndum in qua operatione reperitur 
+          pec<lb ed="#C" n="20" break="no"/>catum. Dicit sanctus Thomas quod nullus actus 
+          <lb ed="#C" n="21"/>vel operatio vel entitas est peccatum nisi sit 
+          <lb ed="#C" n="22"/>operatio humana. ita quod de ratione 
+          peccati<lb ed="#C" n="23" break="no"/>est quod sit operatio humana / hoc est libera tanquam 
+          <lb ed="#C" n="24"/>elicita: vel tanquam imperata. cetere autem 
+          opee<lb ed="#C" n="25" break="no"/>rationes non sunt humane licet sint 
+          opera<lb ed="#C" n="26" break="no"/>tiones hominis.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e171">
+          ¶ Particule illius diffinitio 
+          <lb ed="#C" n="27"/>nis sic declarantur. per concupitum non 
+          so<lb ed="#C" n="28" break="no"/>lum intelligimus actum voluntatis quo 
+          con<lb ed="#C" n="29" break="no"/>cupiscimus: sed etiam actum voluntatis quo 
+          <lb ed="#C" n="30"/>aliquod obiectum refugimus ita quod se 
+          exten<lb ed="#C" n="31" break="no"/>dit ad vtrumque / &amp; illa particula scilicet concupitum 
+          <lb ed="#C" n="32"/>se extendit proprie ad actus elicitos 
+          volunta<lb ed="#C" n="33" break="no"/>tis qu sunt nolle &amp; velle.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e190">
+          ¶ Alie particulescilicet 
+          di<lb ed="#C" n="34" break="no"/>ctum vel factum se extendunt ad operationes 
+          <lb ed="#C" n="35"/>iperatas: puta exteriores. alia particula 
+          con<lb ed="#C" n="36" break="no"/>tra legem dei / tangit formale peccati. nam 
+          <lb ed="#C" n="37"/>in omni peccato duo sunt / materiale / &amp; 
+          for<lb ed="#C" n="38" break="no"/>male. Materiale est operatio libera elicita / 
+          <lb ed="#C" n="39"/>vel imperata. formale vero est difformitas 
+          <lb ed="#C" n="40"/>ad legem dei.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e208">
+          ¶ Critra hanc diffinitionem 
+          <lb ed="#C" n="41"/>multe occurrunt difficultates. Prima / in quod 
+          <lb ed="#C" n="42"/>bus operationibus hominis potest 
+          reperi<lb ed="#C" n="43" break="no"/>ri illud materiale peccati. Vtrum solum in 
+          ope<lb ed="#C" n="44" break="no"/>rationlbus voluntatis interioribus &amp; exte 
+          <lb ed="#C" n="45"/>rioribus imperatis / &amp; non in oper ationibus 
+          <lb ed="#C" n="46"/>intellectus. Et ex diffinitione peccati posita. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>apparet quod non reperiatur peccatum pro 
+          ma<lb ed="#C" n="48" break="no"/>teriali in operationibus intellectus. quia in 
+          dif<lb ed="#C" n="49" break="no"/>finitione non dicitur peccatum est 
+          intelle<lb ed="#C" n="50" break="no"/>ctus.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e234">
+          ¶ Secunda / vtrum reperiatur 
+          pecca<lb ed="#C" n="51" break="no"/>tum sine operatione: hoc est in pura omissio 
+          <lb ed="#C" n="52"/>ne. Tertia / vtrum quodlibet peccatum sit 
+          pec<lb ed="#C" n="53" break="no"/>catum quia prohibitum / vel prohibitum quia 
+          <lb ed="#C" n="54"/>peccatum. nam in diffinitione peccati 
+          diciii<lb ed="#C" n="55" break="no"/>contra legem dei. ergo apparet quod dicitur 
+          pec<lb ed="#C" n="56" break="no"/>catum quia prohibitum. Quarta difficultas / 
+          <lb ed="#C" n="57"/>quid sit formale in peccato: &amp; vtrum in 
+          om<lb ed="#C" n="58" break="no"/>ni peccato formale distinguitur a materiali. 
+        </p>
+        <p xml:id="ja4mor-x28770-d1e254">
+          <lb ed="#C" n="59"/>¶ Quantum ad primam dificultatem sit prima 
+          <lb ed="#C" n="60"/>propositio. In cuiuslibet potentie operatio. 
+          <lb ed="#C" n="61"/>ne in qua reperitur libertas vel intrinseca vel 
+          <lb ed="#C" n="62"/>extrinseca potest reperiri peccatum. Hec 
+          pro<lb ed="#C" n="63" break="no"/>positio satis nota est / quia in tali potentia 
+          <lb ed="#C" n="64"/>potest reperiri operatio libera contra legem 
+          dei<lb ed="#C" n="65" break="no"/>ergo. Secunda propositio. operatio non 
+          dici<lb ed="#C" n="66" break="no"/>tur libera quia volita vel nolita. hoc est quia 
+          <lb ed="#C" n="67"/>feratur actus voluntatis super talem opera 
+          <lb ed="#C" n="68"/>tionem / &amp; loquor de imperatis.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e278">
+          ¶ Tertia 
+          pro<lb ed="#C" n="69" break="no"/>positio operatio extrinseca dicitur libera / 
+          <lb ed="#C" n="70"/>quia volita. &amp; seclusa volitione qua est 
+          vo<lb ed="#C" n="71" break="no"/>lita omnibus aliis positis non produceretur 
+          <lb ed="#C" n="72"/>ita quod illa que remanent non producerent 
+          ta<lb ed="#C" n="73" break="no"/>lem operationem. Verbi causa quando 
+          sor<lb ed="#C" n="74" break="no"/>tes ambulat: seclusa volitione qua vult am 
+          <lb ed="#C" n="75"/>bulare quibuscumque aliis positis sortes non 
+          <lb ed="#C" n="76"/>ambularet. ergo illa ambulatio est libere 
+          po<lb ed="#C" n="77" break="no"/>sita imperatiue. Similiter quando sortes vult 
+          <lb ed="#C" n="78"/>eredere &amp; habet motiuum / ipse credit: &amp; 
+          se<lb ed="#C" n="79" break="no"/>clusa volitione non crederet. Sed habita 
+          de<lb ed="#C" n="80" break="no"/>monstratione sortes scit conclusionem / 
+          seclu<lb ed="#C" n="81" break="no"/>sa volitione equaliter sciret / quia 
+          demon<lb ed="#C" n="82" break="no"/>stratio est causa sufficiens actus sciendi absque 
+          <lb ed="#C" n="83"/>actu voluntatis. ideo ille assensus 
+          scientifi<lb ed="#C" n="84" break="no"/>cus non est liber siue libere causatus. 
+          Propter<lb ed="#C" n="85" break="no"/>ea dicit Sanctus Thomas secunda secunde 
+          quan<lb ed="#C" n="86" break="no"/>stione prima quod scientia non potest esse deme 
+          <lb ed="#C" n="87"/>ritoria nec meritoria. quia non potest esse libera 
+          <lb ed="#C" n="88"/>sed non est simile de actu credendi: quia 
+          ta<lb ed="#C" n="89" break="no"/>lis actus se habet in ordine ad actum voluntatis / 
+          <lb ed="#C" n="90"/>quod seclusa volitione imperante talis actus non 
+          pro<lb ed="#C" n="91" break="no"/>duceretu. ergo relinquitur tertia propoteo vera.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e330">
+          ¶ Ex 
+          <lb ed="#C" n="92"/>hoc sequitur quod in operationibus potentie mo¬ 
+          <pb ed="#P" n="157"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tiue / puta lingue auditus &amp; intellectus 
+          re<lb ed="#C" n="2" break="no"/>peritur peccatum. Patet de intellectu. nam 
+          <lb ed="#C" n="3"/>actus oppositus fidei puta infidelitas vel 
+          ip<lb ed="#C" n="4" break="no"/>se actus fidei / si referatur in malum finem est 
+          <lb ed="#C" n="5"/>peccatum. ergo in operationibus intellectus 
+          <lb ed="#C" n="6"/>reperitur peccatum. quid ergo dicendum est 
+          <lb ed="#C" n="7"/>ad diffinitionem August: Dicitur quod in 
+          con<lb ed="#C" n="8" break="no"/>cupito intelligit omnem operationem 
+          im<lb ed="#C" n="9" break="no"/>manentem interiorem siue sit intellectus 
+          siue<lb ed="#C" n="10" break="no"/>voluntatis ad hoc quod ipsa diffinitio sit 
+          com<lb ed="#C" n="11" break="no"/>pleta.
+        </p>
+        <p xml:id="ja4mor-x28770-d1e364">
+          ¶ Quereret aliquis de operationibus 
+          ocu<lb ed="#C" n="12" break="no"/>lorum &amp; aliorum sensuum. Dico quod nulla 
+          <lb ed="#C" n="13"/>visio vel auditio est peccatum. quia nunquam 
+          <lb ed="#C" n="14"/>causatur visio quin causetur secluso 
+          quo<lb ed="#C" n="15" break="no"/>cunque actu voluntatis. similiter &amp; auditio: 
+          <lb ed="#C" n="16"/>sed appertio oculorum ad videndum 
+          po<lb ed="#C" n="17" break="no"/>test esse peccatum / quia non causatur secluso 
+          <lb ed="#C" n="18"/>quocumque actu voluntatis. sed illa visio que 
+          <lb ed="#C" n="19"/>causaretur apertis oculis secluso actu 
+          volun<lb ed="#C" n="20" break="no"/>tatis nihil habet libertatis. ideo non vocatur 
+          <lb ed="#C" n="21"/>peccatum sed effectus peccati. sed illa 
+          aper<lb ed="#C" n="22" break="no"/>tio vel mora in presentia obiecti est libera / 
+          <lb ed="#C" n="23"/>&amp; etiam potest esse peccatum / &amp; talis 
+          inclu<lb ed="#C" n="24" break="no"/>ditur in illa particula diffinitionis vrfactum. 
+          <lb ed="#C" n="25"/>&amp; breuiter omnia peccata potentie motiue 
+          <lb ed="#C" n="26"/>exterioris includuntur in illo verbo factum. 
+        </p>
+        <p xml:id="ja4mor-x28770-d1e399">
+          <lb ed="#C" n="27"/>¶ Quantum ad secundam difficultatem 
+          du<lb ed="#C" n="28" break="no"/>plx est modus dicendi. Primus / quem 
+          repu<lb ed="#C" n="29" break="no"/>to probabiliorem quod potest reperiri 
+          pecca<lb ed="#C" n="30" break="no"/>tum secluso quocunque actu positiuo. Patet 
+          <lb ed="#C" n="31"/>sic. sit sortes habens precise istud iudicium 
+          <lb ed="#C" n="32"/>nunc est a me diligendus deus super omnia. 
+          <lb ed="#C" n="33"/>ita quod non apprehendat deum sub aliqua 
+          ra<lb ed="#C" n="34" break="no"/>tione inali: &amp; non odiat. tunc stante 
+          preci<lb ed="#C" n="35" break="no"/>setali iudicio / vel necessitatur ab illo 
+          iudi<lb ed="#C" n="36" break="no"/>cio ad diligendum deum / vel non. si secundum 
+          <lb ed="#C" n="37"/>ergo statcum tali iudicio non elicere illam 
+          <lb ed="#C" n="38"/>dilectionem dei super omnia. tunc ponatur 
+          <lb ed="#C" n="39"/>in esse: scilicet quod non eliciat / iam peccat sine 
+          <lb ed="#C" n="40"/>actu / quod patet. tenetur iam elicere / &amp; non 
+          <lb ed="#C" n="41"/>elicit / &amp; potest. igitur sine actu voluntatis 
+          <lb ed="#C" n="42"/>peccat. neque dicendum est primum. quia numquam 
+          <lb ed="#C" n="43"/>iudicium necessitat ad eliciendum actum 
+          li<lb ed="#C" n="44" break="no"/>cet possit necessitare ad non eliciendum. &amp; 
+          <lb ed="#C" n="45"/>ratio predicta est precipua ipsius Occham 
+          <lb ed="#C" n="46"/>in tertio ad probandum quod sit dabile pecca¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tum pure omissionis. Dices: ergo erit aliad 
+          <lb ed="#C" n="48"/>peccatum quod non erit dictum aut factum. 
+          <lb ed="#C" n="49"/>&amp;c. Dico quod in istis terminis includuntur 
+          oper<lb ed="#C" n="50" break="no"/>posita priuatiue. puta est dictum / vel 
+          omis<lb ed="#C" n="51" break="no"/>sio dicendi / factum vel omissio faciendi / 
+          c<lb ed="#C" n="52" break="no"/>cupitum vel omissio concupiendi. ergo est 
+          <lb ed="#C" n="53"/>aliquod peccatum sine actu penitus: scilicet 
+          <lb ed="#C" n="54"/>peccatum pure omissionis. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

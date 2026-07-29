@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 11</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 11</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="57"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x07100"><!-- moralia-t1c11 -->
+        <head xml:id="ja4mor-x07100-Hd1e101">Caput 11</head>
+        <head xml:id="ja4mor-x07100-Hd1e103" type="question-title">De circumstantia finis</head>
+        <p xml:id="ja4mor-x07100-d1e106">
+          <lb ed="#C" n="29"/>¶ De circunstantia finis. Cap. XI.
+        </p>
+        <p xml:id="ja4mor-x07100-d1e111">
+          <lb ed="#C" n="30"/>DE circunstantia finis que inter 
+          cete<lb ed="#C" n="31" break="no"/>ras circunstantias est 
+          principalissi<lb ed="#C" n="32" break="no"/>ma. Notandum ex Aristotele &amp; ex 
+          <lb ed="#C" n="33"/>doctoribus. xxx viii. distinctione 
+          <lb ed="#C" n="34"/>secundi. duplices sunt actus voluntatis 
+          libe<lb ed="#C" n="35" break="no"/>r Duntaxat. Vnus vocatur intentio. Alter ele 
+          <lb ed="#C" n="36"/>ctio. Vnde intentio nihil aliud est quam volitio 
+          <lb ed="#C" n="37"/>finis qua voluntas fertur in obiectum 
+          pro<lb ed="#C" n="38" break="no"/>pter se. vt dicit Greg. Sed electio est volitio 
+          <lb ed="#C" n="39"/>vel nolitio qua voluntas fertur in obiectum 
+          <lb ed="#C" n="40"/>propter aliud: vt sortes diligit deum super 
+          <lb ed="#C" n="41"/>omnia. ex illa dilectione vult subuenire 
+          pau<lb ed="#C" n="42" break="no"/>peri vel dicere matutinas: primus actns 
+          vo<lb ed="#C" n="43" break="no"/>caur intentio. secundus vocatur electio / ido 
+          <lb ed="#C" n="44"/>inentio est actus quo voluntas fertur in 
+          ob<lb ed="#C" n="45" break="no"/>iectum propter se. &amp; electio qua fertur 
+          pro<lb ed="#C" n="46" break="no"/>pter aliquid. Sanctus Tho. prima secunde. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>multa querit de electione vide si vis. Est in hac 
+          <lb ed="#C" n="48"/>materia difficultas. Vtrum ex bonitate 
+          inten<lb ed="#C" n="49" break="no"/>tionis semp mensuretur bonitas electionis 
+          <lb ed="#C" n="50"/>hoc est querere. Vtrum si intentio sic bona 
+          o<lb ed="#C" n="51" break="no"/>porteat de necessitate quod electio sit bona. 
+          Si<lb ed="#C" n="52" break="no"/>militer ediuerso si intentio sit mala vel magis 
+          <lb ed="#C" n="53"/>mala an oporteat de necessitate electionem 
+          <lb ed="#C" n="54"/>esse malam vel magis malam. Pro solutione 
+          <lb ed="#C" n="55"/>Grego. in secundo distin. xxx viii. ponit 
+          ali<lb ed="#C" n="56" break="no"/>quas conclusiones. Prima. Non oportet quod I 
+          <lb ed="#C" n="57"/>si intentio sit bona / electionem semp esse bot 
+          <lb ed="#C" n="58"/>nam. Secunda. Si intentio sit mala semp 
+          ele<lb ed="#C" n="59" break="no"/>ctio est mala. Prima probatur. stat quod aliquas 
+          <lb ed="#C" n="60"/>volitio sit bona respectu finis: &amp; aliquid 
+          eli<lb ed="#C" n="61" break="no"/>cere siue aliquam esse electionem contra 
+          di<lb ed="#C" n="62" break="no"/>ctamen rectum. igitur. Patet anes. si quis 
+          di<lb ed="#C" n="63" break="no"/>ligat deum super omnia ex ista dilectione 
+          <lb ed="#C" n="64"/>vult subuenire paupari. &amp; vt subueniat 
+          pau<lb ed="#C" n="65" break="no"/>peri vult furari &amp; furatur. llla dilectio detur 
+          <lb ed="#C" n="66"/>super omnia est intentio &amp; illa volitio sub 
+          <lb ed="#C" n="67"/>ueniendi est electio que etiam quodam modo 
+          <lb ed="#C" n="68"/>potest vocari intentio in ordine ad tertium 
+          <lb ed="#C" n="69"/>actum / tertius vero actus est velle furari qui 
+          <lb ed="#C" n="70"/>est duntaxat electio mala vt notum est / &amp; 
+          ta<lb ed="#C" n="71" break="no"/>men intentio est bona / quia conformis 
+          re<lb ed="#C" n="72" break="no"/>cte rationi. ergo non oportet si intentio sit 
+          <lb ed="#C" n="73"/>bona electionem fore bonam.
+        </p>
+        <p xml:id="ja4mor-x07100-d1e211">
+          ¶ Contra / 
+          <lb ed="#C" n="74"/>hanc inducit Grego. Augustinum dicentem 
+          <lb ed="#C" n="75"/>Sunt ita voluntates hominum adinuicem 
+          li<lb ed="#C" n="76" break="no"/>gate seu connexe quod si illa volitio per quam 
+          ce<lb ed="#C" n="77" break="no"/>tere referuntur bona sit: cetere bone sunt. 
+          si<lb ed="#C" n="78" break="no"/>mala sit cetere male sunt. ergo. Dico quod 
+          Au<lb ed="#C" n="79" break="no"/>gustinus intelligit de illis volitionibus que 
+          <lb ed="#C" n="80"/>feruntur in obiecta que non sunt per se 
+          ma<lb ed="#C" n="81" break="no"/>la. Secunda conclusio probatur. puta si 
+          inten<lb ed="#C" n="82" break="no"/>tio sit mala oportet de necessitate electionem 
+          <lb ed="#C" n="83"/>fore malam. Patet / bene sequitur intentio 
+          <lb ed="#C" n="84"/>est mala: ergo fit electio propter id propter 
+          <lb ed="#C" n="85"/>quod debet non fieri siue fit contra dictamen 
+          <lb ed="#C" n="86"/>rectum quod inest vel quod debet inesse 
+          vel<lb ed="#C" n="87" break="no"/>quod esset rectum si inesset. Vltra / ergo illa 
+          <lb ed="#C" n="88"/>electio est mala: ideo quandocunque 
+          inten<lb ed="#C" n="89" break="no"/>tio est mala electio siue feratur super 
+          obie<lb ed="#C" n="90" break="no"/>ctum bonum siue indifferens semp est mala. 
+          <lb ed="#C" n="91"/>Vnde Arist. in politicis dicit quod sunt duo 
+          ex<lb ed="#C" n="92" break="no"/>quibus omne bonum fit in omnibus scili¬ 
+          <pb ed="#P" n="58"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ret ex intentione recta &amp; electione. ergo 
+          si<lb ed="#C" n="2" break="no"/>intentio est mala electio erit mala. 
+        </p>
+        <p xml:id="ja4mor-x07100-d1e264">
+          <lb ed="#C" n="3"/>¶ Preterea Gregorius in primo prima disti. 
+          <lb ed="#C" n="4"/>tria infert correlaria. Primum. Nunquam aliqua 
+          <lb ed="#C" n="5"/>electio siue aliquis actus est bonus nisi sit 
+          ex<lb ed="#C" n="6" break="no"/>dilectione dei actuali vel habituali 
+          acquisi<lb ed="#C" n="7" break="no"/>ta vel infusa. Pater / nun quam electio est bona 
+          ni<lb ed="#C" n="8" break="no"/>si sit ex aliqua intent ione recta. sed nulla in 
+          <lb ed="#C" n="9"/>tentio est recta nisi sit dilectio dei: quia 
+          nihil<lb ed="#C" n="10" break="no"/>vltimate recte potest intendere nisi sit deus: 
+          er<lb ed="#C" n="11" break="no"/>go nulla electio est bona nisi sit ex dilectoe 
+          <lb ed="#C" n="12"/>dei actuali vel hbntuali acquisita vel infusa. Hoc 
+          <lb ed="#C" n="13"/>probat ex Augustino / nihil est bonum nisi ex 
+          <lb ed="#C" n="14"/>radice. &amp; dicit Gregorius in secundo. iiii. 
+          <lb ed="#C" n="15"/>dist. quod nulla est operntio indifferens / &amp; non 
+          <lb ed="#C" n="16"/>oportet quemlibet protempore quo non 
+          te<lb ed="#C" n="17" break="no"/>netur cogitare de deo actualiter: sed sufficit 
+          <lb ed="#C" n="18"/>habitualiter. &amp; est procedere ex habitu 
+          cha<lb ed="#C" n="19" break="no"/>ritatis acquisito vel infuso.
+        </p>
+        <p xml:id="ja4mor-x07100-d1e303">
+          ¶ Secundum 
+          cor<lb ed="#C" n="20" break="no"/>relarium. Nulla operatio pure infidelium 
+          <lb ed="#C" n="21"/>est virtus. per infidelem purum illum 
+          intelli<lb ed="#C" n="22" break="no"/>git qui de diuinitate vera nullam habet 
+          co<lb ed="#C" n="23" break="no"/>gnitionem vt est idolatra qui credit aliquid 
+          <lb ed="#C" n="24"/>esse deum quod non est deus. Patet / 
+          sequi<lb ed="#C" n="25" break="no"/>tur bene / iste est infidelis purus. ergo non 
+          ha<lb ed="#C" n="26" break="no"/>bet intentionem rectam nec actualem nec 
+          ha<lb ed="#C" n="27" break="no"/>bitualem / &amp; ad electionem bonam hoc 
+          re<lb ed="#C" n="28" break="no"/>quiritur: ergo nullam habet electionem 
+          bo<lb ed="#C" n="29" break="no"/>nam: ergo quancunque libere habeat semper est 
+          <lb ed="#C" n="30"/>mala. THanc opinionem credo veram &amp; 
+          ra<lb ed="#C" n="31" break="no"/>tio / quia sicut dicit Adam sufficit relatio 
+          ha<lb ed="#C" n="32" break="no"/>bitualis id est si interrogaretur pluries diceret 
+          fi<lb ed="#C" n="33" break="no"/>delis propter deum / si csi infidelis 
+          interroga<lb ed="#C" n="34" break="no"/>retur pluries diceret proprer suum idolum.T 
+        </p>
+        <p xml:id="ja4mor-x07100-d1e338">
+          <lb ed="#C" n="35"/>¶ Circa primum correlarium eius dicit quod antequam 
+          <lb ed="#C" n="36"/>electio sit bosa: oportet quod sit ab actuali vha 
+          <lb ed="#C" n="37"/>bituali amore dei. Ergo ipse Grego. debet 
+          <lb ed="#C" n="38"/>concedere quod habitus acquisitus 
+          diligendi<lb ed="#C" n="39" break="no"/>deum super omnia concurrit immediate ad 
+          di<lb ed="#C" n="40" break="no"/>lectionem creature: ergo concurrit ad actus 
+          <lb ed="#C" n="41"/>differentes specie ab illis ex quibus genitus 
+          <lb ed="#C" n="42"/>est. Patet / talis diligit creaturam ex 
+          habitu<lb ed="#C" n="43" break="no"/>acqusito diligendi deum: &amp; non ex habitu 
+          ac<lb ed="#C" n="44" break="no"/>quisito diligendi creaturam: ergo immediate 
+          <lb ed="#C" n="45"/>&amp; elicitiue ex habitu diligendi deum / diligit 
+          <lb ed="#C" n="46"/>creaturam: ergo talis habitus esfectiue concur¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rit ad dilectionem creature: quod est falsum. Numquam 
+          <lb ed="#C" n="48"/>habitus immed iate concurrit ad producendum 
+          <lb ed="#C" n="49"/>actus nisi tales actus sint eiusdem speni cum 
+          acti<lb ed="#C" n="50" break="no"/>bus ex quibus genitus est: vel nisi feratur 
+          su<lb ed="#C" n="51" break="no"/>per obiectum partiale illius. &amp; ideo ista 
+          opi<lb ed="#C" n="52" break="no"/>nio Gregorii non videtur multum apparens 
+          <lb ed="#C" n="53"/>&amp; propterea dicit Sco.xcli. distin.d ii. quod aliquid 
+          <lb ed="#C" n="54"/>fieri propter alterum tripliciter contingit. Vno 
+          <lb ed="#C" n="55"/>modo actualiter. Secundo modo virtualiter 
+          <lb ed="#C" n="56"/>Tertio modo habitualiter. Vnde aliquid 
+          <lb ed="#C" n="57"/>esse volitum vel amatum actualiter propter 
+          <lb ed="#C" n="58"/>alterum est quando ex actuali amore alterius 
+          <lb ed="#C" n="59"/>voluntas elicit amorem istius. vt sortes actu 
+          <lb ed="#C" n="60"/>vult sanitatem: &amp; ex illa volitione vult 
+          potio<lb ed="#C" n="61" break="no"/>nem amaram. tunc sortes actu refert potionem 
+          <lb ed="#C" n="62"/>amaram in sanitatem: sed virtualiter referre 
+          <lb ed="#C" n="63"/>est quando in principio actionis illa elicitur 
+          <lb ed="#C" n="64"/>actualiter propter aliquod aliud obiectum / &amp; 
+          <lb ed="#C" n="65"/>in virtute talis elicitionis adhuc 
+          continua<lb ed="#C" n="66" break="no"/>tur quamuis non sit actualis consideratio illius 
+          al<lb ed="#C" n="67" break="no"/>terius obiecti. vt sortes vult sanitatem ex illa 
+          <lb ed="#C" n="68"/>volitione elicit volitionem ambulandi / 
+          con<lb ed="#C" n="69" break="no"/>tinuat talem volitionem &amp; ambulat non am 
+          <lb ed="#C" n="70"/>plius cogitando de sanitate in principio 
+          a<lb ed="#C" n="71" break="no"/>ctionis actualiter elicite: talis volitio 
+          am<lb ed="#C" n="72" break="no"/>bulandi ex volitione sanitatis continuatur / 
+          <lb ed="#C" n="73"/>in vitute illius dicitur virtualiter volita 
+          si<lb ed="#C" n="74" break="no"/>ue relata. TQuero quomodo virtute 
+          voli<lb ed="#C" n="75" break="no"/>tionis sanitatis continuatur ambulatio postquam 
+          <lb ed="#C" n="76"/>illa volitio desinit esse. Potest dici quod per 
+          vo<lb ed="#C" n="77" break="no"/>litionem ambulandi causatur impetus in 
+          men<lb ed="#C" n="78" break="no"/>bris qui in absentia volitionis manet. 
+          Hoc<lb ed="#C" n="79" break="no"/>videtur dicere Scotus in quarto. l¶ Sed 
+          ha<lb ed="#C" n="80" break="no"/>bitualiter referre vnum obiactum in aliud: est 
+          <lb ed="#C" n="81"/>habere actum volendi circa tale obiectum 
+          ex<lb ed="#C" n="82" break="no"/>natura referibile cum habitu referendi in 
+          a<lb ed="#C" n="83" break="no"/>liud obiectum: vt sortes volens dare elemo 
+          <lb ed="#C" n="84"/>synam non vult dare propter deum nec actua 
+          <lb ed="#C" n="85"/>liter nec virtualiter: quia talis volitio a 
+          pri<lb ed="#C" n="86" break="no"/>cipio non fuit causata ex dilectione dei. sed 
+          <lb ed="#C" n="87"/>vult dare habitualiter quia habet habitum 
+          <lb ed="#C" n="88"/>referendi scilicet dilectionem dei: tunc re fert 
+          <lb ed="#C" n="89"/>habitualiter. Dicit vltra Scotus / ad hoc quod 
+          <lb ed="#C" n="90"/>actus sit bonus moraliter non sufficit 
+          habi<lb ed="#C" n="91" break="no"/>tualis relatio: &amp; non requiritur actualis: sed 
+          <lb ed="#C" n="92"/>adminus requiritur virtualis dummodo a tempore¬ 
+          <pb ed="#P" n="59"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>relationis actualis non superuenerit 
+          oppo<lb ed="#C" n="2" break="no"/>sita relatio. &amp; consequenter Sco.ponit actum 
+          <lb ed="#C" n="3"/>medium puta quando actus est referibilis 
+          hbintuali<lb ed="#C" n="4" break="no"/>ter solum.
+        </p>
+        <p xml:id="ja4mor-x07100-d1e481">
+          ¶ Recolligendo supradicta est 
+          pri<lb ed="#C" n="5" break="no"/>mo dictum. quod ad bonitatem intentionis non 
+          sequi<lb ed="#C" n="6" break="no"/>tur bonitas electionis: sed ad malitiam 
+          inten<lb ed="#C" n="7" break="no"/>tionis semper sequitur malitia electionis / quia 
+          <lb ed="#C" n="8"/>ons volitio elicita propter malum sinem semper 
+          <lb ed="#C" n="9"/>est mala. Dictum est etiam ex Gregorio quod omnis 
+          <lb ed="#C" n="10"/>actus non prcedens ex amore dei actuali vel 
+          ha<lb ed="#C" n="11" break="no"/>bituali est malus. &amp; actum referri 
+          habituali<lb ed="#C" n="12" break="no"/>ter nihil aliud est nisi actum causari ex 
+          habitu<lb ed="#C" n="13" break="no"/>circa finem / &amp; non est / si quis interrogetur 
+          cur<lb ed="#C" n="14" break="no"/>hoc facit quod dicat se facere propter talem finem: sed 
+          <lb ed="#C" n="15"/>est ex habitu causari. &amp; hoc impugnatum est 
+          <lb ed="#C" n="16"/>&amp; posita est triplex relatio ex mente 
+          Scoti<lb ed="#C" n="17" break="no"/>quem coniter imitantur doc. quam triplicem 
+          <lb ed="#C" n="18"/>relationem cepit Sco. a sancto Bonauentura 
+        </p>
+        <p xml:id="ja4mor-x07100-d1e514">
+          <lb ed="#C" n="19"/>¶ His suppositis / quia dictum est quod ad bonita 
+          <lb ed="#C" n="20"/>tem electionis non sufficit bonitas 
+          intentio<lb ed="#C" n="21" break="no"/>nis tenendo cum Occham Tho. &amp; ali is quod idem 
+          a<lb ed="#C" n="22" break="no"/>ctus est circa finem &amp; circa medium ad finem. 
+          Que<lb ed="#C" n="23" break="no"/>ritur vtrum ille actus qui est simul intentio 
+          <lb ed="#C" n="24"/>boni finis &amp; electio mali mediinsit bonus &amp; 
+          <lb ed="#C" n="25"/>malus simul. vt volo subuenire pauperi 
+          pro<lb ed="#C" n="26" break="no"/>pter deum: &amp; volo furari vt subueniam 
+          paupei<lb ed="#C" n="27" break="no"/>propter deum. actus tertius secundum Tho. &amp; 
+          <lb ed="#C" n="28"/>Occham est volitio furandi / &amp; dilectio 
+          dei<lb ed="#C" n="29" break="no"/>&amp; idem actus in numero est intentio bona &amp; 
+          <lb ed="#C" n="30"/>electio mala. Queritur nunc an intentio sit 
+          bo<lb ed="#C" n="31" break="no"/>na quamuis electio sit mala? Videtur quod sic: sicut 
+          <lb ed="#C" n="32"/>apparet ex dictis sancti Tho. si quis habeat 
+          <lb ed="#C" n="33"/>vnicam volitionem qua vult furari / vt adulte 
+          <lb ed="#C" n="34"/>retur: talis volitio est duplex vitium. quia equo 
+          <lb ed="#C" n="35"/>ualec duabus volitionibus quarum vna est 
+          fur<lb ed="#C" n="36" break="no"/>tum: &amp; altera adulterium: ergo similiter 
+          voli<lb ed="#C" n="37" break="no"/>tio quam quis vult furari vt subueniat pauperippter 
+          <lb ed="#C" n="38"/>deum erit furtum. &amp; actus charitatis respectu 
+          pro<lb ed="#C" n="39" break="no"/>ximi. &amp; per consequenes erit actus bonus: &amp; actus 
+          ma<lb ed="#C" n="40" break="no"/>lus.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

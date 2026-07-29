@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 16</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 16</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="160"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x29667"><!-- moralia-t3c16 -->
+        <head xml:id="ja4mor-x29667-Hd1e101">Caput 16</head>
+        <head xml:id="ja4mor-x29667-Hd1e103" type="question-title">De actibus intrinsece malis</head>
+        <p xml:id="ja4mor-x29667-d1e106">
+          <pb ed="#P" n="160"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ De actibus intrinsece malis. Ca. XVI 
+        </p>
+        <p xml:id="ja4mor-x29667-d1e115">
+          <lb ed="#C" n="2"/>ALia opinio probabilior est quod aliqui 
+          <lb ed="#C" n="3"/>sunt actus qui sunt intrinsece 
+          ma<lb ed="#C" n="4" break="no"/>li: ita quod non est in potestate dei 
+          fa<lb ed="#C" n="5" break="no"/>cere quod tales actus libere eliciantur 
+          <lb ed="#C" n="6"/>ab homine / &amp; non sint mali vt furari / 
+          men<lb ed="#C" n="7" break="no"/>tiri. &amp; hanc multi tenent vt Greg. in secundo 
+          <lb ed="#C" n="8"/>Occham. S. Tho. &amp; Bonauentura. Dicitur 
+          <lb ed="#C" n="9"/>notanter ab homine / quia si a solo deo 
+          pro<lb ed="#C" n="10" break="no"/>ducuntur iam non possunt esse mali. Et ad 
+          ar<lb ed="#C" n="11" break="no"/>gumentum. omne peccatum est peccatum quia 
+          <lb ed="#C" n="12"/>lege dei prohibitum: &amp; deus mere contingen 
+          <lb ed="#C" n="13"/>ter prohibet. igitur potest non phibere. 
+          Di<lb ed="#C" n="14" break="no"/>stinguit ibidem Grego. quod duplex est 
+          prohi<lb ed="#C" n="15" break="no"/>bitio &amp; preceptum. quedam indicatiua / alia 
+          <lb ed="#C" n="16"/>imperatiua. Indicatiua que explicatur per 
+          ver<lb ed="#C" n="17" break="no"/>dum indicatiui modi: vt propositio qua 
+          signi<lb ed="#C" n="18" break="no"/>ficatur aliquid esse faciendum: vel antecens ad 
+          <lb ed="#C" n="19"/>quod sequitur ipsum non esse faciendum: vt 
+          <lb ed="#C" n="20"/>furtum est malum / omnes adulteri raptores 
+          aua<lb ed="#C" n="21" break="no"/>ri &amp;c. vitam eternam non habebunt / per illam 
+          pro<lb ed="#C" n="22" break="no"/>positionem antecedenter significatur quod non 
+          <lb ed="#C" n="23"/>licet fornicari / adulterari &amp;c. nam bene 
+          sequi<lb ed="#C" n="24" break="no"/>tur / fornicatio est mala: ergo non est facienda 
+          <lb ed="#C" n="25"/>&amp; sic dicit quod dantur aliqui actus &amp; non est 
+          <lb ed="#C" n="26"/>possibile quin sint prohibiti a deo ista 
+          pro<lb ed="#C" n="27" break="no"/>hibitione indicatiua &amp; non potest non 
+          phi<lb ed="#C" n="28" break="no"/>bere. nam sicut necessario deus iudicat se esse 
+          <lb ed="#C" n="29"/>ita necessario iudicat adulterium esse malum. 
+          <lb ed="#C" n="30"/>Alia est imperatiua que explicatur per 
+          ver<lb ed="#C" n="31" break="no"/>bum imperatiui modi vt fac illud: vel illud 
+          <lb ed="#C" n="32"/>fuge: &amp; tales deus contingenter prohibet 
+          <lb ed="#C" n="33"/>aut precipit: sed necessario prohibet aut prae 
+          <lb ed="#C" n="34"/>cipit prohibitione indicatiua: &amp; ad actum 
+          <lb ed="#C" n="35"/>esse malum sufficit quod sit prohibitio 
+          indica<lb ed="#C" n="36" break="no"/>tiua: &amp; non requiritur prohibitio 
+          impera<lb ed="#C" n="37" break="no"/>tiua. &amp; est magna apparentia pro hoc. Vn 
+          <lb ed="#C" n="38"/>de in moralibus dantur alique propositiones 
+          <lb ed="#C" n="39"/>per se note / &amp; alique contingentes. Patet / 
+          <lb ed="#C" n="40"/>sunt alique propositiones de lege nature: 
+          <lb ed="#C" n="41"/>&amp; ideo euidentes. &amp; deducuntur ex per 
+          se<lb ed="#C" n="42" break="no"/>notis vel per experientiam. Nam si sit per 
+          <lb ed="#C" n="43"/>se nota in moralibus: ergo necessaria. si 
+          ne<lb ed="#C" n="44" break="no"/>cessaria: ergo indicatiua. si indicatiua: ergo 
+          <lb ed="#C" n="45"/>ostendit aliquid esse malum vel faciendum / 
+          <lb ed="#C" n="46"/>igitur actus ei contrauenientes sunt necessario 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>mali: ergo oportet fateri quod sunt aliqui actus 
+          <lb ed="#C" n="48"/>stando praecise in lege nature quinecessario hbent 
+          <lb ed="#C" n="49"/>inuolutam malitiam / vt volo capere hanc 
+          ren<lb ed="#C" n="50" break="no"/>alienam inuito domino: ita quod volitio fertur 
+          <lb ed="#C" n="51"/>super hoc alienum domino inuito / talis est 
+          <lb ed="#C" n="52"/>intrinsece &amp; necessario mala. &amp; deus non 
+          po<lb ed="#C" n="53" break="no"/>test facere quin sit prohibita prhibitione indi 
+          <lb ed="#C" n="54"/>catiua / licet possit facere quod non erit prohibita 
+          <lb ed="#C" n="55"/>phibitione imperatiua. Similiter volo hanc 
+          co<lb ed="#C" n="56" break="no"/>gnoscere / talis non est necessario mala: quia 
+          <lb ed="#C" n="57"/>potest esse mea: sed inquantum est aliena: talis 
+          <lb ed="#C" n="58"/>non potest esse quin sit mala. Resolutio est 
+          <lb ed="#C" n="59"/>quod precepto imperat iuo mere contingenter 
+          <lb ed="#C" n="60"/>deus prohibet vel precipit: quia mere 
+          contin<lb ed="#C" n="61" break="no"/>genter reuelat homini quod faciat hoc vel illud 
+          <lb ed="#C" n="62"/>imperando: sed hoc non sequitur quod si 
+          nul<lb ed="#C" n="63" break="no"/>lum tale preceptum sit quod actus non erit 
+          ma<lb ed="#C" n="64" break="no"/>lus: quia ad actum esse malum sufficit solum 
+          <lb ed="#C" n="65"/>preceptum indicatiuum. vnde non est 
+          pec<lb ed="#C" n="66" break="no"/>catum: quia lege preceptiua prohibitum / 
+          <lb ed="#C" n="67"/>sed potius omne tale peccatum est peccatum: 
+          <lb ed="#C" n="68"/>quia lege indicatiua prohibitum / immo non 
+          <lb ed="#C" n="69"/>prohibetur lege indicatiua: quia peccatum 
+          <lb ed="#C" n="70"/>sed econtra peccatum: quia lege indicatiua 
+          <lb ed="#C" n="71"/>prohibitum. patet: omne tale peccatum est 
+          <lb ed="#C" n="72"/>peccatum: quia contra dictamen rectum. &amp; 
+          <lb ed="#C" n="73"/>ista est causa precipua peccati etiam apud 
+          <lb ed="#C" n="74"/>Gregorium qui tenet actus intrisece malos. 
+          <lb ed="#C" n="75"/>formale in peccato est agere contra rectam 
+          <lb ed="#C" n="76"/>rationem / &amp; omne tale peccatum est 
+          pecca<lb ed="#C" n="77" break="no"/>tum: quia contra rectam rationem. omnis 
+          <lb ed="#C" n="78"/>talis recta ratio est preceptum vel 
+          prohibi<lb ed="#C" n="79" break="no"/>tio indicatiua qua significatur de aliquo quod 
+          <lb ed="#C" n="80"/>sit faciendum antecedenter vel 
+          consequen<lb ed="#C" n="81" break="no"/>ter. Antecedenter / quia significatur esse 
+          ma<lb ed="#C" n="82" break="no"/>lum vel punibile quam sunt antecedens ad hoc 
+          <lb ed="#C" n="83"/>consequens / hoc non est faciendum / vel hoc 
+          <lb ed="#C" n="84"/>est bonum fieri. Et licet ista secunda opinio 
+          <lb ed="#C" n="85"/>sit probabilior quam prima: apparentia tamen 
+          <lb ed="#C" n="86"/>est in oppositum. Dictum est quod omne tale 
+          <lb ed="#C" n="87"/>peccatum est peccatum quia contra dictamen 
+          <lb ed="#C" n="88"/>rectum / &amp; omne tale dictamen est lex 
+          praecep<lb ed="#C" n="89" break="no"/>tiua vel indicatiua: ergo omne peccatum est 
+          <lb ed="#C" n="90"/>peccatum ad minus quia contra dictamen 
+          lo<lb ed="#C" n="91" break="no"/>gis indicatiue. Arguitur sic &amp; apparenter: 
+          <lb ed="#C" n="92"/>illa lex indicatiua non est vera nisi quia hoe¬ 
+          <pb ed="#P" n="161"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est peccatum: igitur prius natura est 
+          pecca<lb ed="#C" n="2" break="no"/>tum quam illud dictamen sit verum: quia ab eo 
+          <lb ed="#C" n="3"/>quod res est vel non est oratio dicitur vera 
+          vel<lb ed="#C" n="4" break="no"/>falsa: ergo hoc est prius peccatum natura quam 
+          <lb ed="#C" n="5"/>illud dictamen sit verum. &amp; vltra / hoc est 
+          pri<lb ed="#C" n="6" break="no"/>us natura peccatum quam illud dictamen sit 
+          ve<lb ed="#C" n="7" break="no"/>rum: ergo hoc non est peccatum: quia 
+          con<lb ed="#C" n="8" break="no"/>tra dictamen verum / immo potius hoc est 
+          ve<lb ed="#C" n="9" break="no"/>rum dictamen: quia peccatum est peccatum 
+          <lb ed="#C" n="10"/>Nam ista lex indicatiua seu hoc dictamen est 
+          <lb ed="#C" n="11"/>rectum / non est furandum / actus quo volo 
+          <lb ed="#C" n="12"/>furari est malus: quia difformis illi 
+          dictami<lb ed="#C" n="13" break="no"/>ni: tunc cum arguitur hoc iudicium solum 
+          <lb ed="#C" n="14"/>est verum: quia res ita se habet sicut per illud 
+          <lb ed="#C" n="15"/>iudicium significatur: ergo hec res prius 
+          na<lb ed="#C" n="16" break="no"/>tura se habet ita quam illud dictamen sit verum / ideo 
+          <lb ed="#C" n="17"/>hec res prius natura est mala quam illud dictamen 
+          <lb ed="#C" n="18"/>sit verum quia ipsam esse malam est causa 
+          ve<lb ed="#C" n="19" break="no"/>ritatis illius iudicii precisa: ergo. negaiur 
+          con<lb ed="#C" n="20" break="no"/>sequentia: puta quod sit prius natura mala quam 
+          iu<lb ed="#C" n="21" break="no"/>dicium sit verum: quia ista sunt correlatiua 
+          <lb ed="#C" n="22"/>rem sic se haber e &amp; iudicium esse verum / ideo 
+          <lb ed="#C" n="23"/>sunt simul natura. Datur simile / sortes est prae 
+          <lb ed="#C" n="24"/>cise pater: quia habet filium / non prius 
+          na<lb ed="#C" n="25" break="no"/>tura habet filium quam sit pater / immo precise 
+          <lb ed="#C" n="26"/>habet filium quia pater. vnde i istis relatiuis &amp; 
+          <lb ed="#C" n="27"/>correlatiuis non oportet hanc consequaentiam valere 
+          <lb ed="#C" n="28"/>hoc est precise tale propter illud: ergo illud 
+          <lb ed="#C" n="29"/>est prius natura sic se habens quod sit tale. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

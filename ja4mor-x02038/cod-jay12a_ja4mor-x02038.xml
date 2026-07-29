@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 4</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 4</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="34"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x02038"><!-- moralia-t1c4 -->
+        <head xml:id="ja4mor-x02038-Hd1e101">Caput 4</head>
+        <head xml:id="ja4mor-x02038-Hd1e103" type="question-title">De ignorantia</head>
+        <p xml:id="ja4mor-x02038-d1e106">
+          <lb ed="#C" n="8"/>¶ De tertio impedimento voluntarii: 
+          <lb ed="#C" n="9"/>scilicet de ignorantia. Cap. iiii. 
+        </p>
+        <p xml:id="ja4mor-x02038-d1e113">
+          <lb ed="#C" n="10"/>Estat tractare de tertio quod 
+          inuolun<lb ed="#C" n="11" break="no"/>tarium causat &amp; est ignorantia. &amp; in isto 
+          <lb ed="#C" n="12"/>utertio est tota difficultas. Queritur 
+          <lb ed="#C" n="13"/>igitur vtrum ignorantia causet inuolum 
+          <lb ed="#C" n="14"/>tarium. Videtur quod non / nam inuoluntarium veniam 
+          <lb ed="#C" n="15"/>meretur. vt dicit Damascenus. sed quod fit per 
+          <lb ed="#C" n="16"/>ignorantiam non meretur excusationem secundum illam 
+          <lb ed="#C" n="17"/>prime ad corinth. xiiii. Si quis ignorat ignora 
+          <lb ed="#C" n="18"/>bitur. ergo ignorantia non causat inuolunta 
+          <lb ed="#C" n="19"/>rium.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e137">
+          ¶ In oppositum tamen est Arist. tertio ethi. 
+          <lb ed="#C" n="20"/>capid est quod inuoluntarium quoddam est per ignorantiam 
+        </p>
+        <p xml:id="ja4mor-x02038-d1e143">
+          <lb ed="#C" n="21"/>¶ Pro solutione primo videndum est qualiter igno 
+          <lb ed="#C" n="22"/>rantia impediat voluntarium.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e150">
+          ¶ Secundo an ignoram 
+          <lb ed="#C" n="23"/>tia sit peccatum.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e155">
+          ¶ Tertio an qualibet ignorantia 
+          ex<lb ed="#C" n="24" break="no"/>cuset a peccato.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e160">
+          ¶ Pro primi expeditione no 
+          <lb ed="#C" n="25"/>tandum quod ignorantia capitur dupliciter: vt etiam 
+          <lb ed="#C" n="26"/>dicit Arist. secundo priorum. Vnomodopr igno 
+          <lb ed="#C" n="27"/>rantia pure negationis. &amp; talis est pura carentia 
+          <lb ed="#C" n="28"/>seu priuatio scnine siue nescientia non ponens 
+          as<lb ed="#C" n="29" break="no"/>sensum nec dissensum: sed negat solum scientiam. 
+          <lb ed="#C" n="30"/>Alia est ignorantia praue dispoionis quam nihil aliqdem 
+          <lb ed="#C" n="31"/>estquam assensus erroneus siue assensus falsi 
+          vrdissen<lb ed="#C" n="32" break="no"/>sus veri quo intellectus iudicat aliter ese inre quam 
+          <lb ed="#C" n="33"/>sit vt dissentio quod est befaciendum / ludico quod est 
+          men<lb ed="#C" n="34" break="no"/>tiendum pro saluanda vita proximi / talis assensus est 
+          <lb ed="#C" n="35"/>erroneus &amp; contrarius scunine / &amp; hic capitur scunina 
+          <lb ed="#C" n="36"/>large pro quolibet assensu vero. Aduerte etiam 
+          <lb ed="#C" n="37"/>quod in ignorantia duo considerantur: vnum ex parte intel 
+          <lb ed="#C" n="38"/>lectus &amp; est carentia veri iudicii vfassensus 
+          er<lb ed="#C" n="39" break="no"/>roneus. Aliud ex parte voluntatis &amp; est 
+          voli<lb ed="#C" n="40" break="no"/>tio quam quis vult ignorare. vrnegligentia. cum 
+          <lb ed="#C" n="41"/>eim voluntas sit regina in regno anime &amp; impearatrix 
+          <lb ed="#C" n="42"/>imperans aliis potentiis contingit aliquando 
+          igno<lb ed="#C" n="43" break="no"/>rare &amp; hoc voluntate imperante ignorantiam. ita 
+          <lb ed="#C" n="44"/>quod vult ignorare. aliquando etiam contigit ignorare 
+          <lb ed="#C" n="45"/>vuluntate non hanente illam volitionem 
+          impa<lb ed="#C" n="46" break="no"/>tiuam sed hebente omissionem volitionis quam debe¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ret imperare aliis potentiis inferioribus vt ad. 
+          <lb ed="#C" n="48"/>discerent. Et vtraque istarum scilicet pure negatio 
+          <lb ed="#C" n="49"/>nis &amp; praue dispositionis est duplex. 
+          Que<lb ed="#C" n="50" break="no"/>dam speculatiua quam si sit praue disponis nihil 
+          a<lb ed="#C" n="51" break="no"/>liud est quam dissensus alicuius veri speculatiui 
+          <lb ed="#C" n="52"/>vTassensus sui contrarii. vt assensus quod 
+          triangu<lb ed="#C" n="53" break="no"/>lus non habet tres angulos equaeles duobus 
+          re<lb ed="#C" n="54" break="no"/>ctis: sed ignorantia pure negationis 
+          specula<lb ed="#C" n="55" break="no"/>tiua est nesciam alicuius veri speculatiui vt 
+          ru<lb ed="#C" n="56" break="no"/>sticus nesciens mstas propotiees speculatiuas hent 
+          <lb ed="#C" n="57"/>ignorant iam pure negationis speculatiuam: sed 
+          <lb ed="#C" n="58"/>de istis nihil ad propositum: quia nihil faciunt 
+          <lb ed="#C" n="59"/>iste ad mores nisi in materia fidei. Alia est igno 
+          <lb ed="#C" n="60"/>rantia praue dispoisois &amp; est pure negationis 
+          pra<lb ed="#C" n="61" break="no"/>ctica / &amp; estdissensus propotsois practice vel priua 
+          <lb ed="#C" n="62"/>tio assensus propotsis practice vere vt sortes non 
+          <lb ed="#C" n="63"/>assentit sed remanet dubius an sit furandum / 
+          ta<lb ed="#C" n="64" break="no"/>lis dur hare ignorantiam pure negationis practicam 
+          <lb ed="#C" n="65"/>Et quiodo nria quaerit de vtraque an videlicet tam igno 
+          <lb ed="#C" n="66"/>rantia praue dispositionis quam pure negationis 
+          <lb ed="#C" n="67"/>propositionis practice causet inuoluntarium 
+          <lb ed="#C" n="68"/>Notandum est praeterea quod practicum capitur 
+          du<lb ed="#C" n="69" break="no"/>pliciter. vnomodo formaliter &amp; nihil aliq est 
+          <lb ed="#C" n="70"/>quam ormo dictans vl significans de operatione. 
+          <lb ed="#C" n="71"/>vt ista propositio non est furandum significat 
+          <lb ed="#C" n="72"/>formaliter &amp; absolute de operatione. 
+          Secun<lb ed="#C" n="73" break="no"/>domodo dicitur practicum virtualiter quia quamuis 
+          <lb ed="#C" n="74"/>illa propote sit formaliter &amp; absolute 
+          speculati<lb ed="#C" n="75" break="no"/>ua ex ea tamen in consequentia sequitur aliquam 
+          pra<lb ed="#C" n="76" break="no"/>ctica / vt ista propoties: iste est benefactor meus / est 
+          <lb ed="#C" n="77"/>pure speculatiua formaliter: ex ea tamen 
+          sequi<lb ed="#C" n="78" break="no"/>tur ista practica / isti benefactori benefaciendum 
+          <lb ed="#C" n="79"/>est. Similiter ista est speculatiua / iste non est 
+          <lb ed="#C" n="80"/>hostis: ex ea tamen sequitur ista practica iste 
+          <lb ed="#C" n="81"/>non est occidendus. regulariter ignorantia 
+          <lb ed="#C" n="82"/>excusans a peccato est alicuius speculatiui 
+          <lb ed="#C" n="83"/>quod speculatiuum est virtualiter practicum 
+          <lb ed="#C" n="84"/>andes in consequentia / id est certa cognita ad 
+          <lb ed="#C" n="85"/>aliquod practicum inferendum vt ignorantia quam 
+          <lb ed="#C" n="86"/>sortes credit hanc esse suam est pure 
+          speculati<lb ed="#C" n="87" break="no"/>ua formaliter: sed virtualiter practica: quia 
+          <lb ed="#C" n="88"/>ex illa infertur quod non est a sorte 
+          cognoscen<lb ed="#C" n="89" break="no"/>da. &amp; quiodo est de illa ignorantia quam est pure vel 
+          vir<lb ed="#C" n="90" break="no"/>tualiter practica / &amp; non de illa intelligitur quam nec 
+          <lb ed="#C" n="91"/>est practica formalir nec virtualitur. Aduerte quod 
+          <lb ed="#C" n="92"/>ignorantia vt dicit. S. tho. qu. vi. ar. viii. cau¬ 
+          <pb ed="#P" n="35"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sat inuoluntarium propter ea quod priuat 
+          cogni<lb ed="#C" n="2" break="no"/>tionem quam praexigitur ad voluntarium. Non 
+          <lb ed="#C" n="3"/>tam en quelibet ignorantia huiusmodi 
+          co<lb ed="#C" n="4" break="no"/>gnitionem priuat: &amp; ideo sciendum quod ignoram 
+          <lb ed="#C" n="5"/>tia triplicitr se hent ad actum voluntatis. Vnomon 
+          <lb ed="#C" n="6"/>concomitanter. Aliomon consequer. Tertiomon anece 
+          <lb ed="#C" n="7"/>denter. Concomitanter quodem quando ignorantia est 
+          de<lb ed="#C" n="8" break="no"/>eo quod agitur tum etiam si sciretur nihilominus 
+          a<lb ed="#C" n="9" break="no"/>geretur: talis ignorantia non inducit ad volendum 
+          <lb ed="#C" n="10"/>vt hoc fiat sed accidit siml esse aliquid factum &amp; 
+          <lb ed="#C" n="11"/>ignoratum: vt cum aliquis vellet occidere hostem: 
+          <lb ed="#C" n="12"/>sed ignorans occidit eum putans occidere feram. 
+          <lb ed="#C" n="13"/>Et dicit. S. Tho. quod talis non causat 
+          inuolunta<lb ed="#C" n="14" break="no"/>rium &amp; hoc expresse habet Aristo. in tertio 
+          <lb ed="#C" n="15"/>ethico. quia non causat aliquit quod sit 
+          repu<lb ed="#C" n="16" break="no"/>gnans voluntati: sed bene causat non voluntarium 
+          <lb ed="#C" n="17"/>quia non praest esse actu volitum quod ignoratum est / &amp; 
+          <lb ed="#C" n="18"/>secundum eum talis ignorantia non excusat a peccato &amp; 
+          <lb ed="#C" n="19"/>sic occidens hominem cum tali ignorantia putans 
+          <lb ed="#C" n="20"/>occidere feram peccat mortaliter.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e360">
+          ¶ Sed hoc 
+          <lb ed="#C" n="21"/>videtur mihi multum difficile. &amp; arguitur sic. Si 
+          <lb ed="#C" n="22"/>esset alius hodo ab inimico puta amicus 
+          interfi<lb ed="#C" n="23" break="no"/>ciendo illum non peccaret iget. Patet antes. si esset 
+          <lb ed="#C" n="24"/>alius hoo puta amicus &amp; sciret illum esse / non 
+          oc<lb ed="#C" n="25" break="no"/>cideret &amp; ignorat inuincibiliter esse hominem 
+          <lb ed="#C" n="26"/>&amp; habet omnem actum &amp; omnemn omissionem quam 
+          <lb ed="#C" n="27"/>tunc tenetur hatme. quod autem ille sit sortes vel plato 
+          <lb ed="#C" n="28"/>non est in sua potestate tunc scire: ergo 
+          inuincibi<lb ed="#C" n="29" break="no"/>liter ignorat esse hominem / ergo excusatur a 
+          to<lb ed="#C" n="30" break="no"/>co cum nunc non habeat interiorem actum malum &amp; 
+          <lb ed="#C" n="31"/>videtur mihi quod in tali casu volendo occidere 
+          <lb ed="#C" n="32"/>hanc rem quam credit inuincibiliter esse feram dato 
+          <lb ed="#C" n="33"/>quod sit hodo non peccat. Et dato quod haberet 
+          voli<lb ed="#C" n="34" break="no"/>tionem formalem quam vellet occidere inimicum: 
+          ta<lb ed="#C" n="35" break="no"/>lis volitio non imperaret illam exteriorem 
+          opa<lb ed="#C" n="36" break="no"/>tionem: ergo imperatur ab ista: volo occiderr hanc 
+          <lb ed="#C" n="37"/>feram: &amp; illa volitio imperans non est peccatum. od 
+          <lb ed="#C" n="38"/>patet sic. quando si esset peccatum. ergo contra aliquod 
+          <lb ed="#C" n="39"/>dictamem practicum prudenciale quod actuinest vel 
+          <lb ed="#C" n="40"/>saltem deberet inesse / non habet tunc istud 
+          di<lb ed="#C" n="41" break="no"/>ctamem practicum hoc non est occidendum neque 
+          te<lb ed="#C" n="42" break="no"/>netur hate cum sit ei impossibile. quia credit 
+          inuin<lb ed="#C" n="43" break="no"/>cibiliter hoc non esse hominem: ergo non tene 
+          <lb ed="#C" n="44"/>tur iudicare hoc non esse occidendum: ergo non 
+          <lb ed="#C" n="45"/>facit contra aliquod dictamem practicum quod insit vel 
+          <lb ed="#C" n="46"/>debeat inesse / &amp; non habet aliquem actum inte¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>riorem malum: &amp; sic videtur mihi quod si sit 
+          simplrcier<lb ed="#C" n="48" break="no"/>ignorantia inui cibilis excusatur a peccato. quia 
+          <lb ed="#C" n="49"/>nulli dictamini quod debet in esse illa operatio est 
+          <lb ed="#C" n="50"/>difformis. Consequenter autem se habet 
+          igno<lb ed="#C" n="51" break="no"/>rantia ad voluntatem inquantum ipsa ignorantia est 
+          vo<lb ed="#C" n="52" break="no"/>luntaria. &amp; hoc dupliciter. vnomodn quia actus 
+          <lb ed="#C" n="53"/>voluntatis fertur in ignorantiam sicut cum quis igno 
+          <lb ed="#C" n="54"/>rare vult: vel vt excusationem in peccatis 
+          ha<lb ed="#C" n="55" break="no"/>beat / vel vt non retardetur a peccando / secunduum 
+          <lb ed="#C" n="56"/>illd lo. xxii. scninam viarum tuarum nolumus. &amp; 
+          <lb ed="#C" n="57"/>hec datr ignorantia affectata quam formaliter est libera 
+          <lb ed="#C" n="58"/>cum sit foriaicite volita. Alimo dctur ignorantia 
+          vir<lb ed="#C" n="59" break="no"/>tualiter voluntaria eius quod quis praet scire &amp; debet 
+          <lb ed="#C" n="60"/>neque considerat actu quod considerare praest &amp; debet: 
+          <lb ed="#C" n="61"/>quam est ignorantia male electionis vlex 
+          passio<lb ed="#C" n="62" break="no"/>ne vel ex hbintu pueniens / vt cum aliquis notitiam 
+          <lb ed="#C" n="63"/>quam debet hate non curat acqurere: quia 
+          adiscere<lb ed="#C" n="64" break="no"/>est ei penosum: talis dicitur virtualiter libera 
+          <lb ed="#C" n="65"/>&amp; voluntaria: &amp; sic aliquando sine operatione est 
+          vo<lb ed="#C" n="66" break="no"/>luntarium non formaliter sed virtualicict: &amp; iste 
+          <lb ed="#C" n="67"/>due ignorantie quamuis se habeant antecedenter ad 
+          <lb ed="#C" n="68"/>aliquam operationem puta ad eam quam fit ex 
+          igno<lb ed="#C" n="69" break="no"/>rantia: se habent tamen consequenter ad aliam opera 
+          <lb ed="#C" n="70"/>tionem scilicet ad operationem voluntatis vrsal 
+          <lb ed="#C" n="71"/>tem ad omissionem alicuius operationis. Alia 
+          <lb ed="#C" n="72"/>est ignorantia quam se habet antecedenter ad 
+          om<lb ed="#C" n="73" break="no"/>nem operationem voluntatis non solum ad eam quam 
+          <lb ed="#C" n="74"/>fit ex ea sed ad quancunque aliam. &amp; est illa que 
+          <lb ed="#C" n="75"/>non est volita nec potuisset habere 
+          opposi<lb ed="#C" n="76" break="no"/>tam scientiam faciendo illud quod tenetur 
+          <lb ed="#C" n="77"/>&amp; obligatur facere: &amp; tamen est causa volem 
+          <lb ed="#C" n="78"/>di quod non vellet alias: &amp; talis dicitur 
+          in<lb ed="#C" n="79" break="no"/>uincibilis precedens quemcunque actum 
+          vo<lb ed="#C" n="80" break="no"/>luntatis: quia nullus actus voluntatis nec 
+          positi<lb ed="#C" n="81" break="no"/>uus nec negatiuus est causa huius ignorantie: 
+          si<lb ed="#C" n="82" break="no"/>cut cum aliquis ignorat aliquam circunstantiam 
+          <lb ed="#C" n="83"/>actus quam non tenebatur scire.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e501">
+          ¶ lterum 
+          <lb ed="#C" n="84"/>aduerte quod potest distinguiignorantia quo 
+          <lb ed="#C" n="85"/>libet predictorum modorum accepta in 
+          or<lb ed="#C" n="86" break="no"/>dine ad obiectum / id est ad id quod ignora 
+          <lb ed="#C" n="87"/>tur. &amp; tunc distinguitur in ignorantiam 
+          iu<lb ed="#C" n="88" break="no"/>ris &amp; facti. lgnorantia iuris est multiplex. quame 
+          <lb ed="#C" n="89"/>dam iuris pure naturalis. vt ignorantia 
+          man<lb ed="#C" n="90" break="no"/>datorum decalogi: vt si quis ignoraret non 
+          <lb ed="#C" n="91"/>esse mechandum vel crederet. quod est 
+          me<lb ed="#C" n="92" break="no"/>chandum: tale iuditium est ignorantia iuris 
+          <pb ed="#P" n="36"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>naturalis: &amp; raro reperitur talis nisi in 
+          omni<lb ed="#C" n="2" break="no"/>no vitiosis &amp; pruersis.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e533">
+          ¶ Alia est iuris 
+          positiui<lb ed="#C" n="3" break="no"/>diuini vt si quis crederet quod non esset 
+          obliga<lb ed="#C" n="4" break="no"/>tus ad sacramenta ecclesiastica. lus enim positi 
+          <lb ed="#C" n="5"/>uum diuinum dicitur quod est institutum ex 
+          tempore<lb ed="#C" n="6" break="no"/>a christo legislatore &amp;c. Alia est ignorantia 
+          <lb ed="#C" n="7"/>iuris positiui humani vt si quis ignoraret 
+          con<lb ed="#C" n="8" break="no"/>stitutiones &amp; decreta summorum potetificum &amp; 
+          in<lb ed="#C" n="9" break="no"/>peratorum leges. Sed ignorantia facti est quando 
+          ha<lb ed="#C" n="10" break="no"/>bita scientia iuris ignoratur quedam circunstantia 
+          <lb ed="#C" n="11"/>ration ne cuius ignoratur tale obiectum esse iure 
+          <lb ed="#C" n="12"/>prohibitum vt iacob cognoscendo lyam 
+          ha<lb ed="#C" n="13" break="no"/>buit ignorantiam facti: nam bene sciebat istud 
+          <lb ed="#C" n="14"/>ius quod non est adulterandum: sed circa illam 
+          mu<lb ed="#C" n="15" break="no"/>lierem habuit ignorantiam alicuius 
+          circunstan<lb ed="#C" n="16" break="no"/>tie ratione cuius ignorabat tale obiectum esse 
+          <lb ed="#C" n="17"/>prohibitum. Et vtraque istarum ignorantiarum 
+          si<lb ed="#C" n="18" break="no"/>ue iuris siue sacti est duplex. Quedam 
+          vincibi<lb ed="#C" n="19" break="no"/>lis altera inuincibilis.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e572">
+          ¶ Pro cuius 
+          declara<lb ed="#C" n="20" break="no"/>tione nota / quod non dicitur inuincibilis quod 
+          tali<lb ed="#C" n="21" break="no"/>terignorans non possit illam vincere &amp; 
+          oppo<lb ed="#C" n="22" break="no"/>sitam scientiam acquirere. Nec propter hoc praecise 
+          <lb ed="#C" n="23"/>dicitur inuincibilis / quia ignorans facst 
+          omne<lb ed="#C" n="24" break="no"/>illud quod tenetur facere vt vincat. quod sic probatur. 
+          <lb ed="#C" n="25"/>nam si aliquis iudeus existens in alia ciuitate 
+          vo<lb ed="#C" n="26" break="no"/>uisset adire hierusalem in die penthecostes &amp; 
+          <lb ed="#C" n="27"/>omisisset ire / talis ignorabat inuincibiliter 
+          <lb ed="#C" n="28"/>quod erat baptisandus &amp; non tenebatur pro illa die 
+          <lb ed="#C" n="29"/>baptisari / nec omittendo baptisari peccasset 
+          <lb ed="#C" n="30"/>&amp; tamen si fecisset omne illud ad quod cenebatur 
+          <lb ed="#C" n="31"/>puta si adiisset hierusalemim talidie sciuisset 
+          se<lb ed="#C" n="32" break="no"/>esse baptisandum &amp; vicisset illam ignorantiam 
+          <lb ed="#C" n="33"/>sed dicitur inuincibilis quia adhibendo 
+          omnen<lb ed="#C" n="34" break="no"/>diligentiam quam precise tenetur ad illum effectum 
+          <lb ed="#C" n="35"/>non potest vincere. in casu autest posito non 
+          te<lb ed="#C" n="36" break="no"/>nebatur sortes iudeus in die penthecostes 
+          adi<lb ed="#C" n="37" break="no"/>re hierusdlem vt cognosceret se esse 
+          baptisan<lb ed="#C" n="38" break="no"/>dum. per oppositum dicitur vincibilis &amp;c.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e616">
+          ¶ 
+          Vl<lb ed="#C" n="39" break="no"/>tra videndum est in quibus potest reperiri 
+          igno<lb ed="#C" n="40" break="no"/>rantia inuincibilis &amp; in quibus non. &amp; quantum ad 
+          <lb ed="#C" n="41"/>hoc sit prima propositio. No potest reperiri igno 
+          <lb ed="#C" n="42"/>rantia inuincibilis in his quam sunt iuris pure 
+          na<lb ed="#C" n="43" break="no"/>turalis vniuersalis in aliquo vtente ratione. 
+          <lb ed="#C" n="44"/>patet per psal. denene ostende nobis bonum. 
+          Si<lb ed="#C" n="45" break="no"/>gnatum est lumen vultus tui. hoc est habemus 
+          <lb ed="#C" n="46"/>lumen naturale inditum a natiuitate per quod suf¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ficienter ab intrinseco possumus cognoscere quam 
+          <lb ed="#C" n="48"/>sunt iuris naturalis: ergo faciendo qud in 
+          no<lb ed="#C" n="49" break="no"/>bis est non possumus ignorare ea quam sunt legis 
+          <lb ed="#C" n="50"/>nature / quia faciendo quod in nobis est vincimus 
+          ta<lb ed="#C" n="51" break="no"/>lem ignorantiam. exgo non est inuincibilis / nunquam praet 
+          <lb ed="#C" n="52"/>esse inuicibilis quod aliena non sit cognoscenda/ 
+          <lb ed="#C" n="53"/>quod non est furtum faciendum / quia illa sunt per se nota 
+          <lb ed="#C" n="54"/>vffacile sequuntur ex per se notis.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e655">
+          ¶ Secundia propoteo. 
+          <lb ed="#C" n="55"/>stat ignorantiam esse inuincibilem respectu eorum 
+          <lb ed="#C" n="56"/>quam sunt iuris diuini pure positiui.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e662">
+          ¶ Probatur. 
+          <lb ed="#C" n="57"/>non immediate post praeceptum de baptismate qui 
+          <lb ed="#C" n="58"/>bus non erat promulgatum tenebantur baptisa 
+          <lb ed="#C" n="59"/>ri: &amp; tamen ande sufficientem promulgationem erat 
+          <lb ed="#C" n="60"/>lex diuina cuius mbti ignorantiam habebant 
+          in<lb ed="#C" n="61" break="no"/>uicibilem. igitur.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e675">
+          ¶ Tertia propote. ignorantia 
+          inui<lb ed="#C" n="62" break="no"/>cibilis cadit in his qua sunt de iure humano 
+          po<lb ed="#C" n="63" break="no"/>sitiuo. patet. cadit in his quam sunt de iure 
+          diui<lb ed="#C" n="64" break="no"/>no pure positiuo: ergo a fortiori cadere praet 
+          <lb ed="#C" n="65"/>inhis quam sunt de iure positiuo humano: 
+          cum<lb ed="#C" n="66" break="no"/>minus obligemur ad ius positiuum 
+          huma<lb ed="#C" n="67" break="no"/>num quam ad diuinum positiuum.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e692">
+          ¶ Quartta 
+          pro<lb ed="#C" n="68" break="no"/>positio. cadit ignorantia inuicibilis in his quam 
+          <lb ed="#C" n="69"/>sunt facti. patet / nam ignorantia inuincibilis est 
+          <lb ed="#C" n="70"/>respectu alicuins particularis facti vre 
+          respectu<lb ed="#C" n="71" break="no"/>alicuius circunstantie circa particulare factum 
+          <lb ed="#C" n="72"/>contigentis. nam vt dicunt doctores talis 
+          igno<lb ed="#C" n="73" break="no"/>rantia non est iuris vniuersalis saltem 
+          natura<lb ed="#C" n="74" break="no"/>lis. sortes vtens ratione non ignorat 
+          inuincibi<lb ed="#C" n="75" break="no"/>litet quod aliena non est cognoscenda: sed bene 
+          <lb ed="#C" n="76"/>potest ignorare inuincibiliter quod hec est 
+          ali<lb ed="#C" n="77" break="no"/>ena cum non sit iuris vniuersalis. sed hec: 
+          <lb ed="#C" n="78"/>non est non allena cognoscend a est iuris 
+          <lb ed="#C" n="79"/>vniuersalis circa quod regulariter saltem 
+          <lb ed="#C" n="80"/>naturale non cadit ignorantia inuincibilis 
+          <lb ed="#C" n="81"/>inhante vsum rationis: sed circa circunstantias 
+          conti<lb ed="#C" n="82" break="no"/>gentes circa obiectum in quo exercetur operatio 
+          <lb ed="#C" n="83"/>lstis positis videndum est qumo ignorantia 
+          inui<lb ed="#C" n="84" break="no"/>cibilis causat inuoluntarium. &amp; dico 
+          pri<lb ed="#C" n="85" break="no"/>mo quod non dicitur causare inuoluntarium 
+          <lb ed="#C" n="86"/>eo quod talis actus non sit liber: nam inuoluntarium 
+          <lb ed="#C" n="87"/>per ignorantiam aut pr metum est simpliciter &amp; in 
+          <lb ed="#C" n="88"/>se volitum / hoc clarum est. sed dicitur 
+          cau<lb ed="#C" n="89" break="no"/>sare inuoluntarium: quia operatio que 
+          exer<lb ed="#C" n="90" break="no"/>cetur est contra volitionem / seu nolitionem 
+          <lb ed="#C" n="91"/>quam haberetur sine tali ignorantia vel metu. 
+          <lb ed="#C" n="92"/>&amp; sic non est voluntaria sub illa ratione &amp; cir¬ 
+          <pb ed="#P" n="37"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>cunstantia qua habetur ignorantia aut metus: 
+          <lb ed="#C" n="2"/>&amp; per consequnus talis operatio dicitur habere 
+          boni<lb ed="#C" n="3" break="no"/>tatem aut malitiam. Et ex hoc sequitur solutio 
+          <lb ed="#C" n="4"/>alterius quaesiti / an videlicet ignorantia 
+          inuin<lb ed="#C" n="5" break="no"/>cibilis excuset a peccato. vnde supposita illa 
+          <lb ed="#C" n="6"/>distinctione de ignorantia antecedente 
+          concomi<lb ed="#C" n="7" break="no"/>tante &amp; consequente / dicit durandus quod 
+          ignoran<lb ed="#C" n="8" break="no"/>tia que se habet antecedenter nec aggrauat 
+          <lb ed="#C" n="9"/>nec alleuiat peccatum. quia vt dicit 
+          circunstan<lb ed="#C" n="10" break="no"/>tia quam est conditio operantis seu agentis &amp; non 
+          <lb ed="#C" n="11"/>operis nec aggrauat nec diminuit. Ista tamn 
+          pro<lb ed="#C" n="12" break="no"/>positio videtur dubia propter gratiam quam est 
+          condi<lb ed="#C" n="13" break="no"/>tio agentis &amp; non operis.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e781">
+          ¶ Quinta 
+          proposi<lb ed="#C" n="14" break="no"/>tio. ignorantia inuincibilis siue iuris siue 
+          fa<lb ed="#C" n="15" break="no"/>cti excusat omnino a peccato quando ratione 
+          il<lb ed="#C" n="16" break="no"/>lius pruenit tota malitia in actu. hoc est / actus 
+          <lb ed="#C" n="17"/>qui fit totaliter ex ignorantia inuincibili 
+          om<lb ed="#C" n="18" break="no"/>nium circunstantiarum causantium malitiam est 
+          to<lb ed="#C" n="19" break="no"/>taliter inuoluntarius &amp; per consequens non peccatum 
+          <lb ed="#C" n="20"/>Sed si talis ignorantia sit aliquarum 
+          circunstan<lb ed="#C" n="21" break="no"/>tiarum &amp; aliquarum non: bene excusat a tota 
+          ma<lb ed="#C" n="22" break="no"/>litia proueniente ratione illius circunstantie 
+          <lb ed="#C" n="23"/>cuius habetur ignorantia inuincibilis: sed non 
+          <lb ed="#C" n="24"/>excusat a toto cum actus ille partim sit contra 
+          con<lb ed="#C" n="25" break="no"/>scientiam. cum habetur certa scientia de aliquae circum 
+          <lb ed="#C" n="26"/>stantia quam facit ad malitiam. &amp; hoc etiam dicit 
+          <lb ed="#C" n="27"/>Altissiodorensis.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e814">
+          ¶ Difficultas. sit sortes 
+          ha<lb ed="#C" n="28" break="no"/>bens ignorantiam vincibilem quam requrit tempus 
+          <lb ed="#C" n="29"/>vnius hore vt vincatur. &amp; ad faciendum ea per 
+          <lb ed="#C" n="30"/>que vincetur scilicet acqurendo scientiam 
+          oppo<lb ed="#C" n="31" break="no"/>sitam. an sortes agendo conformiter ad illam 
+          <lb ed="#C" n="32"/>in prima dimidiata parte illius hore peccet 
+          <lb ed="#C" n="33"/>vel an teneatur expectare finem temporis ad 
+          ope<lb ed="#C" n="34" break="no"/>randum. videtur quod non peccat. cum illa 
+          igno<lb ed="#C" n="35" break="no"/>rantia in prima dimidiata parte hore sit inuin 
+          <lb ed="#C" n="36"/>cibilis ex casu posito. quia faciendo quam tenetur 
+          <lb ed="#C" n="37"/>ad vincendum non potest illam vincere 
+          <lb ed="#C" n="38"/>in minori tempore quam in hora integra. ergo 
+          <lb ed="#C" n="39"/>agendo ex ea non peccat: cum agat ex 
+          ignoran<lb ed="#C" n="40" break="no"/>tia inuincibili.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e845">
+          ¶ Pro solutione. dico quod 
+          du<lb ed="#C" n="41" break="no"/>plex est ignorantia vincibilis / quandam est 
+          vincibi<lb ed="#C" n="42" break="no"/>lis pro futuro vel penti quam non est inducta ex propria 
+          <lb ed="#C" n="43"/>&amp; actuali culpa ipsius hois illam heaentis: vt cum 
+          <lb ed="#C" n="44"/>homo paruenit primo ad vsum rationis stat quod 
+          <lb ed="#C" n="45"/>habeat ignorantiam quam tunc praet vincere non 
+          <lb ed="#C" n="46"/>tae subito: que dicitur pure negationis. neque in 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ducta ex peccaio / cum non peccauerit vnquam: a 
+          <lb ed="#C" n="48"/>gendo in dimidiata parte hore ex tali igno 
+          <lb ed="#C" n="49"/>rantia nullomodo peccat / quia ignorantia incul 
+          <lb ed="#C" n="50"/>pabilis id est cui nulla est annexa culpa praecedens: 
+          <lb ed="#C" n="51"/>excusat a toto operationem praecise factam in illa 
+          di<lb ed="#C" n="52" break="no"/>midiata parte hore &amp; illa dicitur inuincibilis 
+          <lb ed="#C" n="53"/>quousque transierit tempus totum requisitum ad 
+          <lb ed="#C" n="54"/>uincendum illam. Alia est ignorantia quam vinci 
+          po<lb ed="#C" n="55" break="no"/>test in quam tamen homo incidit ex culpa 
+          sua<lb ed="#C" n="56" break="no"/>&amp; inducta est ex culpa propria illius: 
+          priori<lb ed="#C" n="57" break="no"/>casu retento videlicet quod requiratur totum 
+          ten<lb ed="#C" n="58" break="no"/>pus vnius hore ad vincendum: questio est 
+          an<lb ed="#C" n="59" break="no"/>talis in prima dimidiata parte agens secundum 
+          <lb ed="#C" n="60"/>illam peccet. &amp; est similis difficultas cum illa quam 
+          <lb ed="#C" n="61"/>queritur. Si aliquis ex culpa inciderit in igno 
+          <lb ed="#C" n="62"/>rantiam que est vincibilis protemprise quo incidit 
+          <lb ed="#C" n="63"/>in illam sed transacto aliquo tempore non poterit 
+          <lb ed="#C" n="64"/>amplius vincere: quia forte discessit qui illum 
+          <lb ed="#C" n="65"/>edocere poterat: an agens conformiter ad illam 
+          <lb ed="#C" n="66"/>excusetur a peccato. &amp; est etiam meo iuditio 
+          <lb ed="#C" n="67"/>eadem difficultas cum illa quam mouent 
+          docto<lb ed="#C" n="68" break="no"/>res de illo quo incurrit: ebrietatem ex culpa sua 
+          <lb ed="#C" n="69"/>&amp; ex ebrietate interficit &amp;c. Videtur mihi quantum 
+          <lb ed="#C" n="70"/>ad primum dubium quod non peccat sic agens 
+          <lb ed="#C" n="71"/>ex tali ignorantia sed quantum ad alias disfictates 
+          <lb ed="#C" n="72"/>videtur mihi quod sortes in tali casu non peccat 
+          <lb ed="#C" n="73"/>nouo peccato sed incurrit ignorantiam &amp; 
+          temn<lb ed="#C" n="74" break="no"/>pore illo poterat non in currere &amp; debebat 
+          <lb ed="#C" n="75"/>&amp; pro nunc non praest vincere: est probabilius 
+          di<lb ed="#C" n="76" break="no"/>cere quod non peccat nouo peccato: 
+          qmadmo<lb ed="#C" n="77" break="no"/>dum de ebrio qu totaliter caret vsu rationis: 
+          <lb ed="#C" n="78"/>est probabilior eorum opinio dicentium quod 
+          <lb ed="#C" n="79"/>nun quam homo peccat quin pro eodem tempore quo 
+          <lb ed="#C" n="80"/>peccat sit in eius potestate non peccare. 
+          Sifir<lb ed="#C" n="81" break="no"/>dicendum est in casu praedicto. quia vfilla ignorantia 
+          <lb ed="#C" n="82"/>pro illa dimidiata parte hore est culpabilis 
+          <lb ed="#C" n="83"/>noua culpa: vrnon. Si secundum: ergo actus qui 
+          <lb ed="#C" n="84"/>fit ex ea non est difformis dictamini quod 
+          <lb ed="#C" n="85"/>inest vel debet inesse. Nam regula est quod omnis i 
+          <lb ed="#C" n="86"/>actus malus pro tempore quo fit est 
+          diffor<lb ed="#C" n="87" break="no"/>mis dictamini recto quod inest vre debet in esse: 
+          vr<lb ed="#C" n="88" break="no"/>dictamini dubio. Vnde dicit Altissiodo 
+          <lb ed="#C" n="89"/>renm. quod quilibet qui peccat tenetur scire quod 
+          pec<lb ed="#C" n="90" break="no"/>cat vel dubitare. Si ergo pro tali tempore 
+          <lb ed="#C" n="91"/>non potest deponere illam ignorantiam / nec 
+          <lb ed="#C" n="92"/>tenetur dubicare an sit peccataum: talis operatio non 
+          <pb ed="#P" n="38"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est difformis dictamini recto: ergo non est 
+          <lb ed="#C" n="2"/>mala. ergo sicut ebrius incurrens ebrietatem 
+          <lb ed="#C" n="3"/>ex culpa sua apud probabiliorem opinionem non 
+          <lb ed="#C" n="4"/>peccat nouo peccato tempore ebrietatis / nec 
+          <lb ed="#C" n="5"/>peccata tempore ebrietatis commissa sunt 
+          noue<lb ed="#C" n="6" break="no"/>pene demeritoria: ita habens ignorantiam quam 
+          <lb ed="#C" n="7"/>poterat vincere quando illam incurrebat sed iam non 
+          <lb ed="#C" n="8"/>potest: tunc agendo ex illa non incurrit nouam 
+          cul<lb ed="#C" n="9" break="no"/>pam nec nouum demeritum. Sed vtrum ille acus 
+          <lb ed="#C" n="10"/>sit dicendus culpabilis culpa praeterita difficul 
+          <lb ed="#C" n="11"/>tas est ad nomem. Dicunt aliqui quod si emendaue 
+          <lb ed="#C" n="12"/>rit culpam non est culpabilis &amp;c.
+        </p>
+        <p xml:id="ja4mor-x02038-d1e993">
+          ¶ Alia 
+          diffi<lb ed="#C" n="13" break="no"/>cultas. an ignorantia inuincibilis impediat 
+          bo<lb ed="#C" n="14" break="no"/>nitatem actus quam fit per eam. videtur quod sic: quia igno 
+          <lb ed="#C" n="15"/>rantia inuincibilis impedit malitiam actus quo fit 
+          <lb ed="#C" n="16"/>conformiter ad illam: ergo etiam debet impedire 
+          <lb ed="#C" n="17"/>bonitatem in actu. consequnia patet / cum plus requratur 
+          <lb ed="#C" n="18"/>&amp; maior libertas saltem equalis ad bene 
+          agen<lb ed="#C" n="19" break="no"/>dum quam ad male agendum. ergo si inuicibilis im 
+          <lb ed="#C" n="20"/>pedit malitianin actu a fortiori impediet 
+          boni<lb ed="#C" n="21" break="no"/>tatem: &amp; per consequens actus conformiter elicitus 
+          illi<lb ed="#C" n="22" break="no"/>non erit moraliter bonus. exem plum est de illo 
+          <lb ed="#C" n="23"/>qu credit inuincibiliter bertam esse suam reddendo 
+          <lb ed="#C" n="24"/>petenti debitum / an bene agat moraliter. 
+          De<lb ed="#C" n="25" break="no"/>ista difficultate duo sunt modi dicendi. Vnus 
+          <lb ed="#C" n="26"/>est magistri Martini quaestione prima de 
+          ebrie<lb ed="#C" n="27" break="no"/>tate in solutione noni argumenti. quod nunquam 
+          ac<lb ed="#C" n="28" break="no"/>tus voluntatis conformis ignorantie quantumcum 
+          <lb ed="#C" n="29"/>que inuincibili est moraliter bonus: immo dicit 
+          <lb ed="#C" n="30"/>quod est moraliter malus quamuis non sit imputabilis 
+          <lb ed="#C" n="31"/>ad penam / ita quod ignorantia non excusat a 
+          mali<lb ed="#C" n="32" break="no"/>tia morali: sed solum ab imputabilitate. 
+          Ta<lb ed="#C" n="33" break="no"/>lis ignorans habet duo iudicia / vnum vniuer 
+          <lb ed="#C" n="34"/>sale scilicet istud / cognoscenda est a me mea / 
+          <lb ed="#C" n="35"/>&amp; istud iudicium est practicum &amp; verum / &amp; 
+          voii<lb ed="#C" n="36" break="no"/>tio illi conformis est bona &amp; meritoria. Alid 
+          <lb ed="#C" n="37"/>est particulare &amp; speculatiuum puta istud / 
+          <lb ed="#C" n="38"/>hec est mea &amp; tale falsum est / &amp; volitio illi 
+          con<lb ed="#C" n="39" break="no"/>formis non est bonascilicet ista: cognoscenda est 
+          a<lb ed="#C" n="40" break="no"/>me hec mulier. neque per illam mereor dicit 
+          Mar<lb ed="#C" n="41" break="no"/>tinus / &amp; tota apparentia sumitur / quia non 
+          <lb ed="#C" n="42"/>cadit supra debitam materiam quamuis materia sit 
+          <lb ed="#C" n="43"/>estimata debita / &amp; ad actum bonum praecipua 
+          cir<lb ed="#C" n="44" break="no"/>cunstantia est obiectum. nam dicit. S. Tho. quod 
+          due<lb ed="#C" n="45" break="no"/>circunstantie sunt praecipue. scilicet circunstantia 
+          fi<lb ed="#C" n="46" break="no"/>nis &amp; obiecti. &amp; ab eis regulariter sumitur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>omnis bonitas &amp; malitia. cum ergo talis actus 
+          <lb ed="#C" n="48"/>non cadat super obiectum debitum immo sit 
+          confor<lb ed="#C" n="49" break="no"/>mis dictamini erroneo videtur quod sit malus. 
+          <lb ed="#C" n="50"/>Oppositum tamen mihi videtur. &amp; quod sit bonus 
+          <lb ed="#C" n="51"/>moraliter / patet. illa volitio qua volo 
+          red<lb ed="#C" n="52" break="no"/>dere huic petenti debitum sequitur necessario 
+          ex<lb ed="#C" n="53" break="no"/>duabus causis in quibus nulla est malitia mora 
+          <lb ed="#C" n="54"/>lis: ergo in illo effectu nulla erit malitia 
+          mo<lb ed="#C" n="55" break="no"/>ralis. patet consequentia. quandocumque est aliquis 
+          <lb ed="#C" n="56"/>effectus hominis qu necessario necessitate 
+          na<lb ed="#C" n="57" break="no"/>turali sequitur ad priorem si in effectu 
+          priori<lb ed="#C" n="58" break="no"/>nulla sit malitia moralis / nec etiam erit in 
+          se<lb ed="#C" n="59" break="no"/>quenti / quia tunc per actus non malos aliquis 
+          ne<lb ed="#C" n="60" break="no"/>cessitaretur ad male agendum: quod nemo concede 
+          <lb ed="#C" n="61"/>ret. sed in volitione quam volo reddere debitum 
+          <lb ed="#C" n="62"/>vxori petenti nulla est malitia moralis: nec in 
+          <lb ed="#C" n="63"/>isto iudicio / ista est vxor petens / quamuis sit 
+          ma<lb ed="#C" n="64" break="no"/>litia intellectualis / quia est error. &amp; illa 
+          voli<lb ed="#C" n="65" break="no"/>tio quam volo reddere huic: necessario 
+          necessi<lb ed="#C" n="66" break="no"/>tate naturali sequitur ex illis duobus. igitur in 
+          <lb ed="#C" n="67"/>ea nulla erit malitia moralis / quod autem sit 
+          bo<lb ed="#C" n="68" break="no"/>na. patet tali ratione Durandi in secundo. Istud 
+          <lb ed="#C" n="69"/>iudicium est inuincibile huic petenti reddendum 
+          <lb ed="#C" n="70"/>est debitum / ergo saltem potest esse taliter inuin 
+          <lb ed="#C" n="71"/>cibile quod non praet auferri. Sit ita. tunc arguitur 
+          <lb ed="#C" n="72"/>sic. non praest auferri tale iudicium / ergo tenetur 
+          <lb ed="#C" n="73"/>sortes reddere debitum. consequentia patet. sortes tene 
+          <lb ed="#C" n="74"/>tur vitare quodlibet peccatum: sed non 
+          red<lb ed="#C" n="75" break="no"/>dere stante illo iudicio est peccatum: quia 
+          contra<lb ed="#C" n="76" break="no"/>uenit tali iudicio &amp; conscientie / igitur. vltra / 
+          sor<lb ed="#C" n="77" break="no"/>tes tenetur vitare illud peccatum quod est non 
+          <lb ed="#C" n="78"/>reddere &amp; non praest vitare nisi reddendo: quia 
+          <lb ed="#C" n="79"/>non praest vitari priuatio nisi ponendo hbntum / 
+          er<lb ed="#C" n="80" break="no"/>go tenetur reddere. Dices illud dictamem / reddem 
+          <lb ed="#C" n="81"/>dum est huic debitum / est falsum: quia est erroneum. alias 
+          <lb ed="#C" n="82"/>talis actus non fieret ex ignorantia / sed ex 
+          cer<lb ed="#C" n="83" break="no"/>ta scninma. Dico quod dictamemn cui conformatur est rectum 
+          <lb ed="#C" n="84"/>&amp; verum &amp; est istud: hec est a me cognoscenda. 
+        </p>
+        <p xml:id="ja4mor-x02038-d1e1154">
+          <lb ed="#C" n="85"/>¶ Contra. actus ille fit ex ignorantia. ergo 
+          <lb ed="#C" n="86"/>dictamen non est verum. Dico quod fit ex ignorantia 
+          <lb ed="#C" n="87"/>speculatina: &amp; non practica. &amp; concedo quod ille 
+          as<lb ed="#C" n="88" break="no"/>sensus specalatiuus est falsus scilicet iste: hec est 
+          vxor<lb ed="#C" n="89" break="no"/>mea: sed presupposito totali assensu illud 
+          iu<lb ed="#C" n="90" break="no"/>dicium pure practicum est verum: cum omne dicta 
+          <lb ed="#C" n="91"/>men pure practicum sequens ex ignorantia 
+          <lb ed="#C" n="92"/>pure inuincibili est verum / &amp; nullum dicta 
+          <pb ed="#P" n="39"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>men inuincibile pure practicum est erroneum 
+          <lb ed="#C" n="2"/>vt dicit Durandus. Et vt actus sit bonus 
+          suf<lb ed="#C" n="3" break="no"/>ficit quod sit conformis iudicio practico / 
+          siue<lb ed="#C" n="4" break="no"/>speculatiuum sit verum siue non. Alii vt 
+          <lb ed="#C" n="5"/>occham &amp; de Gersono in lectione de vita 
+          <lb ed="#C" n="6"/>spirituali dicunt aliter / quod talis actus est 
+          con<lb ed="#C" n="7" break="no"/>formis indicio vero scilicet isti reddendum 
+          <lb ed="#C" n="8"/>est debitum illi quam credo inuincibiliter 
+          <lb ed="#C" n="9"/>esse meam. &amp; occham dicit. quod sufficit 
+          con<lb ed="#C" n="10" break="no"/>formitas ad iudicium vniuersale: &amp; non 
+          re<lb ed="#C" n="11" break="no"/>quiritur ad particulare. sed Durandi opinio 
+          <lb ed="#C" n="12"/>est probabilior.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

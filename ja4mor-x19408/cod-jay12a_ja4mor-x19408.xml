@@ -1,0 +1,775 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 10</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 10</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="113"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x19408"><!-- moralia-t2q10 -->
+        <head xml:id="ja4mor-x19408-Hd1e101">Caput 10</head>
+        <head xml:id="ja4mor-x19408-Hd1e103" type="question-title">
+          De charitate an sit requisita ad 
+          merendum
+   </head>
+        <p xml:id="ja4mor-x19408-d1e106">
+          <lb ed="#C" n="33"/>¶ De charitate an sit requisita ad 
+          me<lb ed="#C" n="34" break="no"/>rendum. Cap. <sic>xiii</sic>. 
+        </p>
+        <p xml:id="ja4mor-x19408-d1e115">
+          <lb ed="#C" n="35"/>QVarta difficultas communis. Vtrum 
+          <lb ed="#C" n="36"/>charitas sit necessaria ad merendum. 
+          <lb ed="#C" n="37"/>Primo supponitur quid sit meritum 
+          <lb ed="#C" n="38"/>quo supposito videbitur 
+          respon<lb ed="#C" n="39" break="no"/>sio ad difficultatem. Vnde meritum 
+          secun<lb ed="#C" n="40" break="no"/>dum dio. in secundo. viii. dist. sic diffinitur 
+          <lb ed="#C" n="41"/>Est operatio charitatiue dilectionis in deum 
+          <lb ed="#C" n="42"/>mediate vel immediate in voluntate viato 
+          <lb ed="#C" n="43"/>ris predestinata non necessitata in 
+          compla<lb ed="#C" n="44" break="no"/>centia eius. &amp; secundum hanc diffinitionem 
+          <lb ed="#C" n="45"/>infert aliquas propositiones declaratiuas 
+          dif<lb ed="#C" n="46" break="no"/>finitionis. Prima. Nullus meretur quiescen¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>do / hoc est pure omittendo. &amp; propterea 
+          di<lb ed="#C" n="48" break="no"/>cit in diffinitione quod meritum est operatio. 
+          <lb ed="#C" n="49"/>Secund a. omne meritum est formalis 
+          dile<lb ed="#C" n="50" break="no"/>ctio dei vel virtualis. ideo dicit in deum 
+          me<lb ed="#C" n="51" break="no"/>diate vel immediate. hoc est antequam aliquis 
+          ac<lb ed="#C" n="52" break="no"/>tus voluntatis sit meritorius vel meritum 
+          de<lb ed="#C" n="53" break="no"/>necessitate requiritur quod actus ille sit dilectio 
+          <lb ed="#C" n="54"/>dei &amp; quod tendat immediate in deum / vel 
+          ex<lb ed="#C" n="55" break="no"/>dilectione dei / hoc est quod sit ex aliquo actu quod 
+          <lb ed="#C" n="56"/>tendat immediate in deum. Tertia / nullus 
+          ac<lb ed="#C" n="57" break="no"/>tus beati est meritum propterea ponitur in 
+          <lb ed="#C" n="58"/>diffinitione in voluntate viatoris. lSi actus 
+          <lb ed="#C" n="59"/>beati non esset meritorius nec actus 
+          dannati<lb ed="#C" n="60" break="no"/>esset demeritorius sequeretur eadem ratione 
+          <lb ed="#C" n="61"/>quod actus beati non esset moraliter bonus &amp; 
+          <lb ed="#C" n="62"/>ex consequenti actus dannati non esset mora 
+          <lb ed="#C" n="63"/>liter malus / &amp; sic odium dei in dannatis non 
+          <lb ed="#C" n="64"/>esset malum / quod communiter negatur / &amp; 
+          <lb ed="#C" n="65"/>videtur quod non sit bonitas &amp; malitia vniuo 
+          <lb ed="#C" n="66"/>ce nobiscum. Quarta. nullus actus pure na. 
+          <lb ed="#C" n="67"/>turalis voluntatis qui causatur ex 
+          simplici<lb ed="#C" n="68" break="no"/>apprehensione obiecti est meritum / ideo 
+          po<lb ed="#C" n="69" break="no"/>nitur in diffinitione non necessitata in 
+          com<lb ed="#C" n="70" break="no"/>placentia eiusscilicet obiecti. Quinta. nullus 
+          ac<lb ed="#C" n="71" break="no"/>tus formaliter presciti est meritum. propter 
+          <lb ed="#C" n="72"/>ea ponitur in diffinitione in voluntate viato. 
+          <lb ed="#C" n="73"/>ris predestinati. probatur ista propositio. 
+          <lb ed="#C" n="74"/>actus non dicitur meritum nisi illius quem 
+          <lb ed="#C" n="75"/>deus acceptat ad vitam eternam / sed deus nul 
+          <lb ed="#C" n="76"/>lum actum presciti acceptat ad vitam eternam 
+          <lb ed="#C" n="77"/>ergo. maior nota / &amp; minor probatur / quo 
+          <lb ed="#C" n="78"/>niam deum acceptare aliquem actum ad 
+          vi<lb ed="#C" n="79" break="no"/>tam eternam est deum velle pro tali actu 
+          da<lb ed="#C" n="80" break="no"/>re vitam eternam / sed pro nullo actu 
+          presciti<lb ed="#C" n="81" break="no"/>vult dare vitam eternam. ergo pro nullo 
+          ac<lb ed="#C" n="82" break="no"/>tu presciti dabit vitam eternam. nam bene 
+          <lb ed="#C" n="83"/>sequitur deus non vult dare huic vitam eternam. 
+          <lb ed="#C" n="84"/>ergo non dabit vitam eternam. Vnde infert quod actus 
+          <lb ed="#C" n="85"/>meritorius &amp; non meritorius sunt eiusdem 
+          speni<lb ed="#C" n="86" break="no"/>cuius oppositum videtur dixisse. xvii. distin. 
+          <lb ed="#C" n="87"/>primi. patet. capio prescitum &amp; predestina 
+          <lb ed="#C" n="88"/>tum. vterque diligat deum in gratia / ille 
+          due<lb ed="#C" n="89" break="no"/>dilectiones sunt eiusdem speciei 
+          specialissi<lb ed="#C" n="90" break="no"/>me. nam sunt ab eisdem principiis &amp; causis 
+          <lb ed="#C" n="91"/>eiusdem speciei. &amp; illa que est in prescito non 
+          <lb ed="#C" n="92"/>est meritum. nisi dicas quod intelligebat in illa 
+          <pb ed="#P" n="114"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>decimaseptima disti. de merito large &amp; non 
+          <lb ed="#C" n="2"/>stricte capto.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e254">
+          ¶ Quantum ad illam particulam 
+          <lb ed="#C" n="3"/>diffinitionis in qua dicitur in voluntate 
+          via<lb ed="#C" n="4" break="no"/>toris predestinata / non videtur hoc multum 
+          <lb ed="#C" n="5"/>probabile / sed totum stat ad nomen. 
+          nichil<lb ed="#C" n="6" break="no"/>ominus dicunt doctores quod prescitus agens 
+          <lb ed="#C" n="7"/>ex charitate meretur vitam eternam vt tractat 
+          <lb ed="#C" n="8"/>de alyaco. &amp; ad argumentum diony. hunc 
+          <lb ed="#C" n="9"/>actum deusnon acceptat / quia pro hoc 
+          actu<lb ed="#C" n="10" break="no"/>non vult dare vitam etern am / quia non 
+          da<lb ed="#C" n="11" break="no"/>bit. nam bene sequitur / vult dare: ergo dabit. 
+          <lb ed="#C" n="12"/>nego quod hunc actum presciti in gratia factum 
+          <lb ed="#C" n="13"/>non acceptet ad vitam eternam. &amp; ad proba 
+          <lb ed="#C" n="14"/>tionem / non vult dare pro hoc actu vitam 
+          <lb ed="#C" n="15"/>eternam. concedo. ergo non acceptat / nego 
+          <lb ed="#C" n="16"/>consequentiam / quia deum acceptare actum 
+          <lb ed="#C" n="17"/>ad vitam eternam non est deum habere velle 
+          <lb ed="#C" n="18"/>quo vult aliquando dare vitam eternam / 
+          <lb ed="#C" n="19"/>sed est iudicare hunc esse dignum vita eter 
+          <lb ed="#C" n="20"/>na secundum leges positas / ideo dupliciter 
+          <lb ed="#C" n="21"/>exponitur actum esse acceptum ad vitam eter 
+          <lb ed="#C" n="22"/>nam. Primo modo vt dictum est. Secundo 
+          <lb ed="#C" n="23"/>modo secundum presentem iustitiam deus 
+          <lb ed="#C" n="24"/>acceptat / hoc est habet velle conditionatum 
+          <lb ed="#C" n="25"/>quo vult pro hoc actu dare vitam eternam 
+          si<lb ed="#C" n="26" break="no"/>decedat in eo statu in quo nunc est / &amp; 
+          quo<lb ed="#C" n="27" break="no"/>libet istorum modorum exponendo deus 
+          <lb ed="#C" n="28"/>acceptat actum presciti. Sed meritum secun 
+          <lb ed="#C" n="29"/>dum communiter loquentes est actus bonus 
+          <lb ed="#C" n="30"/>libere elicitus ad vitam eternam a deo 
+          acce<lb ed="#C" n="31" break="no"/>ptatus / &amp; non facio hic difficultatem quam 
+          <lb ed="#C" n="32"/>Holcot facit in prima questi. Vtrum actus 
+          <lb ed="#C" n="33"/>pure naturales possint esse merita. de 
+          poten<lb ed="#C" n="34" break="no"/>tia absoluta dicitur quod sic / neque hic queritur 
+          <lb ed="#C" n="35"/>an omne meritum sit actus moraliter bonus / 
+          <lb ed="#C" n="36"/>notum est quod sic / quia bonitas meritoria 
+          prae<lb ed="#C" n="37" break="no"/>supponit moralem. meritum ergo est 
+          ope<lb ed="#C" n="38" break="no"/>ratio secundum presentem iustitiam propter 
+          <lb ed="#C" n="39"/>quam secundum leges positas deus vult 
+          da<lb ed="#C" n="40" break="no"/>re beatitudinem / hoc supposito cum queritur 
+          <lb ed="#C" n="41"/>vtrum charitas sit necessaria ad meritum: ite 
+          <lb ed="#C" n="42"/>rum hoc dupliciter intelligitur. vno modo 
+          <lb ed="#C" n="43"/>sic / vtrum charitas sit necessaria tamquam assistens 
+          <lb ed="#C" n="44"/>idist quod necessario requiratur assistentia ipsius 
+          <lb ed="#C" n="45"/>charitatis. alio modo quod sit necessaria tanquam 
+          a<lb ed="#C" n="46" break="no"/>gens / ita quod necessario requiratur ipsam par¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tialiter concurrere ad actum antequam sit 
+          meri<lb ed="#C" n="48" break="no"/>torius. In ista questione duo sunt certa. 
+          Pri<lb ed="#C" n="49" break="no"/>mum quod necessario necessitate legis posite 
+          re<lb ed="#C" n="50" break="no"/>quritur charitas ad merendum vel assistens vr 
+          coa<lb ed="#C" n="51" break="no"/>gens. patet ex auctoritate pauli / ad corim. xiii. 
+          <lb ed="#C" n="52"/>Secundo. certum est quod non sufficit coassisten 
+          <lb ed="#C" n="53"/>tia charitatis ad actum meritorium / quia 
+          co<lb ed="#C" n="54" break="no"/>assistit peccato veniali &amp; actibus 
+          indifferen<lb ed="#C" n="55" break="no"/>tibus secundum ponentes illos. Sed inter doct. 
+          <lb ed="#C" n="56"/>est dubia difficultas. Vtrum supposita 
+          bo<lb ed="#C" n="57" break="no"/>nitate actus sufficiat assistentia charitatis vt 
+          <lb ed="#C" n="58"/>actus sit meritorius / vel requiratur 
+          concur<lb ed="#C" n="59" break="no"/>sus actiuus charitatis ad illum actum 
+          produ<lb ed="#C" n="60" break="no"/>cendum / &amp; presupponitur difficultas an 
+          ha<lb ed="#C" n="61" break="no"/>bitus partialiter concurrat ad actus. dicit 
+          du<lb ed="#C" n="62" break="no"/>randus quod non requiritur concursus actiuus 
+          <lb ed="#C" n="63"/>charitatis / sed supposita bonitate actus 
+          suf<lb ed="#C" n="64" break="no"/>ficic assistentia illius cum illo actu. Alii dicunt 
+          <lb ed="#C" n="65"/>quod habitus infusus nunquam concurrit nisi 
+          me<lb ed="#C" n="66" break="no"/>diante acquisito / ideo dicerent quod charitas 
+          so<lb ed="#C" n="67" break="no"/>lum assistit / sed istis dimissis ponitur 
+          proposi<lb ed="#C" n="68" break="no"/>tio communis &amp; multum probabilis. 
+          An<lb ed="#C" n="69" break="no"/>tequam actus sit meritorius de lege requiritur &amp; 
+          <lb ed="#C" n="70"/>hoc sufficit concursus charitatis actiuus 
+          ac<lb ed="#C" n="71" break="no"/>tus id est quod charitas actiue concurrat partialiter 
+          <lb ed="#C" n="72"/>ad productionem illius actus. Ista 
+          proposi<lb ed="#C" n="73" break="no"/>tio non potest efficacibus argumentis 
+          pro<lb ed="#C" n="74" break="no"/>bari / quia non est nobis euidens quod charitas 
+          <lb ed="#C" n="75"/>sit / sed solum per fidem / &amp; supposito quod 
+          chari<lb ed="#C" n="76" break="no"/>tas sit non sunt auctoritates in sacris litteris 
+          <lb ed="#C" n="77"/>quod charitas concurrat / sed apparentie sunt / quia 
+          <lb ed="#C" n="78"/>ponitur in anima / ideo oportet vt eam 
+          faci<lb ed="#C" n="79" break="no"/>litet vel inclinet ad actus &amp; inclinare 
+          nichil<lb ed="#C" n="80" break="no"/>aliud est quam partialiter concurrere. ergo vide 
+          <lb ed="#C" n="81"/>tur quod ipsa charitas actiue concurrat ad illos 
+          <lb ed="#C" n="82"/>actus. Vnde aliquid animam vel potentiam 
+          <lb ed="#C" n="83"/>inclinare ad actus est remouere prohibens 
+          <lb ed="#C" n="84"/>vel partialiter cum potuntia actum 
+          produ<lb ed="#C" n="85" break="no"/>cere / &amp; non oportet quod charitas omne 
+          prohi<lb ed="#C" n="86" break="no"/>bens remoueat puta concupiscentiam 
+          natu<lb ed="#C" n="87" break="no"/>ralem vel malos habitus quamuis possit illos 
+          di<lb ed="#C" n="88" break="no"/>minuere. ponitur ergo charitas tamquam 
+          produ<lb ed="#C" n="89" break="no"/>ctiua noui actus / ita quod est necessaria tanquam 
+          can<lb ed="#C" n="90" break="no"/>partialis coagens. Circa istam positionem 
+          <lb ed="#C" n="91"/>sunt multe difficultates. Prima. videtur sequi 
+          <lb ed="#C" n="92"/>quod voluntas non posset remittere actum suum 
+          <pb ed="#P" n="115"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>meritorium vsque ad non gradum. Secundo 
+          <lb ed="#C" n="2"/>sequitur quod alicuius rei permanentis daretur 
+          <lb ed="#C" n="3"/>vltimum non esse completum. &amp; tertio quod 
+          <lb ed="#C" n="4"/>alicuius rei permanentis datur vltimum ese 
+          <lb ed="#C" n="5"/>completum. &amp; ista tria sunt correlaria que 
+          <lb ed="#C" n="6"/>videntur sequi ex ista positione.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e472">
+          ¶ Primump 
+          <lb ed="#C" n="7"/>batur &amp; pono quod sortes conetur elicere actum 
+          <lb ed="#C" n="8"/>meritorium vt duo / &amp; habeat charitatem in 
+          <lb ed="#C" n="9"/>tensam vt duo tunc intensior elicietur actus 
+          <lb ed="#C" n="10"/>a voluntate conante vt duo &amp; a charitate quam 
+          <lb ed="#C" n="11"/>si solum esset ille conatus sine concursu 
+          cha<lb ed="#C" n="12" break="no"/>ritatis. tunc capio illam partem quam 
+          pro<lb ed="#C" n="13" break="no"/>duceret solus ille conatus sine charitate &amp; 
+          <lb ed="#C" n="14"/>siti a. &amp; capio excessum illius actus qui est a 
+          <lb ed="#C" n="15"/>charitate excedens illam partem quam 
+          pro<lb ed="#C" n="16" break="no"/>duceret solus ille conatus &amp; sit. be. tunc 
+          argui<lb ed="#C" n="17" break="no"/>tur sic. si voluntas remittat suum conatum 
+          <lb ed="#C" n="18"/>ad subduplum / puta ad vnum / remittetur 
+          <lb ed="#C" n="19"/>a. ad subduplum &amp; remanebit. be. in sua inte 
+          <lb ed="#C" n="20"/>gritate / quia eius causa adhuc manet equalis 
+          <lb ed="#C" n="21"/>&amp; eadem. pariter si voluntas remitteret suun 
+          <lb ed="#C" n="22"/>conatum ad subtriplumi a. remittetur ad sub 
+          <lb ed="#C" n="23"/>triplum &amp;. b. remanebit equalis &amp; sic in 
+          infi<lb ed="#C" n="24" break="no"/>nitum procedendo semper. be. remanebit equae 
+          <lb ed="#C" n="25"/>lis. igitur nunquam voluntas poterit remittere 
+          <lb ed="#C" n="26"/>totum actum ad non gradum quin semper 
+          <lb ed="#C" n="27"/>maneat. be. latitudo in sua integritate. Secum 
+          <lb ed="#C" n="28"/>dum probatur &amp; pono quod sortes iam non 
+          <lb ed="#C" n="29"/>diligat platonem incipiat tamen diligere ita 
+          <lb ed="#C" n="30"/>quod immediate post hoc diliget incipiendo 
+          <lb ed="#C" n="31"/>dilectionem platonis a non gradu 
+          augmen<lb ed="#C" n="32" break="no"/>tando successiue illam &amp; suppono quod 
+          chari<lb ed="#C" n="33" break="no"/>tas vltra conatum sufficit producere vnum 
+          <lb ed="#C" n="34"/>gradum / tunc sic arguo. pars proueniens a 
+          <lb ed="#C" n="35"/>charitate nunc non est &amp; immediate post hoc 
+          <lb ed="#C" n="36"/>erit / quia charitas est agens naturale &amp; agit 
+          <lb ed="#C" n="37"/>secundum extremum sue potentie agens 
+          quan<lb ed="#C" n="38" break="no"/>tum potest &amp; quacito potest. ergo dabilis est 
+          <lb ed="#C" n="39"/>certus gradus qui nunc non est / quia 
+          volun<lb ed="#C" n="40" break="no"/>tas nihil agit nunc / &amp; ille totus gradus 
+          im<lb ed="#C" n="41" break="no"/>mediate post hoc erit / quia quancito conabitur 
+          <lb ed="#C" n="42"/>voluntas erit &amp; immediate post hoc erit 
+          co<lb ed="#C" n="43" break="no"/>natus voluntatis / quia immediate post hoc 
+          <lb ed="#C" n="44"/>aget. igitur immediate post hoc erit excessus 
+          <lb ed="#C" n="45"/>charitatis super actum voluntatis per vnum 
+          <lb ed="#C" n="46"/>gradum &amp; per consequens illius datur vlti¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>mum non esse / quia nunc non est &amp; 
+          imme<lb ed="#C" n="48" break="no"/>diate post hoc erit. Tertium probatur. &amp; 
+          po<lb ed="#C" n="49" break="no"/>no casum quod sortes nunc diligat deum in 
+          grna<lb ed="#C" n="50" break="no"/>&amp; meritorie &amp; incipiat nunc odire proximum 
+          <lb ed="#C" n="51"/>vel successiue incipiat elicere volitionem 
+          fu<lb ed="#C" n="52" break="no"/>randi / ita quod nunc non odit &amp; immediate post 
+          <lb ed="#C" n="53"/>hoc odiet illum / &amp; capio excessum dilecio 
+          <lb ed="#C" n="54"/>nis dei prouenientem a charitate &amp; sit i a. lste 
+          <lb ed="#C" n="55"/>totus gradus nunc est &amp; immediate post hoc 
+          <lb ed="#C" n="56"/>non erit. patet: quia immediate post hoc non 
+          <lb ed="#C" n="57"/>erit charitas: cum immediate post hoc erit in 
+          <lb ed="#C" n="58"/>peccato / &amp; voluntas immediate post hoc 
+          <lb ed="#C" n="59"/>non sufficeret conseruare id a. gradum. patet 
+          <lb ed="#C" n="60"/>quia pono quod dilectio dei citra illum gradum 
+          <lb ed="#C" n="61"/>est maxima quam voluntas potest habere / 
+          <lb ed="#C" n="62"/>ita quod maiorem non potest conseruare quo 
+          <lb ed="#C" n="63"/>posito sequitur quod. a. corrumpetur totaliter 
+          <lb ed="#C" n="64"/>immediate post hoc cum illius causa 
+          conser<lb ed="#C" n="65" break="no"/>uans non sit. igitur intentum.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e605">
+          ¶ Primum 
+          <lb ed="#C" n="66"/>argumentum supponit hanc difficultatem 
+          <lb ed="#C" n="67"/>Vtrum charitas tantum agat cum paruo 
+          co<lb ed="#C" n="68" break="no"/>natu sicut cum magno &amp; non magis. exem 
+          <lb ed="#C" n="69"/>plum vt sortes habens charitatem vt duo 
+          co<lb ed="#C" n="70" break="no"/>natur vt tria: &amp; plato pariter habens 
+          chari<lb ed="#C" n="71" break="no"/>tatem vt duo conatur vt quinque / an illa 
+          cha<lb ed="#C" n="72" break="no"/>ritas equaliter concurrat &amp; agat in sorte &amp; 
+          <lb ed="#C" n="73"/>in platone / hoc est dicere an charitas cum 
+          ma<lb ed="#C" n="74" break="no"/>iori conatu concurrens faciat equalem 
+          ex<lb ed="#C" n="75" break="no"/>cessum vel maiorem in actu quam faceret 
+          con<lb ed="#C" n="76" break="no"/>currendo cum conatu minori. Aliqui dicunt 
+          <lb ed="#C" n="77"/>quod non / sed quod equaliter facit cum maiori &amp; 
+          <lb ed="#C" n="78"/>cum minori conatu / cuius ratio / quia 
+          chari<lb ed="#C" n="79" break="no"/>tas est causa siue agens naturale &amp; ideo 
+          sem<lb ed="#C" n="80" break="no"/>per tantum agit cum vno sicut cum reliquo 
+          <lb ed="#C" n="81"/>hoc est cum paruo sicut cum magno 
+          cona<lb ed="#C" n="82" break="no"/>tu. vt notum est quod sortes trahens nauem 
+          <lb ed="#C" n="83"/>cum buobus &amp; postea cum quattuor 
+          semp<lb ed="#C" n="84" break="no"/>equalem velocitatem facit ex parte sui &amp; 
+          sem<lb ed="#C" n="85" break="no"/>per equaliter agit. Similiter candela iuncta 
+          <lb ed="#C" n="86"/>vni corpori luminoso &amp; postea maiori sem 
+          <lb ed="#C" n="87"/>per facit equalem excessum luminis. eodem 
+          <lb ed="#C" n="88"/>modo dicendum est de charitate vt ipsi 
+          di<lb ed="#C" n="89" break="no"/>cunt / &amp; tunc conceditur quod charitas cum. a. 
+          co<lb ed="#C" n="90" break="no"/>natu aliqualiter agit &amp; cum subduplo 
+          co<lb ed="#C" n="91" break="no"/>natu tantum agit &amp; cum subtriplo tantum 
+          <lb ed="#C" n="92"/>agit &amp; sic in infinitum: ita quod sic successiue vo¬ 
+          <pb ed="#P" n="116"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>luntas remittat conatum suum vsque ad non 
+          <lb ed="#C" n="2"/>gradum / tunc in instantiterm inatiuo 
+          illiu<lb ed="#C" n="3" break="no"/>remissionis verum est dicere / iste excessus 
+          sem<lb ed="#C" n="4" break="no"/>per immediate ante hoc instans fuit totus / 
+          <lb ed="#C" n="5"/>&amp; eius nihil nunc est &amp; sic datur primum non 
+          <lb ed="#C" n="6"/>esse totale &amp; completum rei permanentis / 
+          <lb ed="#C" n="7"/>quod oportet concedere secundum hanc 
+          opi<lb ed="#C" n="8" break="no"/>nionem / &amp; vt clarius hoc capiatur ponatur 
+          <lb ed="#C" n="9"/>tale exemplum / sit sortes qui conatur vt duo 
+          <lb ed="#C" n="10"/>&amp; habet charitatem vt octo / actus est 
+          inten<lb ed="#C" n="11" break="no"/>sior per aliquam latitudinem quam foret si non 
+          <lb ed="#C" n="12"/>esset charitas / puta per. a. latitudinem. tunc 
+          <lb ed="#C" n="13"/>remittat conatum ad subduplum &amp; conetur 
+          <lb ed="#C" n="14"/>vt vnum / &amp; tunc quando conatur solum vt 
+          <lb ed="#C" n="15"/>vnum actus remittitur &amp; remanet idem 
+          ex<lb ed="#C" n="16" break="no"/>cessus / &amp; si remittat iterum suum conatum 
+          <lb ed="#C" n="17"/>ad medium gradum remanebit iterum idem 
+          <lb ed="#C" n="18"/>excessus / &amp; ita consequenter remittat conatum 
+          <lb ed="#C" n="19"/>vsque ad non gradum / tunc in 
+          instantitermi<lb ed="#C" n="20" break="no"/>nante remissionem iam verum est dicere: 
+          <lb ed="#C" n="21"/>iste excessus semper ante hoc fuit totus &amp; 
+          <lb ed="#C" n="22"/>nunc iste nihil est / ideo desinit esse per 
+          pri<lb ed="#C" n="23" break="no"/>mum instans non esse copletum / &amp; hoc est 
+          <lb ed="#C" n="24"/>concedendum secundum ha nc opinionem. &amp; ratio est / 
+          <lb ed="#C" n="25"/>nam quacito desiit esse causa partialiter 
+          concur<lb ed="#C" n="26" break="no"/>rens &amp; requisita necessario tam cito 
+          corrun<lb ed="#C" n="27" break="no"/>pitur ille excessus seu effectus in illo 
+          instan<lb ed="#C" n="28" break="no"/>ti / nam non est imaginandum quod vna pars 
+          <lb ed="#C" n="29"/>precise producatur a voluntate &amp; a 
+          conatu<lb ed="#C" n="30" break="no"/>voluntatis. &amp; alia pars precise a charitate sed 
+          <lb ed="#C" n="31"/>a quolibet istorum producitur totus actus 
+          <lb ed="#C" n="32"/>sed non a quolibet totaliter / sed totus a quo 
+          <lb ed="#C" n="33"/>libet / &amp; ideo voluntas necessario requiritur 
+          <lb ed="#C" n="34"/>ad conseruationem illius / qua non posita 
+          <lb ed="#C" n="35"/>sequitur corruptio illius in illo instanti &amp; 
+          <lb ed="#C" n="36"/>ideo quia semper ante illud instans fuit 
+          suf<lb ed="#C" n="37" break="no"/>ficiens causa conseruatiua illius gradus scilicet 
+          <lb ed="#C" n="38"/>charitas &amp; quicunque conatus ideo semper in 
+          <lb ed="#C" n="39"/>mediate ante illud instans fuit. habent 
+          secun<lb ed="#C" n="40" break="no"/>do concedere consequenter secundum 
+          cor<lb ed="#C" n="41" break="no"/>relarium scilicet quod rei permanentis datur vltimum 
+          <lb ed="#C" n="42"/>non esse completum vt probat argumentum 
+          <lb ed="#C" n="43"/>vnde sicut in desitione quando remittebat 
+          <lb ed="#C" n="44"/>conatum in instanti terminante non erat &amp; 
+          <lb ed="#C" n="45"/>immediate ante erat / ita contra ille totus 
+          ex<lb ed="#C" n="46" break="no"/>cessus nunc non est &amp; immediate post hoc 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>erit. ideo totus excessus incipit ver vltimum 
+          <lb ed="#C" n="48"/>non esse completum. Quantum ad tertium 
+          cor<lb ed="#C" n="49" break="no"/>relarium dicitur quod est concedendum apud 
+          <lb ed="#C" n="50"/>quancunque opinionem etiam apud 
+          opinio<lb ed="#C" n="51" break="no"/>nem recitandam. &amp; hoc non est 
+          inconueni<lb ed="#C" n="52" break="no"/>ens quando causa necessario requisita ad 
+          con<lb ed="#C" n="53" break="no"/>seruationem supernaturaliter corrumpitur 
+          <lb ed="#C" n="54"/>subito tunc pariter illius cause effectus 
+          cor<lb ed="#C" n="55" break="no"/>rumpitur subito &amp; vltimum esse non 
+          incon<lb ed="#C" n="56" break="no"/>uenit. vt sortes qui iam conatur vt duo cum 
+          <lb ed="#C" n="57"/>charitate vt octo est intensior per id a. 
+          latitu<lb ed="#C" n="58" break="no"/>dinem ratione charitatis si eliciat successiue 
+          <lb ed="#C" n="59"/>volitionem furandi &amp; incipiat peccare tunc 
+          <lb ed="#C" n="60"/>a. excessus nunc est &amp; nunquam post hoc aliquid 
+          <lb ed="#C" n="61"/>eius erit / quia post hoc erit solus conatus d 
+          <lb ed="#C" n="62"/>non sufficit conseruare actum in tali 
+          excessu<lb ed="#C" n="63" break="no"/>ideo supernaturaliter quando desinit 
+          cau<lb ed="#C" n="64" break="no"/>sa conseruare per vltimum non esse cessat 
+          ta<lb ed="#C" n="65" break="no"/>lis effectus puta per cessationem dei non 
+          con<lb ed="#C" n="66" break="no"/>seruantis.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e816">
+          ¶ Alius est modus dicendi com¬¬ 
+          <lb ed="#C" n="67"/>munior quod charitas agit fortius cum 
+          maio<lb ed="#C" n="68" break="no"/>ri conatu quam cum minori / ita quod si sortes cum 
+          <lb ed="#C" n="69"/>charitate vt quatuor &amp; cum conatu vt duo 
+          <lb ed="#C" n="70"/>elicit actum vt sex cum eadem charitate &amp; 
+          co<lb ed="#C" n="71" break="no"/>natu vt quattuor elicit actum vt duodecim 
+          <lb ed="#C" n="72"/>ita quod volitio sortis est intensior ratione 
+          gra<lb ed="#C" n="73" break="no"/>tie quando sortes conatur vt quattuor quam sit 
+          <lb ed="#C" n="74"/>intensa ratione gratie quando sortes conatur 
+          <lb ed="#C" n="75"/>vt duo ita quod charitas fortius agit. Vltra 
+          di<lb ed="#C" n="76" break="no"/>cit quod si remittatur conatus voluntatis 
+          suc<lb ed="#C" n="77" break="no"/>cessiue vsque ad non gradum ita concursus 
+          cha<lb ed="#C" n="78" break="no"/>ritatis remittitur vsque ad non gradum 
+          suc<lb ed="#C" n="79" break="no"/>cessiue conformiter ad remissionem conatus 
+          <lb ed="#C" n="80"/>voluntatis. Similiter si voluntas conetur 
+          a<lb ed="#C" n="81" break="no"/>non gradu successiue ita charitas incipit 
+          con<lb ed="#C" n="82" break="no"/>currere a non gradu successiue / sicscilicet quod sicut 
+          <lb ed="#C" n="83"/>conatus successiue intenditur &amp; voluntas 
+          <lb ed="#C" n="84"/>successiue fortius agit ita charitas successiue 
+          <lb ed="#C" n="85"/>fortius &amp; fortius aget. ideo sicut augetur 
+          co<lb ed="#C" n="86" break="no"/>natus voluntatis a non gradu pariter auge 
+          <lb ed="#C" n="87"/>tur concursus charitatis a non gradu 
+          actiuita<lb ed="#C" n="88" break="no"/>tis. &amp; sic non admitteret ista positio quod 
+          inci<lb ed="#C" n="89" break="no"/>piat esse per vltimum non esse. ideo 
+          chari<lb ed="#C" n="90" break="no"/>fas magis concurrit cum maiori conatu &amp; si 
+          re<lb ed="#C" n="91" break="no"/>mittatur conatus vsque ad non gradum ita 
+          re<lb ed="#C" n="92" break="no"/>mittitur concursus charitatis vsque ad non gra¬ 
+          <pb ed="#P" n="117"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dum / &amp; hanc opinionem tenet Diony. &amp; 
+          con<lb ed="#C" n="2" break="no"/>muniter fere omnes doct. &amp; Monachus in 
+          <lb ed="#C" n="3"/>secundo pariter hanc tenet.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e886">
+          ¶ Sed contra hanc 
+          <lb ed="#C" n="4"/>opinionem arguitur. charitas non est 
+          infi<lb ed="#C" n="5" break="no"/>nite actiuitatis / vt charitas vt duo non est in 
+          <lb ed="#C" n="6"/>finite actiuitatis. ergo dabilis est certus 
+          gra<lb ed="#C" n="7" break="no"/>dus concursus quo concurrere potest ad 
+          pro<lb ed="#C" n="8" break="no"/>ducendum actum &amp; non potest maiori 
+          con<lb ed="#C" n="9" break="no"/>eursu / licet possit concurrere ad maiorem 
+          ac<lb ed="#C" n="10" break="no"/>tum: sed non maiori concursu / tunc sic arguitur 
+          <lb ed="#C" n="11"/>ipsa charitas est solum finite actiuiratis 
+          grtia<lb ed="#C" n="12" break="no"/>exempli vt duo. ergo datur certus gradus 
+          <lb ed="#C" n="13"/>concursus quo concurrit &amp; non magis 
+          con<lb ed="#C" n="14" break="no"/>currit &amp; sit a. tunc sic. potest. a. concursus 
+          con<lb ed="#C" n="15" break="no"/>currere cum conatu vt. iiii. &amp; cum conatu vt 
+          <lb ed="#C" n="16"/>vi. non magis concurrit. patet / quia non 
+          po<lb ed="#C" n="17" break="no"/>test magis concurrere. ergo quamuis adiungatur 
+          <lb ed="#C" n="18"/>causa fortior non tamen magis concurrit 
+          cha<lb ed="#C" n="19" break="no"/>ritas ex parte sua. &amp; sic non magis cum 
+          ma<lb ed="#C" n="20" break="no"/>iori quam cum minori. igitur pariter cum minori 
+          <lb ed="#C" n="21"/>conatu vt. iiii. non minus concurrit quam 
+          con<lb ed="#C" n="22" break="no"/>cursu signato / &amp; sic semper equaliter 
+          concur<lb ed="#C" n="23" break="no"/>rit cum omnibus.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e932">
+          ¶ Respondetur concedem 
+          <lb ed="#C" n="24"/>do assumptum / &amp; admitto casum / &amp; nego 
+          <lb ed="#C" n="25"/>duas vltimas consequentias: &amp; dico quod quam 
+          <lb ed="#C" n="26"/>do dixi quod cum maiori conatu magis 
+          concur<lb ed="#C" n="27" break="no"/>rit hoc est intelligendum quando non 
+          con<lb ed="#C" n="28" break="no"/>currit secundum extremum sue potentie. Nam 
+          <lb ed="#C" n="29"/>quando charitas concurrit secunndum 
+          ex<lb ed="#C" n="30" break="no"/>tremum sue potencie cum maiori conatu non 
+          <lb ed="#C" n="31"/>magis concurret: sed semper cum minori 
+          co<lb ed="#C" n="32" break="no"/>natu minus concurret / &amp; sic consequenter. 
+          <lb ed="#C" n="33"/>vnde pro materia argumenti dicitur quod 
+          cha<lb ed="#C" n="34" break="no"/>ritas in se est solum finite actiuitatis. ergo 
+          da<lb ed="#C" n="35" break="no"/>tur certus gradus concursus quo 
+          concurre<lb ed="#C" n="36" break="no"/>re potest / &amp; non maiori. &amp; hoc est 
+          conceden<lb ed="#C" n="37" break="no"/>dum / alias esset in se infinite actiuitatis.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e965">
+          ¶ 
+          Con<lb ed="#C" n="38" break="no"/>tra solutionem argumenti replicatur / 
+          cha<lb ed="#C" n="39" break="no"/>ritas est agens naturale: igitur semper agit 
+          <lb ed="#C" n="40"/>secundum extremum sue potentie. ergo cum 
+          <lb ed="#C" n="41"/>omni conatu quamn tuncunque paruo concurret 
+          sen<lb ed="#C" n="42" break="no"/>per secundum extremum sue potentie / &amp; sic 
+          <lb ed="#C" n="43"/>oportet redire in primam opinionem. 
+          Respoe<lb ed="#C" n="44" break="no"/>dent isti quod verum est quod est agens pure 
+          natu<lb ed="#C" n="45" break="no"/>rale (naturale inquam vt distinguitur contra 
+          li<lb ed="#C" n="46" break="no"/>berum / sed agit secundum motionem agen¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tis liberi puta dei quia est instrumentum 
+          spiri<lb ed="#C" n="48" break="no"/>tus sancti / &amp; ideo secundum motionem 
+          spoi<lb ed="#C" n="49" break="no"/>ritus sancti magis vl minus agit. &amp; non 
+          opor<lb ed="#C" n="50" break="no"/>tet quod semper agat secundum extremum 
+          sue<lb ed="#C" n="51" break="no"/>potentie. sed magis vrminus secundum qualitatem 
+          <lb ed="#C" n="52"/>vl quaritatem conatus ita quod cum minori non tanmn 
+          <lb ed="#C" n="53"/>agit sicut cum maiori. TVidetur mihi quod 
+          omne<lb ed="#C" n="54" break="no"/>inconueniens illatum contra primam o 
+          pi<lb ed="#C" n="55" break="no"/>nionem etiam potest induci de habitu acqui 
+          <lb ed="#C" n="56"/>sito puta de caritate acquisita &amp; fide &amp; 
+          speore<lb ed="#C" n="57" break="no"/>&amp; propterea prima opinio est satis 
+          proba<lb ed="#C" n="58" break="no"/>bilis. &amp; similiter ista opinio est deffensabilis 
+          <lb ed="#C" n="59"/>satis. Sed querendum est cum quo 
+          conatu<lb ed="#C" n="60" break="no"/>agit charitas vt quattuor ad extremum 
+          po<lb ed="#C" n="61" break="no"/>tentie. si cum conatu voluntatis vt 
+          quattu<lb ed="#C" n="62" break="no"/>or. tunc volo quod motione spiritussancti am 
+          <lb ed="#C" n="63"/>plius conetur voluntas quam vt quattuor qua 
+          <lb ed="#C" n="64"/>re non plus quam ad extremum potentie agit. 
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1029">
+          <lb ed="#C" n="65"/>¶ Alia difficultas secundum hanc positionem 
+          <lb ed="#C" n="66"/>notum est quod actus est meritorius a charitate 
+          <lb ed="#C" n="67"/>&amp; voluntate. vtrum attendatur intentio 
+          me<lb ed="#C" n="68" break="no"/>ritorum penes proportionem conatus ad 
+          <lb ed="#C" n="69"/>conatum / vel penes comparationem 
+          chari<lb ed="#C" n="70" break="no"/>tatis ad charitatem. vel tertio penes aggre 
+          <lb ed="#C" n="71"/>gatum conatus charitatis vnius ad aggre 
+          <lb ed="#C" n="72"/>gatum conatus &amp; charitatis alterius. ideo 
+          <lb ed="#C" n="73"/>possumus hic facere tres comparationes etiam 
+          <lb ed="#C" n="74"/>eiusdem speciei / primo comparando 
+          cona<lb ed="#C" n="75" break="no"/>tum vnius ad conatum alterius: &amp; charitatem 
+          vni<lb ed="#C" n="76" break="no"/>us ad charitatem alterius / &amp; aggregatum vnius 
+          <lb ed="#C" n="77"/>ad aggregatum alterius. quaerit igitur penes quod 
+          <lb ed="#C" n="78"/>istorum trium sit attendenda proportio merito 
+          <lb ed="#C" n="79"/>rum.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1064">
+          ¶ Pro solutione primo videndum est 
+          <lb ed="#C" n="80"/>quid sit conatus / primo non est actus volum 
+          <lb ed="#C" n="81"/>tatis. &amp; hoc probat dio. cum nos dicamue 
+          <lb ed="#C" n="82"/>quod actus est a conatu / &amp; actus non est ab 
+          ac<lb ed="#C" n="83" break="no"/>tu igitur conatus est quid prius natura quam 
+          ac<lb ed="#C" n="84" break="no"/>tus / &amp; sic non est actus.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1077">
+          ¶ Nec est habitus. 
+          <lb ed="#C" n="85"/>patet / primus actus voluntatis est a 
+          conatu<lb ed="#C" n="86" break="no"/>voluntatis / &amp; voluntas potest agere sine 
+          ha<lb ed="#C" n="87" break="no"/>bitu igitur. Dicit igitur dio. quod conatus volum 
+          <lb ed="#C" n="88"/>tatis nihil aliud est quam voluntas libere 
+          appli<lb ed="#C" n="89" break="no"/>cans tantum vel tantum de sua actiuirate ad 
+          <lb ed="#C" n="90"/>actum producendum / &amp; potest ipsa 
+          volun<lb ed="#C" n="91" break="no"/>tas applicare totam vim suam. ideo tunc 
+          di<lb ed="#C" n="92" break="no"/>cituragere secundum extremum sui posse. 
+          <pb ed="#P" n="118"/>
+          <cb ed="#P" n="a"/>
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1101">
+          <lb ed="#C" n="1"/>¶ Si militer potest minus &amp; minus 
+          applica<lb ed="#C" n="2" break="no"/>re / &amp; sic conatus voluntatis supponit 
+          pro<lb ed="#C" n="3" break="no"/>volunt ate connotando liberum exercitium 
+          <lb ed="#C" n="4"/>sui posse siue sue potentie. lstis suppositis 
+          <lb ed="#C" n="5"/>queritur penes quid attenditur proportio 
+          <lb ed="#C" n="6"/>meriti in illis qui inequaliter conantur ad 
+          di<lb ed="#C" n="7" break="no"/>ligendum deum vel proximum &amp;c.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1119">
+          ¶ 
+          Re<lb ed="#C" n="8" break="no"/>spondet Dio. ponens talem propositionem 
+          <lb ed="#C" n="9"/>quam habet maxima.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1126">
+          ¶ Quandocunque sunt 
+          <lb ed="#C" n="10"/>duo qui equaliter faciunt quod in se est / equae 
+          <lb ed="#C" n="11"/>liter merentur. patet si equaliter faciunt quod in 
+          <lb ed="#C" n="12"/>se est / equaliter est attribuendum de praemio 
+          <lb ed="#C" n="13"/>vni sicut alteri / nam equaliter facere quod in 
+          <lb ed="#C" n="14"/>se est / est equaliter conari &amp; si equaliter 
+          co<lb ed="#C" n="15" break="no"/>nantur equaliter merentur. igitur equalitas 
+          <lb ed="#C" n="16"/>vel in equalitas meritorum est attendenda 
+          <lb ed="#C" n="17"/>penes equalitatem conatuum. Et 
+          econtra<lb ed="#C" n="18" break="no"/>rio sequitur / isti inequaliter conantur: igitur 
+          <lb ed="#C" n="19"/>inequaliter faciunt quod in se est. &amp; ediuer 
+          <lb ed="#C" n="20"/>so inequaliter faciunt quod in se est / igitur 
+          <lb ed="#C" n="21"/>inequaliter conantur. &amp; vltra igitur 
+          inequaeli<lb ed="#C" n="22" break="no"/>ter merentur / &amp; sic equalitas vel inequalitas 
+          <lb ed="#C" n="23"/>meritorum est attendenda penes conatus 
+          ma<lb ed="#C" n="24" break="no"/>ioritatem vire minoritatem precise. &amp; hoc 
+          te<lb ed="#C" n="25" break="no"/>net dio. scilicet quod tantum penes proportio 
+          <lb ed="#C" n="26"/>nem conatuum attenditur proportio 
+          meri<lb ed="#C" n="27" break="no"/>torum ceteris aliis paribus scilicet quod sit eadem 
+          ma<lb ed="#C" n="28" break="no"/>teria &amp; idem obiectum / quoniam dilectio 
+          <lb ed="#C" n="29"/>dei ex minori conatu est magis meritoria quam 
+          <lb ed="#C" n="30"/>dilectio proximi ex summo conatu. 
+          Breui<lb ed="#C" n="31" break="no"/>ter recapitulando hanc materiam dicitur quod 
+          <lb ed="#C" n="32"/>totus actus productus partialiter a 
+          charita<lb ed="#C" n="33" break="no"/>te &amp; a conatu est intensior quam foret si non esset 
+          <lb ed="#C" n="34"/>nisi a conatu. nihilominus totus actus est 
+          a<lb ed="#C" n="35" break="no"/>conatu &amp; totus a gratia / totus a quolibet sed 
+          <lb ed="#C" n="36"/>partialiter id est cum adiutorio alterius / quemad 
+          <lb ed="#C" n="37"/>modum est de duobus trahentibus nauem 
+          <lb ed="#C" n="38"/>vel portantibus aliquod pondus quilibet 
+          <lb ed="#C" n="39"/>illorum portat totum pondus: send non 
+          to<lb ed="#C" n="40" break="no"/>taliter / sicut etiam est in effectu cause 
+          secun<lb ed="#C" n="41" break="no"/>de. nam illa producit totum effectum &amp; etiam 
+          <lb ed="#C" n="42"/>causa prima. sed non totaliter / quelibet ista 
+          <lb ed="#C" n="43"/>rum producit partialiter partialitate cause. 
+          <lb ed="#C" n="44"/>Recitata est etiam tandem opinio quod penes 
+          <lb ed="#C" n="45"/>proportionem conatuum supposita gratia est 
+          <lb ed="#C" n="46"/>attendenda proportio meritorum / &amp; hoc 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ceteris aliis paribus puta de eodem obiecto 
+          <lb ed="#C" n="48"/>&amp;c. &amp; fundam entum precipuum illius 
+          opi<lb ed="#C" n="49" break="no"/>nionis est. quia quicunque equaeliter facit quod in 
+          se<lb ed="#C" n="50" break="no"/>est cum altero licet non tantum faciat sicut 
+          <lb ed="#C" n="51"/>alter id est non tantam operationem: si tamem equae 
+          <lb ed="#C" n="52"/>liter faciat quod in se est &amp; non producit tan 
+          <lb ed="#C" n="53"/>tum quia forte habet impedimentum / 
+          nihilomi<lb ed="#C" n="54" break="no"/>nus est equaliter laudandus / sicut alter quo 
+          fa<lb ed="#C" n="55" break="no"/>cit quod in se est quamuis maiorem operationem 
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1231">
+          <lb ed="#C" n="56"/>¶ Consequenter queritur circa hanc opinio 
+          <lb ed="#C" n="57"/>nem. Vtrum ista consequentia sit bona iste 
+          <lb ed="#C" n="58"/>magis conatur quam ille in ordine ad istam 
+          ope<lb ed="#C" n="59" break="no"/>rationem. eago magis meretur supposito 
+          <lb ed="#C" n="60"/>quod vterque sit in gratia tunc. Et apparet quod non 
+          <lb ed="#C" n="61"/>&amp; capio duos quorum vnus sit precise 
+          acti<lb ed="#C" n="62" break="no"/>uitatis libere vt. iiii. summns gradus 
+          possi<lb ed="#C" n="63" break="no"/>bilis quem potest producere est vt.d iiiim. &amp; 
+          po<lb ed="#C" n="64" break="no"/>test infratotam latitudinem vt. iiii. &amp; alius 
+          <lb ed="#C" n="65"/>sit in duplo maioris actiuitatis puta vt. viii. 
+          <lb ed="#C" n="66"/>&amp; quod primus conetur secundum extremum 
+          <lb ed="#C" n="67"/>sue potentie / &amp; secundus solum vt quinque tunc 
+          <lb ed="#C" n="68"/>secundus magis conatur quam primus &amp; tamen 
+          <lb ed="#C" n="69"/>non plus meretur. patet / primus facit magis 
+          <lb ed="#C" n="70"/>quod in se est quia totaliter facit quod in 
+          se<lb ed="#C" n="71" break="no"/>est &amp; non secundus / sed solum partialiter 
+          fa<lb ed="#C" n="72" break="no"/>cit quod in se est. ergo primus venit plus 
+          lau<lb ed="#C" n="73" break="no"/>dandus quam secundus.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1273">
+          ¶ Dicit Diony. quod 
+          pri<lb ed="#C" n="74" break="no"/>mus plus meretur quam secundus licet non 
+          tan<lb ed="#C" n="75" break="no"/>tum conetur / quia plus facit quod in se est quam 
+          <lb ed="#C" n="76"/>secundus: quia facit quicquid potest &amp; non 
+          <lb ed="#C" n="77"/>alter cun secundus non agat secundum 
+          ex<lb ed="#C" n="78" break="no"/>tremum sue potentie / modo ille magis 
+          me<lb ed="#C" n="79" break="no"/>retur qui facit plus quod in se est quam non ita 
+          <lb ed="#C" n="80"/>faciens (vnde ista consequentia non valet. 
+          <lb ed="#C" n="81"/>iste plus conatur quam alter. ergo plus meretur 
+          <lb ed="#C" n="82"/>patet in proposito) veruntam en hoc non 
+          vi<lb ed="#C" n="83" break="no"/>detur mihi satis conuenienter dictum. nam 
+          <lb ed="#C" n="84"/>secundum hoc fundamentum / omnes ange 
+          <lb ed="#C" n="85"/>li equaliter meruissent. quod tamen videtur 
+          <lb ed="#C" n="86"/>falsum. probatur tamen sequela / quia 
+          veri<lb ed="#C" n="87" break="no"/>simile est quod omnes illi qui conuersi sunt in 
+          <lb ed="#C" n="88"/>deum conuersi sunt omnes in deum secundum 
+          <lb ed="#C" n="89"/>extremum sue potentie. &amp; si sic igitur ons 
+          <lb ed="#C" n="90"/>equaliter fecerunt quod in se est / &amp; per 
+          con<lb ed="#C" n="91" break="no"/>sequens equaliter meruerunt quod tam 
+          en<lb ed="#C" n="92" break="no"/>ab omnibus do negatur dicentibus quod perfe¬ 
+          <pb ed="#P" n="119"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>qiores &amp; superiores angeli&amp; qui praeclariora 
+          <lb ed="#C" n="2"/>habuerunt naturalia magis meruerunt &amp; 
+          be<lb ed="#C" n="3" break="no"/>atiores sunt. Et propterea ista opinione 
+          omis<lb ed="#C" n="4" break="no"/>sa aliter dico quod ista consequentia non valet / 
+          <lb ed="#C" n="5"/>iste conatur secundum extremum sue potem 
+          <lb ed="#C" n="6"/>tie &amp; ille non. ideo plus facit quod in se est 
+          <lb ed="#C" n="7"/>ad istum sensum id est plus ponit de sua actiui 
+          <lb ed="#C" n="8"/>tate quam alius. vnde ponere de suo est conari: 
+          <lb ed="#C" n="9"/>&amp; magis ponere de suo magis est conari: ita 
+          <lb ed="#C" n="10"/>quod equaliter facere quod in se es / est equaliter 
+          <lb ed="#C" n="11"/>concurrere &amp; equaliter agere. Exemplum 
+          po<lb ed="#C" n="12" break="no"/>test capi de artificibus / quorum vnus agit 
+          <lb ed="#C" n="13"/>quantum potest / &amp; alter non tantum quantum 
+          po<lb ed="#C" n="14" break="no"/>test / &amp; tamen secundus magis lucratur / quia 
+          <lb ed="#C" n="15"/>habet plus artis / &amp; opera sua est maior vt est 
+          <lb ed="#C" n="16"/>architector respectu operarii cui praest. ita in 
+          <lb ed="#C" n="17"/>pro posito dicendum est / sortes qui potest 
+          <lb ed="#C" n="18"/>agere vt. viii. agens tamen vt. vi. plus 
+          po<lb ed="#C" n="19" break="no"/>nit de sua actiuitate quam alius qui agit precise 
+          <lb ed="#C" n="20"/>vt. iiii. &amp; tota actiuitas sortis est maior quam 
+          to<lb ed="#C" n="21" break="no"/>ta actiuitas alterius agentis precise vt. iiii. ideo 
+          <lb ed="#C" n="22"/>sortes plus meretur.
+        </p>
+        <p xml:id="ja4mor-x19408-d1e1369">
+          ¶ Alia est opinio / quod 
+          so<lb ed="#C" n="23" break="no"/>lum penes gratiam &amp; nullo modo penes 
+          co<lb ed="#C" n="24" break="no"/>natum nec penes actus est attendenda 
+          pro<lb ed="#C" n="25" break="no"/>portio meritorum. &amp; ista est opinio multo 
+          <lb ed="#C" n="26"/>rum antiquorum quam nullus nunc tenet. 
+          <lb ed="#C" n="27"/>Tertia est opinio quod penes aggregatum 
+          ex<lb ed="#C" n="28" break="no"/>vtroquoescilicet ex conatu &amp; gratia / ad aggregatum 
+          <lb ed="#C" n="29"/>ex conatu &amp; charitate alterius attendenda est 
+          <lb ed="#C" n="30"/>proportio meritorum. Ex qua sequuntur 
+          <lb ed="#C" n="31"/>correlarie ista tria esse concedenda / primum 
+          <lb ed="#C" n="32"/>videlicet quod equaeliter aliquis conando cum alio 
+          <lb ed="#C" n="33"/>magis meretur. vt sint sortes &amp; plato / 
+          sor<lb ed="#C" n="34" break="no"/>tes eliciat dilectionem dei vt. iiii. &amp; plato tanumen 
+          <lb ed="#C" n="35"/>conetur precise quantum sortes / &amp; eliciat dilectio 
+          <lb ed="#C" n="36"/>nem vt. vi. plus meretur quam sortes quia actus 
+          <lb ed="#C" n="37"/>eius est intentior. igitur primum illatum 
+          ve<lb ed="#C" n="38" break="no"/>rum. Secundum quod sequitur est vbi 
+          mi<lb ed="#C" n="39" break="no"/>nus conatur aliquis aliquando magis meretr 
+          <lb ed="#C" n="40"/>aliquando equaecem. Patet / bene sequitur plato plus meretur 
+          <lb ed="#C" n="41"/>quam sortes quando equaliter conatur. ergo per aliquam 
+          lati<lb ed="#C" n="42" break="no"/>tudinem meriti magis meretur diuisibiliter. sed 
+          <lb ed="#C" n="43"/>possibile est quod remittendo suum conatum remittat 
+          <lb ed="#C" n="44"/>ita parum quod remittetur pero dimidium illius excessus 
+          <lb ed="#C" n="45"/>&amp; praet remittere de conatu precise: vt collat 
+          so<lb ed="#C" n="46" break="no"/>lum illum gradum meriti quo excedit meri¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tum sortis quo facto minus conatur / &amp; sic 
+          <lb ed="#C" n="48"/>patet illatum secundum. Tertium quod 
+          se<lb ed="#C" n="49" break="no"/>quitur est. vbi minus conatur aliquando equae 
+          <lb ed="#C" n="50"/>liter meretur. Et ad argumentum prime 
+          opi<lb ed="#C" n="51" break="no"/>nionis quod producatur maior actus hoc 
+          prue<lb ed="#C" n="52" break="no"/>nit ex gratia siue concursu charitatis &amp; ille 
+          <lb ed="#C" n="53"/>est naturalis. igitur non est in potestate 
+          sor<lb ed="#C" n="54" break="no"/>tis &amp; per consequens ratione illius non 
+          de<lb ed="#C" n="55" break="no"/>bet laudari nec vituperari. ergo equaeliter 
+          me<lb ed="#C" n="56" break="no"/>rentur. Distinguo quod non sit in potestate 
+          sor<lb ed="#C" n="57" break="no"/>tis vel antecedenter &amp; sic nego. vel 
+          consequen<lb ed="#C" n="58" break="no"/>ter &amp; formaliter &amp; sic concedo. &amp; hoc 
+          ex<lb ed="#C" n="59" break="no"/>plicatur sic / quia operationes siue actus ex quid 
+          <lb ed="#C" n="60"/>bus acquisiuit sortes gratiam erant in 
+          pote<lb ed="#C" n="61" break="no"/>state sortis quam erant anentia ad charitatem. &amp; sic anes 
+          <lb ed="#C" n="62"/>ad charitatem erat in eius petate. Ideo concursus 
+          <lb ed="#C" n="63"/>gratie nunc est in eius potestate quiascilicet libe 
+          <lb ed="#C" n="64"/>re eam acquisiuit / ideo concursus illius ad 
+          <lb ed="#C" n="65"/>actum liberum imputatur ei ad premium. 
+          <lb ed="#C" n="66"/>Sed ex hoc correlarie sequitur quod adminus 
+          <lb ed="#C" n="67"/>concursus gratie baptismalis non auget 
+          me<lb ed="#C" n="68" break="no"/>ritum. patet / quia operatio per quam 
+          par<lb ed="#C" n="69" break="no"/>uulus acquirit gratiam non est in potestate 
+          <lb ed="#C" n="70"/>illius. &amp; sic penes maioritatem vel 
+          minori<lb ed="#C" n="71" break="no"/>tatem gratie saltem que sit acquisita vi 
+          sacra<lb ed="#C" n="72" break="no"/>mentorum que suscipiuntur ante vsum 
+          ra<lb ed="#C" n="73" break="no"/>tionis / vt baptismus &amp; confirmatio non 
+          au<lb ed="#C" n="74" break="no"/>gmentabitur meritum. Propterea oportet 
+          <lb ed="#C" n="75"/>aliter explicare illud verbum antecedenter. 
+          <lb ed="#C" n="76"/>pro quo supponendum est quod licet gratia&amp; 
+          <lb ed="#C" n="77"/>voluntas ad eundem effectum siue actum 
+          si<lb ed="#C" n="78" break="no"/>mul concurrant tamen voluntas prius 
+          na<lb ed="#C" n="79" break="no"/>tura concurrit quam charitas / quia voluntas 
+          po<lb ed="#C" n="80" break="no"/>test concurrere sine gratia &amp; agere ea non 
+          con<lb ed="#C" n="81" break="no"/>currente / sed non ediuerso. ideo concursus 
+          <lb ed="#C" n="82"/>charitatis est in potestate voluntatis 
+          antece<lb ed="#C" n="83" break="no"/>denter / hoc est aliquid est in potestate volum 
+          <lb ed="#C" n="84"/>tatis scilicet concursus voluntatis quod est anues 
+          <lb ed="#C" n="85"/>&amp; presuppositum ad concursum charitatis. 
+          <lb ed="#C" n="86"/>nam ad meritorium actum eliciendum 
+          pre<lb ed="#C" n="87" break="no"/>supponitur voluntatem concurrere quod 
+          <lb ed="#C" n="88"/>est prius prioritate nature ad charitatem 
+          con<lb ed="#C" n="89" break="no"/>currere simul cum voluntate quod est vnum 
+          <lb ed="#C" n="90"/>consequens quod est antecedenter in 
+          pote<lb ed="#C" n="91" break="no"/>state voluntatis. quod voluntas concurrat vel 
+          <lb ed="#C" n="92"/>non / est in potestate voluntatis. ideo est anes 
+          <pb ed="#P" n="120"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>&amp; est pure liberum / &amp; sic actus procedens tam 
+          a<lb ed="#C" n="2" break="no"/>concursu voluntatis quam a charitate est magis 
+          <lb ed="#C" n="3"/>laudabilis / quia concursus charitatis 
+          impu<lb ed="#C" n="4" break="no"/>tatur partialiter voluntati ad laudem licet in 
+          <lb ed="#C" n="5"/>seipso non sit in potestate voluntatis. sed 
+          <lb ed="#C" n="6"/>sufficit quod illud antecedens natura non tem 
+          <lb ed="#C" n="7"/>pore sit in pura libera potestate voluntatis 
+          <lb ed="#C" n="8"/>hinc est quod actus procedens ex habitu est 
+          ma<lb ed="#C" n="9" break="no"/>gis meritorius vel demeritorius quam si a 
+          solo<lb ed="#C" n="10" break="no"/>conatu voluntatis produceretur / quamuis 
+          ipsi<lb ed="#C" n="11" break="no"/>habitus pure naturaliter concurrant tamen 
+          <lb ed="#C" n="12"/>eorum concursus est in potestate voluntatis 
+          <lb ed="#C" n="13"/>antecedenter pro quanto in eius potestate est 
+          con<lb ed="#C" n="14" break="no"/>cursus voluntatis qui est prior natura 
+          con<lb ed="#C" n="15" break="no"/>cursu illorum habituum / &amp; sic est in eius 
+          po<lb ed="#C" n="16" break="no"/>testate quod habitus concurrat vel non 
+          concur<lb ed="#C" n="17" break="no"/>rat pro quanto in eius potestate est agere siue 
+          <lb ed="#C" n="18"/>ponere actum ad quem natus est ille habitus 
+          <lb ed="#C" n="19"/>concurrere vel non ponere. Similiter est in 
+          <lb ed="#C" n="20"/>eius potestate pro quanto in eius potestate fuit 
+          <lb ed="#C" n="21"/>ponere causam illius habitus vel non 
+          pone<lb ed="#C" n="22" break="no"/>re. TEx dictis sequeretur quod actus mere 
+          natu<lb ed="#C" n="23" break="no"/>raliter sequens ad alium esset meritorius 
+          no<lb ed="#C" n="24" break="no"/>ui premii / patet consequentia / quia talis 
+          ac<lb ed="#C" n="25" break="no"/>tus est antecedenter liber. &amp; hoc est argumen 
+          <lb ed="#C" n="26"/>tum fortius contra opinionem sed potest 
+          di<lb ed="#C" n="27" break="no"/>ci quod actus ille antecedenter liber non habet 
+          <lb ed="#C" n="28"/>libertatem intrinsecam sicut voluntas: sed 
+          <lb ed="#C" n="29"/>semper manet replica. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

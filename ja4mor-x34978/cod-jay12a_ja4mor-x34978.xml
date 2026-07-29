@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 27</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 27</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="184"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x34978"><!-- moralia-t3c27 -->
+        <head xml:id="ja4mor-x34978-Hd1e101">Caput 27</head>
+        <head xml:id="ja4mor-x34978-Hd1e103" type="question-title">De peccato ex ignorantia, passione, et 
+          certa malitia</head>
+        <p xml:id="ja4mor-x34978-d1e106">
+          <lb ed="#C" n="31"/>¶ De peccato ex ignorantia: passione: &amp; 
+          cer<lb ed="#C" n="32" break="no"/>ta malitia.  Capitulum. &amp; XXVII.
+        </p>
+        <p xml:id="ja4mor-x34978-d1e113">
+          <lb ed="#C" n="33"/>POnitur alia diuisio peccatorum. 
+          <lb ed="#C" n="34"/>Nam aliquod fit ex ignorantia: 
+          <lb ed="#C" n="35"/>aliud ex passione: aliud ex 
+          certa<lb ed="#C" n="36" break="no"/>malitia. Dicitur esse ex ignorantia 
+          <lb ed="#C" n="37"/>quando perpetratur posita ignorantia 
+          ali<lb ed="#C" n="38" break="no"/>cuius circunstantie cuiusquidem ignorantie 
+          <lb ed="#C" n="39"/>si haberetur scientia vel noticia opposita 
+          il<lb ed="#C" n="40" break="no"/>lud peccatum non perpetraretur / vt sortes 
+          <lb ed="#C" n="41"/>occidit patrem quem credit in imicum / habet 
+          <lb ed="#C" n="42"/>ignorantiam alicuius circunstantie / puta quod iste 
+          <lb ed="#C" n="43"/>sit pater: &amp; si haberet scientiam oppositam 
+          <lb ed="#C" n="44"/>tali ignorantie nullo modo perpetraret 
+          il<lb ed="#C" n="45" break="no"/>lud homicidium. Peccatum vero ex passione 
+          <lb ed="#C" n="46"/>est illud quod perpetratur propter incitati¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uum vel inclinationem alicuius passionis 
+          <lb ed="#C" n="48"/>preuie &amp; insurgentis quodalias id est seclusa il. 
+          <lb ed="#C" n="49"/>la passione non perpetraretur. passio aliquam 
+          <lb ed="#C" n="50"/>do totaliter diminuit culpa &amp; pena / vnde 
+          <lb ed="#C" n="51"/>quando totaliter aufert vsum rationis ve in 
+          <lb ed="#C" n="52"/>furiosis &amp; maniacis. 
+        </p>
+        <p xml:id="ja4mor-x34978-d1e161"><!-- additio -->
+          Arguitur sic tantum 
+          <lb ed="#C" n="53"/>impellit habitus ad prosequendum quancum 
+          <lb ed="#C" n="54"/>passio &amp; eque naturaliter: ergo si propter 
+          pas<lb ed="#C" n="55" break="no"/>sionem excusatur malitia peccati etiam 
+          pro<lb ed="#C" n="56" break="no"/>pter habitum debet excusari: &amp; tamen acus 
+          <lb ed="#C" n="57"/>ex habitu est peccatum ex malitia: ergo 
+          pec<lb ed="#C" n="58" break="no"/>catum ex malitia non est grauius peccato 
+          ex<lb ed="#C" n="59" break="no"/>passione. Forte dices discrimen esse quia 
+          ha<lb ed="#C" n="60" break="no"/>bitus acquiritur ex sua culpa secus est de 
+          pas<lb ed="#C" n="61" break="no"/>sione. Contra / stat passionem acquiri ex cul 
+          <lb ed="#C" n="62"/>pa: ergo solutio nulla. TAliud est peccatum 
+          <lb ed="#C" n="63"/>ex malitia / &amp; circa hoc queritur pro nunc / an 
+          <lb ed="#C" n="64"/>sit aliquod peccatum vel possit esse ex certa 
+          <lb ed="#C" n="65"/>malitia ad istum sensum quod peccans feratur in 
+          <lb ed="#C" n="66"/>actum vel malam operationem sub ratione 
+          <lb ed="#C" n="67"/>malitie &amp; sub ratione peccatiita quod vult hoc 
+          fa<lb ed="#C" n="68" break="no"/>cere quia malum / &amp; vult hoc facere quia 
+          pec<lb ed="#C" n="69" break="no"/>catum. Climeton &amp; multi alii dicunt quod 
+          ali<lb ed="#C" n="70" break="no"/>quis potest peccare ex certa malitia ad istum 
+          <lb ed="#C" n="71"/>sensum quod potest ferri in obiectum &amp; velit 
+          il<lb ed="#C" n="72" break="no"/>lud facere subista ratione quia peccatum. &amp; 
+          <lb ed="#C" n="73"/>nituntur hoc suadere multis rationibus / 
+          pre<lb ed="#C" n="74" break="no"/>cipua tamen est ista quod istud sit peccatum quamuis non 
+          <lb ed="#C" n="75"/>possit a me appsohendi sub ratioe boni honesti / 
+          <lb ed="#C" n="76"/>sed praet appshendi sub ratioe bosi vtilis &amp; delecta 
+          <lb ed="#C" n="77"/>bilis. exemplum: possum appsehendere quod si 
+          peccaue<lb ed="#C" n="78" break="no"/>ro ratioe peccati ego consequar quod est mihi vtile &amp; 
+          de<lb ed="#C" n="79" break="no"/>lectabile / ergo tunc potero taliter ferri in illud 
+          <lb ed="#C" n="80"/>obiectum sub ratione peccati / puta volo 
+          fa<lb ed="#C" n="81" break="no"/>cere quia peccatum est / notum est quod feror 
+          in<lb ed="#C" n="82" break="no"/>potionem amaram sub ratione amari / quia 
+          <lb ed="#C" n="83"/>talis amaritudo apprehenditur sub ratione 
+          <lb ed="#C" n="84"/>boni vtilis / quia propter sanitatem: ita quod 
+          <lb ed="#C" n="85"/>non solum volo potionem sed potionem 
+          <lb ed="#C" n="86"/>amaram: ergo similiter si formale 
+          peccati<lb ed="#C" n="87" break="no"/>apprehendam sub ratione vtilitatis / puta 
+          <lb ed="#C" n="88"/>quod est medium adaliquod vtile / poterit tunc 
+          <lb ed="#C" n="89"/>voluntas ferri in illud obiectum sub ratio 
+          <lb ed="#C" n="90"/>ne mali. ideo potest quis peccare ex certa 
+          <lb ed="#C" n="91"/>malitia ad istum sensum quod vult peccare / 
+          <lb ed="#C" n="92"/>quia peccatum est. Occham non faceret 
+          <pb ed="#P" n="185"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>difficultatem vt patet ex fine secundi eius / 
+          con<lb ed="#C" n="2" break="no"/>cedit quod voluntas potest ferri in obiectum 
+          <lb ed="#C" n="3"/>omnino appisohensum sub ratione mali. Et cum 
+          <lb ed="#C" n="4"/>arguitur quod bonum est obiectum voluntatis vt 
+          <lb ed="#C" n="5"/>comniter dicitur / dicit quod bonum capitur 
+          trans<lb ed="#C" n="6" break="no"/>cendenter. Nihilominus isti doctores 
+          con<lb ed="#C" n="7" break="no"/>cedentes quod voluntas non potest ferri in aliquod 
+          <lb ed="#C" n="8"/>obiectum nisi sub ratione boni dicunt quod 
+          po<lb ed="#C" n="9" break="no"/>test ferri in pecatm sub ratione peccati: quia 
+          pec<lb ed="#C" n="10" break="no"/>catum inquantum peccatum potest apprehendi sub 
+          <lb ed="#C" n="11"/>ratione vtilis. ideo potest quis ferri in 
+          pec<lb ed="#C" n="12" break="no"/>catum sub ratione peccati volendo illud: quia est 
+          <lb ed="#C" n="13"/>peccatum / &amp; iste est vnus modus peccandi 
+          ex<lb ed="#C" n="14" break="no"/>certa malitia. Consequenter dicunt comuniter 
+          do<lb ed="#C" n="15" break="no"/>ctores quod est vnus alius modus peccandi 
+          ex<lb ed="#C" n="16" break="no"/>certa malitia quando peccatur non ex ignorantia 
+          <lb ed="#C" n="17"/>nec ex impulsu alicuius passionis: immo 
+          pre<lb ed="#C" n="18" break="no"/>uenitur passio in peccando: sed solum ex 
+          qua<lb ed="#C" n="19" break="no"/>dam inclinatione aut naturali aut per 
+          consuetu<lb ed="#C" n="20" break="no"/>dinem acquisita. vt sit sortes habituatus ad 
+          <lb ed="#C" n="21"/>furtum: non habet passionem ad hoc neque 
+          igno<lb ed="#C" n="22" break="no"/>rantiam quod hec res sit aliena nichilominus 
+          ex<lb ed="#C" n="23" break="no"/>habitu capit illam rem. dicit sanctus Tho. quod 
+          <lb ed="#C" n="24"/>hoc peccatum proprie est ex certa malitia / sed 
+          <lb ed="#C" n="25"/>peccatum est ex maiori malitia: quando fertur in 
+          <lb ed="#C" n="26"/>peccatum sub ratione peccati / &amp; isto moo 
+          pec<lb ed="#C" n="27" break="no"/>cauerunt angeli: quia non habebant passio 
+          <lb ed="#C" n="28"/>nes impellentes ad peccandum neque ignorantiam. 
+          <lb ed="#C" n="29"/>Circa primum membrum peccati ex malitia 
+          cer<lb ed="#C" n="30" break="no"/>ta / est difficultas tenendo quod sit possibile an 
+          <lb ed="#C" n="31"/>si aliquis vellet peccare venialiter ex certa 
+          ma<lb ed="#C" n="32" break="no"/>litia an esset mortale / vt volens mentiri 
+          io<lb ed="#C" n="33" break="no"/>cose quia peccatum est. &amp; apparet quod sic per 
+          au<lb ed="#C" n="34" break="no"/>cto. Aug. non est aliquod veniale quin 
+          efficia<lb ed="#C" n="35" break="no"/>tur mortale si placeat. &amp; doc. precipue hoc 
+          <lb ed="#C" n="36"/>exponunt si placeat sub ratione peccati (nam 
+          <lb ed="#C" n="37"/>si placeret veniale ratione recreationis / vel alio 
+          <lb ed="#C" n="38"/>modo non esset mortale oppositum tamen 
+          ar<lb ed="#C" n="39" break="no"/>guitur sic. mentiri iocose habet solum 
+          mali<lb ed="#C" n="40" break="no"/>tiam venialem: ergo si quis habeat 
+          complacen<lb ed="#C" n="41" break="no"/>tiam in illa malitia cum illa volitio non 
+          ha<lb ed="#C" n="42" break="no"/>beat malitiam nisi ex obiecto illud obiectum 
+          <lb ed="#C" n="43"/>in tali mendacio quod est formale superquid fertur 
+          <lb ed="#C" n="44"/>talis volitio est solum venialis: ergo videtur 
+          <lb ed="#C" n="45"/>quod talis volitio sit solum peccatum veniale. 
+          <lb ed="#C" n="46"/>Ctum ad hoc dico quod vtrumque potest proba¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>biliter teneri. VndeGerson exponit auctorita 
+          <lb ed="#C" n="48"/>t em Augu. dupliciter. nullum est veniale 
+          sup<lb ed="#C" n="49" break="no"/>ple ex parte operis operantis quin si placeat 
+          <lb ed="#C" n="50"/>efficiatur mortale. Secundo sic. nullum est 
+          ve<lb ed="#C" n="51" break="no"/>niale quin si placeat supple sub ratione 
+          pecca<lb ed="#C" n="52" break="no"/>ti efficiatur mortale. &amp; tenet Roditon quod 
+          si<lb ed="#C" n="53" break="no"/>quis feratur in peccatum sub ratione peccati quod 
+          <lb ed="#C" n="54"/>est mortale / &amp; quicunque fertur in quodcunque 
+          ob<lb ed="#C" n="55" break="no"/>iectum sub illa ratione / quia tram sgressiuum 
+          le<lb ed="#C" n="56" break="no"/>gis dei / aut quia dei offensiuum(quididem est) 
+          <lb ed="#C" n="57"/>omnis talis volitio est mortalis. &amp; sic omme 
+          pecca<lb ed="#C" n="58" break="no"/>tum ex certa malitia secundum primam 
+          acceptio<lb ed="#C" n="59" break="no"/>nem esset mortale. Ad argumentum prius 
+          <lb ed="#C" n="60"/>factum volitio est precise mala ex obiecto 
+          <lb ed="#C" n="61"/>sed obiectum superquod fertur habet solum 
+          <lb ed="#C" n="62"/>malitiam venialem / vt velle mentiri iocose: quia 
+          <lb ed="#C" n="63"/>venialiter offensiuum dei: ergo talis volitio 
+          <lb ed="#C" n="64"/>est solum mala venialiter. Dico quod ex 
+          obie<lb ed="#C" n="65" break="no"/>cto formali habet malitiam mortalem. &amp; licet 
+          <lb ed="#C" n="66"/>illi obiecto formali insit solum malitia venia 
+          <lb ed="#C" n="67"/>lis: tamen quicumque fertur secundum illam rationem 
+          pec<lb ed="#C" n="68" break="no"/>cat mortaliter / non quod ratio formalis sit in 
+          se<lb ed="#C" n="69" break="no"/>mortalis / sed quia sub pena peccati 
+          morta<lb ed="#C" n="70" break="no"/>lis est disproportionata actui venialis. vt 
+          si<lb ed="#C" n="71" break="no"/>sorti sit prohibitum ambulare sub pena 
+          pec<lb ed="#C" n="72" break="no"/>cati mortalis: tale obiectum continet 
+          mali<lb ed="#C" n="73" break="no"/>tiam mortalem solum ratione 
+          prohibitio<lb ed="#C" n="74" break="no"/>nis. Similiter dico / quicunque fertur in 
+          obie<lb ed="#C" n="75" break="no"/>ctum sub ratione offensiui dei siue venialis 
+          si<lb ed="#C" n="76" break="no"/>ue mortalis / peccat mortaliter etiam ex 
+          ob<lb ed="#C" n="77" break="no"/>iedo. alii dicunt etiam probabiliter quod solum peccat 
+          <lb ed="#C" n="78"/>venialiter sicut posset velle temporaiciter carere 
+          beati<lb ed="#C" n="79" break="no"/>tudse solum peccat veniacier / posset 
+          similiter<lb ed="#C" n="80" break="no"/>velle quod est demeritorium talis pene solum 
+          ve<lb ed="#C" n="81" break="no"/>nialiter. sed primus modus dicendi apparet 
+          <lb ed="#C" n="82"/>mihi probabilior / scilicet quod quicumque fertur in 
+          ob<lb ed="#C" n="83" break="no"/>iectum sub tali ratione quia dei offensiuum / peccat 
+          <lb ed="#C" n="84"/>mortaliter. &amp; sic patet quid sit peccare ex 
+          ma<lb ed="#C" n="85" break="no"/>litia / ex ignorantia / vel passione. &amp; quo mon 
+          <lb ed="#C" n="86"/>dupliciter peccatur ex malitia: id est ex 
+          habi<lb ed="#C" n="87" break="no"/>tu sine impulsu passionis aut ignorantia agen 
+          <lb ed="#C" n="88"/>dorum. nam habitus vocatur malitia: &amp; isto 
+          <lb ed="#C" n="89"/>modo peccare ex malitia contingit 
+          frequen<lb ed="#C" n="90" break="no"/>ter / &amp; est peccatum in spinuen sanctum de quo 
+          <lb ed="#C" n="91"/>in sequenti capitulo.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

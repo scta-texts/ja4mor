@@ -1,0 +1,519 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 24</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 24</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="174"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x32823"><!-- moralia-t3c24 -->
+        <head xml:id="ja4mor-x32823-Hd1e101">Caput 24</head>
+        <head xml:id="ja4mor-x32823-Hd1e103" type="question-title">De primis motibus</head>
+        <p xml:id="ja4mor-x32823-d1e106">
+          <lb ed="#C" n="34"/>¶ De primis motibus. Cap. XXIIII.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e111">
+          <lb ed="#C" n="35"/>NVnc agendum est de peccato ve 
+          <lb ed="#C" n="36"/>bniali ex parte operis operantis: &amp; 
+          <lb ed="#C" n="37"/>primo de primis motibus: quid 
+          <lb ed="#C" n="38"/>sit motus / &amp; in quo sit subiectiue 
+          <lb ed="#C" n="39"/>&amp; vtrum omnis motus primus ad obiectum 
+          <lb ed="#C" n="40"/>illicitum &amp; prhibitum sit peccatum veniale. 
+          <lb ed="#C" n="41"/>Dicitur quod motus nihil aliud est quam quedam 
+          <lb ed="#C" n="42"/>qualitas partis sensitiue consequens 
+          appre<lb ed="#C" n="43" break="no"/>hensionem simplicem subiecti ipsum 
+          sup<lb ed="#C" n="44" break="no"/>positum inclinans ad prosequutionem 
+          il<lb ed="#C" n="45" break="no"/>lius obiecti vel fugam. Vnde experientia 
+          do<lb ed="#C" n="46" break="no"/>cet quod apprehensis obiectis sub ratione con¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uenientis causatur in nobis quedam quali 
+          <lb ed="#C" n="48"/>tas que nos mouet ad prosequutionem 
+          illo<lb ed="#C" n="49" break="no"/>rum obiectorum. Similiter apprehensis 
+          ob<lb ed="#C" n="50" break="no"/>iectis sub ratione disconuenientis causatur in 
+          <lb ed="#C" n="51"/>nobis quedam qualitas in parte sensitiua 
+          in<lb ed="#C" n="52" break="no"/>clinans nos ad fugam illius obiecti vt notum 
+          <lb ed="#C" n="53"/>est. Et voco motus primos qui non sunt 
+          de<lb ed="#C" n="54" break="no"/>liberati precedentes omnum deliberationem. 
+        </p>
+        <p xml:id="ja4mor-x32823-d1e159">
+          <lb ed="#C" n="55"/>¶ Difficultas est vtrum sint reperibiles 
+          invo<lb ed="#C" n="56" break="no"/>luntate quenadmodum in sensualitate. &amp; 
+          di<lb ed="#C" n="57" break="no"/>citur quod sic. Patet: quia experimur nos moueri 
+          <lb ed="#C" n="58"/>istis motibus apprehenso obiecto solum 
+          ap<lb ed="#C" n="59" break="no"/>prehensione intellectiua etiam vbi nulla prae 
+          <lb ed="#C" n="60"/>cessit sensatio: vt in absentia obiecti quis 
+          po<lb ed="#C" n="61" break="no"/>test illud <sic>aprehendere</sic> &amp; hoc 
+          apprehensio<lb ed="#C" n="62" break="no"/>ne intellectiua qua stante statim mouetur ad 
+          <lb ed="#C" n="63"/>prosecutionem vel fugam illius obiecti: &amp; 
+          <lb ed="#C" n="64"/>non nisi motu voluntatis. igitur. Secundo 
+          <lb ed="#C" n="65"/>experimur nos moueri istis motibus in 
+          ob<lb ed="#C" n="66" break="no"/>iecta non sensibilia vt in beatitudinem quam non 
+          <lb ed="#C" n="67"/>est circa sensibilia / illis apprehensis statim 
+          in<lb ed="#C" n="68" break="no"/>surgit appetitus illorum &amp; non nisi in volunta 
+          <lb ed="#C" n="69"/>te.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e197">
+          ¶ Queritur igitur postquam pro certo 
+          habe<lb ed="#C" n="70" break="no"/>tur &amp; omnes concedunt primos motus 
+          reperi<lb ed="#C" n="71" break="no"/>ri in voluntate: vtrum voluntas respectu illo 
+          <lb ed="#C" n="72"/>rum motuum se habeat pure passiue / vel se 
+          <lb ed="#C" n="73"/>habeat aliquo modo actiue. Re spondet 
+          ro<lb ed="#C" n="74" break="no"/>setus quod se habet pure passiue: &amp; nullo 
+          mo<lb ed="#C" n="75" break="no"/>do actiue respectu primorum motuum: 
+          seu<lb ed="#C" n="76" break="no"/>respectu motuum precedentium omnem 
+          deli<lb ed="#C" n="77" break="no"/>berationem quod idem est. &amp; facit tres 
+          ratio<lb ed="#C" n="78" break="no"/>nes. Prima: omne agens liberum quandocunque agit 
+          <lb ed="#C" n="79"/>agit libere. sed voluntas si libere ageret illos 
+          <lb ed="#C" n="80"/>motus peccaret mortalr: sed non peccat 
+          mor<lb ed="#C" n="81" break="no"/>taliter &amp; est agens liberum. igitur nullo 
+          mo<lb ed="#C" n="82" break="no"/>do agit. Secunda. voluntas in ordine ad istos 
+          <lb ed="#C" n="83"/>motus non plus se habet actiue quam sensus ad 
+          <lb ed="#C" n="84"/>sensationes: sed sensus respectu sensat ionum 
+          <lb ed="#C" n="85"/>se habet pure passiue. igitur. Tertia ratio est 
+          <lb ed="#C" n="86"/>quia nullum passum agit illum effectum a 
+          <lb ed="#C" n="87"/>quo ipsum patitur / &amp; si agat agit vt causa 
+          li<lb ed="#C" n="88" break="no"/>bera / sed voluntas patitur seu recipit 
+          pri<lb ed="#C" n="89" break="no"/>mum motum. igitur non agit illum / vel 
+          <lb ed="#C" n="90"/>si agit mere libere agit / sed hoc non / quia 
+          <lb ed="#C" n="91"/>peccaret mortaliter: igitur. Sed quodlibet 
+          <lb ed="#C" n="92"/>istorum quod assumit est falsum / ideo ar¬ 
+          <pb ed="#P" n="175"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>gumenta sua parum valent. primum enim 
+          <lb ed="#C" n="2"/>est falsum. similiter &amp; secundum / quia 
+          sen<lb ed="#C" n="3" break="no"/>sus actiue concurrit ad sensationes. similiter 
+          <lb ed="#C" n="4"/>primum assumptum est falsum: quia anima 
+          <lb ed="#C" n="5"/>est agens liberum &amp; tamen naturaliter 
+          pro<lb ed="#C" n="6" break="no"/>ducit intellectiones. Tertium dictum 
+          simili<lb ed="#C" n="7" break="no"/>ter est falsum: quia intellectus in se producit 
+          <lb ed="#C" n="8"/>intellectionem &amp; / camen mere naturaliter 
+          pro<lb ed="#C" n="9" break="no"/>ducit. sed ista propositio est bene vera / nun 
+          <lb ed="#C" n="10"/>quam aliquod agens est causa totalis alicuius 
+          ef<lb ed="#C" n="11" break="no"/>fectus quem immediate in se suscipit: nisi sit 
+          <lb ed="#C" n="12"/>causa libera. &amp; ratio est quia alias semper 
+          il<lb ed="#C" n="13" break="no"/>lum effectum haberet in se / esset enim 
+          incon<lb ed="#C" n="14" break="no"/>ueniens quod esset causa naturalis &amp; totalis &amp; 
+          <lb ed="#C" n="15"/>non ageret / cum necessario agat omnis 
+          cau<lb ed="#C" n="16" break="no"/>sa naturalis. Dico igitur quod ipsa voluntas est 
+          <lb ed="#C" n="17"/>causa partialis illius mocus primi &amp; natura 
+          <lb ed="#C" n="18"/>lis: &amp; cum hoc stat quod aliquando sit libera / 
+          <lb ed="#C" n="19"/>sed hoc est respectu alterius effectus. 
+          Simili<lb ed="#C" n="20" break="no"/>ter ille motus causatur partialiter a 
+          cogni<lb ed="#C" n="21" break="no"/>tione intellectiua. &amp; dicitur motus 
+          intelle<lb ed="#C" n="22" break="no"/>ctiuus: quia presupponit cognitionem 
+          in<lb ed="#C" n="23" break="no"/>tellectiuam. Iam respondetur ad 
+          questio<lb ed="#C" n="24" break="no"/>nem in qua est controuersia.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e306">
+          ¶ Sanctus Tho. 
+          <lb ed="#C" n="25"/>dicit vniuersaliter / quod omnis motus anima 
+          <lb ed="#C" n="26"/>lis id est qui presupponit cognitionem contra 
+          <lb ed="#C" n="27"/>precepta dei / est venialis vt patet 
+          vicesima<lb ed="#C" n="28" break="no"/>quarta distinctione secundi. &amp; dicit ibi quod 
+          di<lb ed="#C" n="29" break="no"/>stinctio doctorum de motibus primo primis 
+          <lb ed="#C" n="30"/>&amp; secundo primis nihil valet. sed quia 
+          op<lb ed="#C" n="31" break="no"/>positum communiter tenetur: ideo 
+          defensa<lb ed="#C" n="32" break="no"/>bimus ipsum / declarando illam diuisionem. 
+          <lb ed="#C" n="33"/>Vnde ille motus vocatur primo primus quo 
+          <lb ed="#C" n="34"/>non est in potestate ipsius hominis aliquo 
+          <lb ed="#C" n="35"/>modo nec in se nec in sua causa ad minus quem 
+          <lb ed="#C" n="36"/>homo non tenetur vitare vllo pacto nec in 
+          <lb ed="#C" n="37"/>se nec in sua causa: vt presentata alicui 
+          pul<lb ed="#C" n="38" break="no"/>chra muliere ipso de illa nihil cogitante nec 
+          <lb ed="#C" n="39"/>hoc sperante / tunc illa visa causatur in illo in 
+          <lb ed="#C" n="40"/>sensualitate quedam qualitas que inclinat eum 
+          <lb ed="#C" n="41"/>ad prosecutionem illius obiecti / &amp; talis 
+          quaeli<lb ed="#C" n="42" break="no"/>tas dicitur motus primo primus / quia ea visa 
+          <lb ed="#C" n="43"/>non est possibile quin moueatur: cum 
+          im<lb ed="#C" n="44" break="no"/>possibile sit (secuudum augustinum) quin 
+          <lb ed="#C" n="45"/>visis tangamur. &amp; non tenemur vitare illum 
+          <lb ed="#C" n="46"/>motum / quia licet potuisset vitare causam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>illius motus scilicet vitando presentationem 
+          <lb ed="#C" n="48"/>quia tamen sibi non constabat non tenetur 
+          <lb ed="#C" n="49"/>vitare eam / &amp; non potest vitare motum 
+          il<lb ed="#C" n="50" break="no"/>lum: igitur talis mocus est primo primus. 
+          <lb ed="#C" n="51"/>Notus igitur vocatur primo primus pro 
+          il<lb ed="#C" n="52" break="no"/>lo tempore quo voluntas non potest illum 
+          <lb ed="#C" n="53"/>motum amouerem &amp; reprimere. Sed ille vel 
+          <lb ed="#C" n="54"/>alius dicitur secundo primus quando volum 
+          <lb ed="#C" n="55"/>tas potest illum aliquo modo amouere A 
+          <lb ed="#C" n="56"/>reprimere. Secundo supponitur quod illo 
+          mo<lb ed="#C" n="57" break="no"/>tu insurgente &amp; intellectu refectente se 
+          super<lb ed="#C" n="58" break="no"/>illum motum voluntas potest 
+          multiplici<lb ed="#C" n="59" break="no"/>ter se habere vt dicit Gerson: vel se habet vct 
+          <lb ed="#C" n="60"/>totaliter abiiciens per nolle detestatiuum 
+          il<lb ed="#C" n="61" break="no"/>lius motus / vel obiecti ad quod inclinat 
+          il<lb ed="#C" n="62" break="no"/>le motus / vel vt consentiens / vel vt titubans 
+          <lb ed="#C" n="63"/>id est nec consentiens nec dissentiens: sed 
+          <lb ed="#C" n="64"/>merene gatiue se habens ad illum motum. 
+          <lb ed="#C" n="65"/>Si primum / non peccat vt notum est. si 
+          secun<lb ed="#C" n="66" break="no"/>dum peccat: quia iam consentit. ideo ei 
+          impu<lb ed="#C" n="67" break="no"/>tatur. si tertium / quia scilicet fert illum 
+          mo<lb ed="#C" n="68" break="no"/>tum &amp; tamen nec consentit nec dissentit. 
+          di<lb ed="#C" n="69" break="no"/>cit Bonauentura quod securius est dicere ipsum 
+          <lb ed="#C" n="70"/>peccare mortaliter: quia exponit se 
+          pericu<lb ed="#C" n="71" break="no"/>lo peccati mortalis &amp; contemnit illud vitare. 
+          <lb ed="#C" n="72"/>Sed quicquid sit / hoc est vnum certum / quod 
+          <lb ed="#C" n="73"/>actus deliberatus circa materiam mortalem 
+          <lb ed="#C" n="74"/>est peccatum mortale. sed quando habetur 
+          <lb ed="#C" n="75"/>actus indeliberatus circa materiam 
+          peccati<lb ed="#C" n="76" break="no"/>mortalis: est peccatum veniale. Quid autem 
+          <lb ed="#C" n="77"/>sit ille actus indeliberatus: est difficultas. Et 
+          <lb ed="#C" n="78"/>inquiritur sic. vel talis motus est motus 
+          sen<lb ed="#C" n="79" break="no"/>sitiuus vel rationis vel naturalis. si 
+          natura<lb ed="#C" n="80" break="no"/>lis: igitur nullo modo in se est peccatum / quia 
+          <lb ed="#C" n="81"/>nullum est in se peccatum nisi sit in se liberum 
+          <lb ed="#C" n="82"/>&amp; ideo talis motus sensualitatis si sit 
+          pecca<lb ed="#C" n="83" break="no"/>tum est peccatum secundario &amp; extrinsece. 
+          <lb ed="#C" n="84"/>&amp; per consequens oportet quod sit aliquid 
+          a<lb ed="#C" n="85" break="no"/>liud quod sit in se peccatum / &amp; illud aliud 
+          <lb ed="#C" n="86"/>peccatum non potest esse nisi actus volunta 
+          <lb ed="#C" n="87"/>tis liber vel negligentia qua tenebatur iita 
+          <lb ed="#C" n="88"/>re huiusmodi motum que negligentia 
+          dici<lb ed="#C" n="89" break="no"/>tur consensus virtualis / seu interpretatiuus 
+          <lb ed="#C" n="90"/>sed si sit consensus liber / verus / vel 
+          virtua<lb ed="#C" n="91" break="no"/>lis / est peccatum mortale: ig itur &amp; ille 
+          mo<lb ed="#C" n="92" break="no"/>tus naturalis qui ab eo denominatur dicetur 
+          <pb ed="#P" n="176"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>mortalis.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e465">
+          ¶ Respondetur quod verum est quod 
+          om<lb ed="#C" n="2" break="no"/>nis consensus verus vel interpretatiuus 
+          li<lb ed="#C" n="3" break="no"/>ber contra precepta dei est peccatum morta 
+          <lb ed="#C" n="4"/>le &amp; nullus veniale / sed negatur quod omnis 
+          <lb ed="#C" n="5"/>consensus sit li ber: quia requiritur delibera 
+          <lb ed="#C" n="6"/>tio ad hoc vt sit liber. Vnde deliberatio fit 
+          <lb ed="#C" n="7"/>quando inquiritur de aliquo an sit faciendum 
+          <lb ed="#C" n="8"/>vel fugiendum / an sit bonum vel malum &amp;c. 
+          <lb ed="#C" n="9"/>sed propriissime vltimus assesus qui habetur 
+          <lb ed="#C" n="10"/>ex tali inquisitione vocatur deliberatio / ita 
+          <lb ed="#C" n="11"/>quod deliberatio formalis nichil aliud est quam 
+          iu<lb ed="#C" n="12" break="no"/>dicium quod hoc est malum vel fugiendum &amp;c.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e491"><!-- additio -->
+          <lb ed="#C" n="13"/>Videtur sequi ex dictis quod nullus talis 
+          mo<lb ed="#C" n="14" break="no"/>tus est veniale tantum quia si talis motus 
+          nul<lb ed="#C" n="15" break="no"/>lo modo sit liber nullo modo est peccatum 
+          <lb ed="#C" n="16"/>nec veniale nec mortale &amp; per dicta hic 
+          po<lb ed="#C" n="17" break="no"/>sita si est liber est mortale / ergo nullo 
+          mo<lb ed="#C" n="18" break="no"/>do reperiretur veniale. Respondendum est 
+          <lb ed="#C" n="19"/>quod hic loquitur de perfecta deliberatione &amp; 
+          <lb ed="#C" n="20"/>aon de semiplena que nihil aliud est quam 
+          iudi<lb ed="#C" n="21" break="no"/>tium formido losum quod malitia vel non 
+          iudi<lb ed="#C" n="22" break="no"/>care de bonitate vel malitia pro tempore 
+          pr<lb ed="#C" n="23" break="no"/>quo tenet iudicare sub pena peccati venia 
+          <lb ed="#C" n="24"/>lis puta tempus pro quo multum difficile 
+          <lb ed="#C" n="25"/>se reflectit super motum primum / &amp; sic videtur 
+          <lb ed="#C" n="26"/>quod omnis motus secundo priuus est omissio 
+          <lb ed="#C" n="27"/>intrinsece / extrinsece est ille motus.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e527">
+          ¶ Que 
+          <lb ed="#C" n="28"/>ritur vtrum in sorre in quo est motus 
+          secun<lb ed="#C" n="29" break="no"/>do primus sit illud iudicium vel non: 
+          scili<lb ed="#C" n="30" break="no"/>cet iste motus est reprimendus. &amp; si sic: 
+          igi<lb ed="#C" n="31" break="no"/>tur est vere liber. quia ille motus est vere 
+          li<lb ed="#C" n="32" break="no"/>ber de quo habetur perfecta deliberatio / quo 
+          <lb ed="#C" n="33"/>niam illa habita in potestate voluntatis est 
+          <lb ed="#C" n="34"/>quod ille motus reprimatur vel continuetur. 
+          <lb ed="#C" n="35"/>Si dicas quod non habet / tunc queritur: vel 
+          te<lb ed="#C" n="36" break="no"/>netur habere vel non. si sic: igitur idem est 
+          ac<lb ed="#C" n="37" break="no"/>si haberet: quia ignorantia non excusat 
+          a<lb ed="#C" n="38" break="no"/>toto / licet bene a tanto: &amp; per consequens 
+          di<lb ed="#C" n="39" break="no"/>citur liber interpretatiue / &amp; peccat 
+          mortali<lb ed="#C" n="40" break="no"/>ter. si non tenetur habere: igitur est 
+          ignoran<lb ed="#C" n="41" break="no"/>tia inuincibilis / &amp; per consequens nullo 
+          mo<lb ed="#C" n="42" break="no"/>do peccat. patet. ignorantia dicitur 
+          inuinci<lb ed="#C" n="43" break="no"/>bilis non quia non possit vinci / sed quia non 
+          <lb ed="#C" n="44"/>tenetur eam vincere / &amp; talis excusat omnino 
+          <lb ed="#C" n="45"/>a peccato. Si igitur dicatur quod in sorte est 
+          per<lb ed="#C" n="46" break="no"/>fecta deliberatio de illo motu reprimendo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; si omittit reprimere: illa omissio est 
+          perfe<lb ed="#C" n="48" break="no"/>cte libera / quia poterit tunc perfecte libere 
+          <lb ed="#C" n="49"/>elicere nolitionem habendi illum motum. 
+          <lb ed="#C" n="50"/>&amp; illa omissio est tam perfecte libera quam 
+          per<lb ed="#C" n="51" break="no"/>fecte liber est actus per quem poterat ille 
+          mo<lb ed="#C" n="52" break="no"/>tus reprimi / &amp; ideo talis omissio est 
+          pecca<lb ed="#C" n="53" break="no"/>tum mortale. Dicunt aliqui docto. vt 
+          Oc<lb ed="#C" n="54" break="no"/>cham in quolibeto quod non sunt ponendi 
+          ac<lb ed="#C" n="55" break="no"/>tus subrepticii contra preceptum dei nec 
+          oc<lb ed="#C" n="56" break="no"/>dium subrepticium / &amp; quod in voluntate 
+          nul<lb ed="#C" n="57" break="no"/>lus est motus venialis circa materiam 
+          mor<lb ed="#C" n="58" break="no"/>talem Sed hoc est nimis durum. ideo 
+          respoeo<lb ed="#C" n="59" break="no"/>detur secundum aliam opinionem que 
+          con<lb ed="#C" n="60" break="no"/>nior &amp; mitior est / quando queritur an 
+          ha<lb ed="#C" n="61" break="no"/>beat illud iudicium. Dico quod non habet / 
+          vf<lb ed="#C" n="62" break="no"/>si habet: habet multum formidolosum / quod 
+          <lb ed="#C" n="63"/>non sufficit ad mortaliter peccandum. vel 
+          <lb ed="#C" n="64"/>dico etiam quod nullo modo habet. Et quando 
+          <lb ed="#C" n="65"/>dicitur postea / vel tenetur habere vel non. 
+          <lb ed="#C" n="66"/>dico quod tenetur habere / sed non sub pena 
+          pec<lb ed="#C" n="67" break="no"/>cati mortalis / sed solum venialis. vnde quam 
+          <lb ed="#C" n="68"/>do sortes mouetur ad illecebram vlrer ad alid 
+          <lb ed="#C" n="69"/>illo motu primo est sibi multum difficile 
+          se<lb ed="#C" n="70" break="no"/>refectere super illum motum / &amp; aduertere 
+          <lb ed="#C" n="71"/>periculum / licet posset se refectere. &amp; quia 
+          <lb ed="#C" n="72"/>est ita nimis difficile / deus no n obligat eum 
+          <lb ed="#C" n="73"/>nec aliquem nostrum ad illam refexionem 
+          <lb ed="#C" n="74"/>faciendam sub pena peccati mortalis: quia 
+          <lb ed="#C" n="75"/>neminem ita vult obligare ad nimis 
+          diffici<lb ed="#C" n="76" break="no"/>le. Correlarie sequitur quod talis motus 
+          secun<lb ed="#C" n="77" break="no"/>do primus non est immediate peccatum / sed 
+          <lb ed="#C" n="78"/>solum ratione omissionis qua omittit illum 
+          <lb ed="#C" n="79"/>reprimere. &amp; quia non tenetur reprimere 
+          ni<lb ed="#C" n="80" break="no"/>si sub pena peccati venialis / ideo non est 
+          ni<lb ed="#C" n="81" break="no"/>si peccatum veniale. Et ideo quando quaerunt 
+          <lb ed="#C" n="82"/>docto. in secundo vtrum in sensualitate sit 
+          <lb ed="#C" n="83"/>peccatum: dico quod non nisi deno minatione 
+          <lb ed="#C" n="84"/>extrinseca. quia nullus actus est in se liber 
+          ip<lb ed="#C" n="85" break="no"/>sius sensualitatis / ideo nullus est in se 
+          pecca<lb ed="#C" n="86" break="no"/>tum sed solum denominatiue. &amp; sic patet 
+          de<lb ed="#C" n="87" break="no"/>peccato veniali propter imperfectionem 
+          de<lb ed="#C" n="88" break="no"/>liberationis / quod scilicet est circa materiam 
+          mor<lb ed="#C" n="89" break="no"/>talem. &amp; dicitur veniale / vrquia scilicet 
+          de<lb ed="#C" n="90" break="no"/>liberatio contra quam fit id est iudicium est val 
+          <lb ed="#C" n="91"/>de formidolosum / ita quod habeat plus de 
+          for<lb ed="#C" n="92" break="no"/>midine quam de iudicio / vel quia non est aliquod 
+          <pb ed="#P" n="177"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>iudicium verum seu aduertentia ad malitiam 
+          <lb ed="#C" n="2"/>illius peccati / nec pro tunc tenetur ad illud 
+          <lb ed="#C" n="3"/>iudicium &amp; diligentiam habendam nisi sub 
+          <lb ed="#C" n="4"/>pena venialis. Et dicit de Gandauo in quo 
+          <lb ed="#C" n="5"/>libetis quod illi primi motus sunt solum 
+          mali<lb ed="#C" n="6" break="no"/>malitia omissionis &amp; non transgressionis. 
+          <lb ed="#C" n="7"/>Ratio est / quia tales motus solum sunt 
+          ma<lb ed="#C" n="8" break="no"/>li propter negligentiam ipsius voluntatis 
+          <lb ed="#C" n="9"/>in reprimendo. Nam negligentia importat 
+          <lb ed="#C" n="10"/>omissionem &amp; non transgressionem: ergo 
+          <lb ed="#C" n="11"/>illi motus solum sunt mali malitia omissio 
+          <lb ed="#C" n="12"/>nis &amp; non transgressionis. &amp; hoc videtur 
+          <lb ed="#C" n="13"/>satis apparens ex prius dictis cum illi motus 
+          <lb ed="#C" n="14"/>non sunt in se liberi / immo pure naturaliter 
+          <lb ed="#C" n="15"/>causati ex cognitione &amp; apprehensione 
+          ha<lb ed="#C" n="16" break="no"/>bentis: sed solum sunt liberi interpretatiue / 
+          <lb ed="#C" n="17"/>hoc est / quia voluntas non reprimit: &amp; tanen 
+          <lb ed="#C" n="18"/>tenetur reprimere: ergo illi motus habent 
+          <lb ed="#C" n="19"/>solum malitiam omissinonis. Soluta est 
+          pri<lb ed="#C" n="20" break="no"/>us difficultas de illa ignorantia an esset inuin 
+          <lb ed="#C" n="21"/>cibilis vel non.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e722">
+          ¶ Restat alia difficultas. 
+          di<lb ed="#C" n="22" break="no"/>cis quod primus motus qui est secundo primus 
+          <lb ed="#C" n="23"/>quis sit ad rem illicitam mortaliter / nihilo 
+          <lb ed="#C" n="24"/>minus est veniale propter imperfectionem 
+          <lb ed="#C" n="25"/>deliberationis: ergo ex hoc infero quod motus 
+          <lb ed="#C" n="26"/>primo primus ad peccatum veniale propter 
+          <lb ed="#C" n="27"/>imperfectionem deliberationis nullo 
+          mo<lb ed="#C" n="28" break="no"/>do erit peccatum. Vnde sicut contingit 
+          mo<lb ed="#C" n="29" break="no"/>ueri ad materiam que prohibetur sub pena 
+          <lb ed="#C" n="30"/>peccati mortalis / vt ad adulterium / ad 
+          ho<lb ed="#C" n="31" break="no"/>micidium &amp;c. ita contingit moueri ad 
+          ma<lb ed="#C" n="32" break="no"/>ceriam prohibitam solum sub pena 
+          peccati<lb ed="#C" n="33" break="no"/>venialis / vt habere motum alicientem ad 
+          men<lb ed="#C" n="34" break="no"/>tiendum iocose: ergo sequitur quod talis 
+          mo<lb ed="#C" n="35" break="no"/>tus nullo modo esset peccatum. patet 
+          con<lb ed="#C" n="36" break="no"/>sequentia: &amp; arguitur sic. Ista imperfectio 
+          de<lb ed="#C" n="37" break="no"/>liberationis infinite diminuit de motu qui 
+          <lb ed="#C" n="38"/>est ad materiam mortalem quia facit illum 
+          <lb ed="#C" n="39"/>esse venialem qui tamen foret mortalis si 
+          es<lb ed="#C" n="40" break="no"/>set perfecta deliberatio: ergo etiam infinite 
+          <lb ed="#C" n="41"/>diminuet de veniali / sed non potest de 
+          ve<lb ed="#C" n="42" break="no"/>niali infinite diminuere / nisi ipsum faciat 
+          pe<lb ed="#C" n="43" break="no"/>nitus non peccatum: ergo illa imperfectio 
+          <lb ed="#C" n="44"/>deliberationnis taliter facietquod talis motus 
+          nf<lb ed="#C" n="45" break="no"/>lo modo erit peccatum.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e778">
+          ¶ Alia difficultas 
+          <lb ed="#C" n="46"/>de istis motibus / moueatur aliquis simfduo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>bus motibus secundo primis ad diuersa 
+          mor<lb ed="#C" n="48" break="no"/>talia / puta ad fornicationem &amp; ad homici. 
+          <lb ed="#C" n="49"/>dium / sic quod ad perfecte deliberandum circa 
+          <lb ed="#C" n="50"/>quodlibet eorum seorsum requireretur 
+          di<lb ed="#C" n="51" break="no"/>midia hora / ita quod nullus seorsum efficeretur 
+          <lb ed="#C" n="52"/>mortalis nisi in fine dimidie hore / tune 
+          no<lb ed="#C" n="53" break="no"/>tum est quod requiritur maius tempus ad 
+          per<lb ed="#C" n="54" break="no"/>fecte deliberandum circa illa duo quam circa vnum 
+          <lb ed="#C" n="55"/>solum / a deo quod quemlibet seorsum posset 
+          repri<lb ed="#C" n="56" break="no"/>mere in dimidia hora ex deliberatione 
+          per<lb ed="#C" n="57" break="no"/>fecta / &amp; non est possibile quod perfecte 
+          delibe<lb ed="#C" n="58" break="no"/>ret in dimidia hora circa vtrunque / quia quod 
+          li<lb ed="#C" n="59" break="no"/>bet illorum per casum requirit dimidiam 
+          ho<lb ed="#C" n="60" break="no"/>ram ad perfecte deliberandum vt reprimatur 
+          <lb ed="#C" n="61"/>tunc omittat deliberare &amp; reprimere. an in 
+          <lb ed="#C" n="62"/>instanti terminante illam medietatem hore 
+          <lb ed="#C" n="63"/>peccauerit duobus peccatis? Nam secundum 
+          <lb ed="#C" n="64"/>altissiodo. motus illecebre est primo 
+          mor<lb ed="#C" n="65" break="no"/>talis in instanti terminante totum tenpus in 
+          <lb ed="#C" n="66"/>quo tenetur illum reprimere. sed quilibet 
+          <lb ed="#C" n="67"/>istorum motuum in instanti terminante 
+          il<lb ed="#C" n="68" break="no"/>lam dimidiam horam esset mortale peccatum 
+          <lb ed="#C" n="69"/>seorsum. questio est vtrum vterque sit morta 
+          <lb ed="#C" n="70"/>le vel alter mortale &amp; alter non? non est 
+          di<lb ed="#C" n="71" break="no"/>cendum quod vterque. quia per casum in dimidia 
+          <lb ed="#C" n="72"/>hora non est possibile neque tenetur circa vtrum 
+          <lb ed="#C" n="73"/>quod deliberare sub pena peccati mortalis / quia 
+          <lb ed="#C" n="74"/>non potest / cum quilibet illorum seorsum 
+          <lb ed="#C" n="75"/>requirat totam mediam horam ad perfecte 
+          <lb ed="#C" n="76"/>deliberandum: ergo non potest in 
+          tempo<lb ed="#C" n="77" break="no"/>re ita deliberare perfecte circa illa duo. ergo 
+          <lb ed="#C" n="78"/>si non obligetur non est perfecte mortalis: 
+          <lb ed="#C" n="79"/>ergo non peccat omittendo. nec est 
+          dicen<lb ed="#C" n="80" break="no"/>dum quod vnus illorum est peccatum &amp; alter 
+          <lb ed="#C" n="81"/>non / quia non videtur maior ratio de vno 
+          <lb ed="#C" n="82"/>quam de alio / cum quilibet si seorsum esset &amp; 
+          o<lb ed="#C" n="83" break="no"/>mitteret deliberare &amp; reprimere in 
+          instanti<lb ed="#C" n="84" break="no"/>terminante illam mediam horam: esset 
+          mor<lb ed="#C" n="85" break="no"/>tale. &amp; equaliter se habet omittendo 
+          circa<lb ed="#C" n="86" break="no"/>illa duo: igitur videtur quod peccat duplici 
+          pec<lb ed="#C" n="87" break="no"/>cato / fornicationis videlicet &amp; homicidii. 
+        </p>
+        <p xml:id="ja4mor-x32823-d1e874">
+          <lb ed="#C" n="88"/>¶ Ad primum dico quod per illud praeceptum non 
+          <lb ed="#C" n="89"/>mentiaris iocose / non solum obligatur ad 
+          <lb ed="#C" n="90"/>non mentiendum: sed etiam ad aliquod 
+          po<lb ed="#C" n="91" break="no"/>sitiuum habendum pro aliquo tempore scilicet 
+          <lb ed="#C" n="92"/>nolle mentiri pro tempore quo mouetur ad 
+          <pb ed="#P" n="178"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>mentiendum / sicut aliquis obligatur aliquando 
+          <lb ed="#C" n="2"/>circa precepta negatiua ad habendum actum 
+          <lb ed="#C" n="3"/>positiuum / puta si moueatur ad occidendum 
+          <lb ed="#C" n="4"/>non solum tenetur non vel le occidere / sed 
+          <lb ed="#C" n="5"/>etiam habere nolle occidendi. Dico ergo quod 
+          <lb ed="#C" n="6"/>primus motus secundo primus ad 
+          mentien<lb ed="#C" n="7" break="no"/>dum iocose est veniale. Contra. deliberatio 
+          <lb ed="#C" n="8"/>imperfecta mutat id quod de se est mortale 
+          <lb ed="#C" n="9"/>in veniale (quia illa sunt de se mortalia / sed 
+          <lb ed="#C" n="10"/>venialia ex parte operis operantis) ergo 
+          a<lb ed="#C" n="11" break="no"/>fortiori mutabit id quod est veniale in non 
+          <lb ed="#C" n="12"/>peccatum. quia certum est quod plus remanet 
+          <lb ed="#C" n="13"/>de culpa quando remittit a mortali in venia 
+          <lb ed="#C" n="14"/>le quam a veniali in non culpam. Dico quod verum 
+          <lb ed="#C" n="15"/>est sed non mutabit veniale in non peccatum. 
+          <lb ed="#C" n="16"/>nam mentiri iocose deliberate &amp; moueri ad 
+          <lb ed="#C" n="17"/>mendacium differunt in ratione peccati etiam 
+          <lb ed="#C" n="18"/>specie / ita quod apud non ponentes 
+          propor<lb ed="#C" n="19" break="no"/>tionem inter peccata differentia specie 
+          nul<lb ed="#C" n="20" break="no"/>la est proportio grauitatis vnius ad alterum / 
+          <lb ed="#C" n="21"/>quia sicut iam dictum est vnum habet solum 
+          ma<lb ed="#C" n="22" break="no"/>litiam omissionis scilicet negligentie 
+          repri<lb ed="#C" n="23" break="no"/>mendi. sed alterum habet malitiam 
+          transgres<lb ed="#C" n="24" break="no"/>sionis / ideo ille due malitie differunt specie 
+          <lb ed="#C" n="25"/>&amp; sic improportionabiliter exceditur vnus 
+          <lb ed="#C" n="26"/>ab altero.
+        </p>
+        <p xml:id="ja4mor-x32823-d1e948">
+          ¶ Ad aliud vbi est maior apparem 
+          <lb ed="#C" n="27"/>tia admitto totum casum / &amp; dico quod paccat 
+          <lb ed="#C" n="28"/>mortaliter vtroque istorum duorum motuum 
+          <lb ed="#C" n="29"/>in instanti terminante illam dimidiam 
+          ho<lb ed="#C" n="30" break="no"/>ram / quia non est ma ior ratio quod peccet vno 
+          <lb ed="#C" n="31"/>quam alio: ergo vtroque. Dico se cundo quod illi duo 
+          <lb ed="#C" n="32"/>motus simul iuncti in instanti terminante 
+          il<lb ed="#C" n="33" break="no"/>lam dimidiam horam non faciunt maiorem 
+          <lb ed="#C" n="34"/>grauitatem quam faceret vnicus seorsum. nam 
+          <lb ed="#C" n="35"/>si sortes in illa dimidia hora deliberaret 
+          cir<lb ed="#C" n="36" break="no"/>ca motum fornicationis &amp; reprimeret: non 
+          <lb ed="#C" n="37"/>peccaret mortaliter ratione motus hom 
+          ici<lb ed="#C" n="38" break="no"/>dii. Similiter si deliberaret circa motum 
+          ho<lb ed="#C" n="39" break="no"/>micidii &amp; reprimeret non peccaret mortali 
+          <lb ed="#C" n="40"/>ter ratione motus fornicationis: vterque 
+          er<lb ed="#C" n="41" break="no"/>go indifferenter est peccatum / sed non est 
+          ni<lb ed="#C" n="42" break="no"/>si vna grauitas: quia non omittit nisi vnica 
+          <lb ed="#C" n="43"/>omissione cum teneatur solum vnum reprimere. 
+          <lb ed="#C" n="44"/>T Vibetur camen quod licet perfecte deliberet de 
+          <lb ed="#C" n="45"/>homicidio &amp; reprimat illud peccare 
+          mor<lb ed="#C" n="46" break="no"/>taliter non reprimendo fornicationem post¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quam consensus innterpretatiuus in mortale 
+          suf<lb ed="#C" n="48" break="no"/>ficit ad peccandum mortaliter &amp; 
+          propter<lb ed="#C" n="49" break="no"/>ea videtur dicendum quod tenetur reprimere 
+          <lb ed="#C" n="50"/>vtrunque motum simul quantum potest in illa 
+          me<lb ed="#C" n="51" break="no"/>dia &amp; licet non reprimat vtrunque totaliter 
+          <lb ed="#C" n="52"/>non peccat quia facit quod in se est. sed tunc 
+          <lb ed="#C" n="53"/>est questio quomodo peccat vtramque 
+          repres<lb ed="#C" n="54" break="no"/>sionem omittendo / videtur quod non peccet / 
+          <lb ed="#C" n="55"/>quia non potest vtrumque simul reprimere 
+          omnin<lb ed="#C" n="56" break="no"/>no &amp; ad hoc tenebatur. dico quod eodem 
+          mo<lb ed="#C" n="57" break="no"/>do esset dicendum sicut dicit auctor quod vtro 
+          <lb ed="#C" n="58"/>que modo peccaret sed grauitate vnius peccati l 
+          <lb ed="#C" n="59"/>Simile est argumentum sicut de illo qui 
+          vi<lb ed="#C" n="60" break="no"/>det duos in extrema necessitate &amp; cuilibet 
+          <lb ed="#C" n="61"/>seorsum subuenire pocest / sed non 
+          ambo<lb ed="#C" n="62" break="no"/>bus simul negl igat &amp; omittat subuenire: quam 
+          <lb ed="#C" n="63"/>ritur que omissio est peccatum vel illa qua 
+          <lb ed="#C" n="64"/>omittit subuenire isti puta platioi / vr illa quae 
+          <lb ed="#C" n="65"/>omictit subuenire alteri pura sorti. non vtra 
+          <lb ed="#C" n="66"/>quue / quia non potest vtrunque / &amp; non est 
+          ma<lb ed="#C" n="67" break="no"/>ior ratio de vna quam de altera. Dico quod est 
+          ho<lb ed="#C" n="68" break="no"/>micida vtriusque / &amp; vtraque omissio est 
+          pecca<lb ed="#C" n="69" break="no"/>tum / sed homicidium illorum duorum 
+          pau<lb ed="#C" n="70" break="no"/>perum non est sorti grauius quam vnum solum 
+          <lb ed="#C" n="71"/>seorsum. &amp; sic ille due omissiones non 
+          faci<lb ed="#C" n="72" break="no"/>unt maiorem grauitatem quam vnica. Similiter 
+          <lb ed="#C" n="73"/>dicendum in proposito. TContra non est ¬ 
+          <lb ed="#C" n="74"/>homicida alicuius illorum omissiue quia non 
+          <lb ed="#C" n="75"/>tenebatur vtrique subuenire. dico quod tenebatur 
+          <lb ed="#C" n="76"/>vtrique subuenire sub disiunctione / &amp; hoc sut 
+          <lb ed="#C" n="77"/>ficit. Contra non magis occidit platonem 
+          <lb ed="#C" n="78"/>quam si dedisset panem sorti sed si dedisset panem 
+          <lb ed="#C" n="79"/>sorti non peccasset / igitur. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

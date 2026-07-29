@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 25</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 25</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="178"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x33795"><!-- moralia-t3c25 -->
+        <head xml:id="ja4mor-x33795-Hd1e101">Caput 25</head>
+        <head xml:id="ja4mor-x33795-Hd1e103" type="question-title">De diuisione peccati actualis in 
+          omissionem et commissionem</head>
+        <p xml:id="ja4mor-x33795-d1e106">
+          <lb ed="#C" n="80"/>¶ De diuisione peccati actualis in 
+          omissio<lb ed="#C" n="81" break="no"/>nem &amp; commissionem. Cap. xxv
+        </p>
+        <p xml:id="ja4mor-x33795-d1e113">
+          <lb ed="#C" n="82"/>VIsum est de diuisione peccati actua 
+          <lb ed="#C" n="83"/>lis in veniale &amp; mortale. 
+          Conse<lb ed="#C" n="84" break="no"/>quenter ponitur alia diuisio 
+          pec<lb ed="#C" n="85" break="no"/>cati actualis in peccatum omissio 
+          <lb ed="#C" n="86"/>nis &amp; commissionis (originale non dicitur 
+          <lb ed="#C" n="87"/>neque omissio neque commissio) &amp; ista diuisio 
+          <lb ed="#C" n="88"/>non datur solum de mortali: quia est aliqua 
+          <lb ed="#C" n="89"/>commissio venialis &amp; aliqua omissio 
+          venia<lb ed="#C" n="90" break="no"/>lis. Primum patet de mendacio iocoso. 
+          Se<lb ed="#C" n="91" break="no"/>cundum patet: nam in isto precepto de non 
+          <lb ed="#C" n="92"/>mentiri non solum prohibetur actus men¬ 
+          <pb ed="#P" n="179"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dacii / sed etiam precipitur actus positiuus 
+          <lb ed="#C" n="2"/>contrarius per regulam generalem. omne 
+          <lb ed="#C" n="3"/>preceptum negatiuum includit 
+          affirmati<lb ed="#C" n="4" break="no"/>uum / &amp; sic aliquo tempore obligatur hon 
+          <lb ed="#C" n="5"/>nolle mentiri iocose: quando scilicet habet 
+          <lb ed="#C" n="6"/>incitatiuum vehemens ad mentiendum 
+          te<lb ed="#C" n="7" break="no"/>netur illud reprimere sub pena peccati 
+          ve<lb ed="#C" n="8" break="no"/>nialis. &amp; si non reprimat / tunc erit omissio 
+          <lb ed="#C" n="9"/>venialis. Sunt hic alique difficultates. 
+          Pri<lb ed="#C" n="10" break="no"/>ma: vtrum detur transgressio si ne omissione 
+          <lb ed="#C" n="11"/>Similiter / an detur omissio sine trasgressione 
+          <lb ed="#C" n="12"/>&amp; est apparentia de vtroque quod non detur 
+          tras<lb ed="#C" n="13" break="no"/>gressio sine omissione / quia bene sequitur 
+          <lb ed="#C" n="14"/>iste transgreditur: ergo habet actum quem 
+          <lb ed="#C" n="15"/>tenetur vitare. &amp; vltra / habet actum quem 
+          <lb ed="#C" n="16"/>tenetur vitare &amp; non vitat: ergo omittit 
+          vi<lb ed="#C" n="17" break="no"/>tare: &amp; sic peccat peccato omissionis.
+        </p>
+        <p xml:id="ja4mor-x33795-d1e181">
+          ¶ Pro 
+          <lb ed="#C" n="18"/>solutione aduertendum est quod transgressio 
+          <lb ed="#C" n="19"/>nihil aliud est quam actus positiuus quem volum 
+          <lb ed="#C" n="20"/>tas elicit &amp; tenetur pro tunc non elicere: quia 
+          <lb ed="#C" n="21"/>scilicet prohibetur. vel sic. Transgressio est 
+          <lb ed="#C" n="22"/>actus libere elicitus contra preceptum nega 
+          <lb ed="#C" n="23"/>tiuum. Et omissio nihil aliud est quam carentia 
+          <lb ed="#C" n="24"/>actus positiui quem pro tunc voluntas 
+          te<lb ed="#C" n="25" break="no"/>netur elicere: &amp; sic omissio est contra 
+          prece<lb ed="#C" n="26" break="no"/>ptum affirmatiuum / &amp; transgressio 
+          contra<lb ed="#C" n="27" break="no"/>negatiuum. S. Bonauen. in.d esi. ponit 
+          diffe<lb ed="#C" n="28" break="no"/>rentiam inter omissionem &amp; negligentiam. 
+          <lb ed="#C" n="29"/>nam omissio est carentia actus principalis 
+          <lb ed="#C" n="30"/>qui precipitur / vt carentia dilectionis dei 
+          vl<lb ed="#C" n="31" break="no"/>proximi &amp;c. Negligentia vero est carentia 
+          <lb ed="#C" n="32"/>alicuius circunstantie que pro tunc debet 
+          in<lb ed="#C" n="33" break="no"/>esse actui pricipali: vt cum quis dicit horas: 
+          <lb ed="#C" n="34"/>&amp; habet inaduertentiam circa illa que dicit: 
+          <lb ed="#C" n="35"/>vocatur negligentia. Istis suppositis conse 
+          <lb ed="#C" n="36"/>quenter ad Occham in tertio / dico tria. 
+          Pri<lb ed="#C" n="37" break="no"/>mum: stat esse transgressionem sine omissio 
+          <lb ed="#C" n="38"/>ne. Secundum / stat esse omissionem sine 
+          trans<lb ed="#C" n="39" break="no"/>gressione. Tertium / stat quod illa duo sint 
+          simf<lb ed="#C" n="40" break="no"/>puta circa eandem materiam. Patet primum. 
+          <lb ed="#C" n="41"/>sortes non tenetur pro omni tempore ama 
+          <lb ed="#C" n="42"/>re proximum / quia non tenetur pro semper / 
+          <lb ed="#C" n="43"/>sit pro hoc tempore presenti. tunc stat quod 
+          eli<lb ed="#C" n="44" break="no"/>ciat odium proximi / quo posito in esse / 
+          sor<lb ed="#C" n="45" break="no"/>tes in hoc tempore transgreditur / quia 
+          eli<lb ed="#C" n="46" break="no"/>eit actum contra preceptum negatiuum: ad 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quem non eliciendum pro semper 
+          obliga<lb ed="#C" n="48" break="no"/>tur / &amp; ipse in hoc tempore non omittit. 
+          Pa<lb ed="#C" n="49" break="no"/>tet: in hoc tempore nulla est carentia actus 
+          <lb ed="#C" n="50"/>principalis quem teneatur pro hoc 
+          tempo<lb ed="#C" n="51" break="no"/>re elicure: quia maxime esset carentia amoris 
+          <lb ed="#C" n="52"/>proximi. sed pro hoc tempore ad illum 
+          eli<lb ed="#C" n="53" break="no"/>ciendum non tenetur. Igitur nulla est 
+          omis<lb ed="#C" n="54" break="no"/>sio pro hoc tempore. Et cum arguitur bene 
+          <lb ed="#C" n="55"/>sequitur sortes tunc transgreditur. ergo 
+          eli<lb ed="#C" n="56" break="no"/>cit actum quem pro nunc tenetur vitare. 
+          Re<lb ed="#C" n="57" break="no"/>spondetur quod dupliciter possumus vitare 
+          a<lb ed="#C" n="58" break="no"/>liquem actum. Vno modo nos pure 
+          nega<lb ed="#C" n="59" break="no"/>tiue habendo: hoc est nullum actum 
+          elicien<lb ed="#C" n="60" break="no"/>do. Alio modo affirmatiue / id est habendo 
+          <lb ed="#C" n="61"/>actum contrarium tali actui / sufficit in 
+          casu<lb ed="#C" n="62" break="no"/>pure negatiue se habere. Vnde non sequitur/ 
+          <lb ed="#C" n="63"/>sortes pro hoc tempore tenetur vitare 
+          hoc<lb ed="#C" n="64" break="no"/>&amp; non vitat: ergo peccat peccato omissionis 
+          <lb ed="#C" n="65"/>quia qamuis omictat vitare: talis omissio vitam 
+          <lb ed="#C" n="66"/>di non est omissio sed est transgressio 
+          capien<lb ed="#C" n="67" break="no"/>do vitare primo modo / quia omissio 
+          vitan<lb ed="#C" n="68" break="no"/>di est elicitio illius actus. &amp; per consequens 
+          <lb ed="#C" n="69"/>transgessio. Breuiter omittere vitare est 
+          omit<lb ed="#C" n="70" break="no"/>tere. Vnde Sco. in fine quarti in vltima. qu. 
+          <lb ed="#C" n="71"/>vbi querit de proportione pene danni dicit 
+          <lb ed="#C" n="72"/>quod quis cum elicit actum malum tenetur 
+          eli<lb ed="#C" n="73" break="no"/>cere actum bonum: sed hoc est difficile susti 
+          <lb ed="#C" n="74"/>nere secundum eum / cum ipse ponat actus 
+          <lb ed="#C" n="75"/>indifferentes &amp; libertatem contradictionis. 
+          <lb ed="#C" n="76"/>TPro batur quod nunquam contingat peccare 
+          com<lb ed="#C" n="77" break="no"/>missiue quin peccet omissiue / quia maxime 
+          <lb ed="#C" n="78"/>esset in casu posito in probatione sed hoc non 
+          <lb ed="#C" n="79"/>quia odiendo proximum pro tempore 
+          pro<lb ed="#C" n="80" break="no"/>quo non tenetur diligere omittitur 
+          confor<lb ed="#C" n="81" break="no"/>mitas ad istud dictamen / non est odiendus 
+          <lb ed="#C" n="82"/>proximus / sed pro quolibet instanti homo 
+          <lb ed="#C" n="83"/>tenetur ad conformitatem illius dictaminis 
+          <lb ed="#C" n="84"/>ergo tunc peccat omissiue. Respondetur 
+          ne<lb ed="#C" n="85" break="no"/>gando consequentiam saltem quod peccet 
+          omis<lb ed="#C" n="86" break="no"/>siue non additur malitia / quia illa omissio 
+          ne<lb ed="#C" n="87" break="no"/>cessario sequitur ad commissionem &amp; sic 
+          nul<lb ed="#C" n="88" break="no"/>la talis habet nouam malitiam propterea 
+          mi<lb ed="#C" n="89" break="no"/>chi videtur propositio oposita vera quod num 
+          <lb ed="#C" n="90"/>quam contingit peccare commissiue quin peccet 
+          <lb ed="#C" n="91"/>etiam omissiue. T¶ Secundum probatur / 
+          <lb ed="#C" n="92"/>videlicet quod potest dari peccatum omissionis 
+          <pb ed="#P" n="180"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sine peccato transgressionis. sit sortes qua 
+          nun<lb ed="#C" n="2" break="no"/>quam prius transgressus est mandatum / &amp; nunc 
+          <lb ed="#C" n="3"/>habeat iudicium verum practicum quod pro nunc 
+          <lb ed="#C" n="4"/>sit hoc faciendum ab eo / certum est quod non 
+          <lb ed="#C" n="5"/>necessitatur ab illo iudicio ad eliciendum 
+          ac<lb ed="#C" n="6" break="no"/>tum. ergo stat quod sortes nul lum actum eliciat 
+          <lb ed="#C" n="7"/>circa illam materiam. quo facto peccat 
+          omis<lb ed="#C" n="8" break="no"/>sione / quia pro tunc tenetur elicere. ergo est 
+          <lb ed="#C" n="9"/>carentia actus principalis pro tunc debiti: 
+          <lb ed="#C" n="10"/>&amp; tamest tunc non peccat peccato 
+          transgres<lb ed="#C" n="11" break="no"/>sionis. ergo stat quod aliquo tempore sit 
+          omis<lb ed="#C" n="12" break="no"/>sio: &amp; tamem pro tunc nec ante vnquam fuit 
+          trans<lb ed="#C" n="13" break="no"/>gressio.
+        </p>
+        <p xml:id="ja4mor-x33795-d1e382">
+          ¶ Ex quo sequitur / quod est possibile 
+          <lb ed="#C" n="14"/>primum peccatum primi angeli &amp; primi 
+          pa<lb ed="#C" n="15" break="no"/>rentis fuisse peccatum omissionis: cuius 
+          op<lb ed="#C" n="16" break="no"/>positum videtur dicere san. Bonauen. quia 
+          <lb ed="#C" n="17"/>stat quod habuerunt iudicium verum practicum 
+          <lb ed="#C" n="18"/>quod pro aliquo tempore deus erat diligendus 
+          <lb ed="#C" n="19"/>&amp; tamen ante confirmationem non 
+          elicuis<lb ed="#C" n="20" break="no"/>se talem actum nullum oppositum 
+          elicien<lb ed="#C" n="21" break="no"/>do. igitur.
+        </p>
+        <p xml:id="ja4mor-x33795-d1e402">
+          ¶ Tertium dictum probatur / sit 
+          <lb ed="#C" n="22"/>sortes qui pro hoc tempore tenetur 
+          subue<lb ed="#C" n="23" break="no"/>nire corporaliter platoni / est in sua potesta 
+          <lb ed="#C" n="24"/>te nolle subuenire &amp; odire. iam peccat 
+          pec<lb ed="#C" n="25" break="no"/>cato transgressionis: quia elicit actum quem 
+          <lb ed="#C" n="26"/>tenetur non elicere. similiter omittit quia est 
+          <lb ed="#C" n="27"/>in ipso carentia actus debiti pro tunc. ergo 
+          <lb ed="#C" n="28"/>ista simul stantscilicet peccatum transgressionis 
+          <lb ed="#C" n="29"/>&amp; peccatum omissionis in eodem.
+        </p>
+        <p xml:id="ja4mor-x33795-d1e422">
+          ¶ 
+          Diffi<lb ed="#C" n="30" break="no"/>cultas / an omissio superaddat malitiam ad 
+          <lb ed="#C" n="31"/>ipsam transgressionem cum ipsa naturaliter 
+          <lb ed="#C" n="32"/>sequatur ad ipsam transgressionem. dictum est 
+          <lb ed="#C" n="33"/>ad hanc difficultatem in prima lectione 
+          hu<lb ed="#C" n="34" break="no"/>ius compilationis. Alia difficultas. quando 
+          <lb ed="#C" n="35"/>quis omittit: vtrum detur semper primum 
+          <lb ed="#C" n="36"/>instans in quo omittit / vel certum tempus 
+          <lb ed="#C" n="37"/>in quo omittit.
+        </p>
+        <p xml:id="ja4mor-x33795-d1e442">
+          ¶ Pro solutione dicitur quod 
+          <lb ed="#C" n="38"/>duplex est genus actuum Quidam sunt actus 
+          <lb ed="#C" n="39"/>fadibilees in instanti: vt omnes actus interio 
+          <lb ed="#C" n="40"/>res apud opinionem communiorem. 
+          Alii<lb ed="#C" n="41" break="no"/>sunt actus non factibiles in instanti: vt sunt 
+          <lb ed="#C" n="42"/>actus exteriores vt dicere horas. ire ad 
+          eccle<lb ed="#C" n="43" break="no"/>siam &amp;c. hoc requirit vnum certum tempus. 
+          <lb ed="#C" n="44"/>De primis aliqui sunt imperatiui actuum non 
+          <lb ed="#C" n="45"/>factibilium in instanti vt volitio que 
+          impe<lb ed="#C" n="46" break="no"/>rat dicere horas. Quidam vero non sunt im¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>peratiui alterius actus. sed sunt circa aliquod 
+          <lb ed="#C" n="48"/>obiectum absolute nihil imperando: vt 
+          di<lb ed="#C" n="49" break="no"/>lectio dei / nam illa non habet alterum actum 
+          <lb ed="#C" n="50"/>pro obiecto. De istis actibus primi generis 
+          <lb ed="#C" n="51"/>id est qui sunt factibiles in instanti / non est 
+          <lb ed="#C" n="52"/>difficultas quin macula pure omissionis 
+          con<lb ed="#C" n="53" break="no"/>trahatur in instanti. Difficultas ergo 
+          rema<lb ed="#C" n="54" break="no"/>net de operationibus non factibilibus in 
+          in<lb ed="#C" n="55" break="no"/>stanti: sed in tempore vt est operatio 
+          dicen<lb ed="#C" n="56" break="no"/>di horas / &amp; suppono gratia exempli quod requi 
+          <lb ed="#C" n="57"/>ratur dimidia hora ad dicendum illas / itaquod 
+          <lb ed="#C" n="58"/>breuius tempus non sufficeret ad dicendum 
+          <lb ed="#C" n="59"/>eo modo quo tenetur aliquis dicere: &amp; illa 
+          <lb ed="#C" n="60"/>dimidia hora siti a. &amp; omittat. an sortes 
+          pec<lb ed="#C" n="61" break="no"/>cauerit pecato omissionis in instanti inchoatiuo / 
+          vf<lb ed="#C" n="62" break="no"/>ininstanti terminatiuo: vr in instanti continuatiuo / 
+          vf<lb ed="#C" n="63" break="no"/>intempore / hoc est in illa dimidia hora / &amp; in 
+          nul<lb ed="#C" n="64" break="no"/>lo instanti illius. Non videtur quod in instan 
+          <lb ed="#C" n="65"/>ti inchoatiuo: quia non tenetur pro illo 
+          in<lb ed="#C" n="66" break="no"/>stanti dicere. ergo omissio pro illo 
+          instanti<lb ed="#C" n="67" break="no"/>non est peccatum. &amp; similiter dicendum 
+          de<lb ed="#C" n="68" break="no"/>aliis instantibus: ergo videtur quod pro tali 
+          di<lb ed="#C" n="69" break="no"/>midia hora peccet omissiue. Dices / tenetur 
+          <lb ed="#C" n="70"/>in instanti inchoatiuo habere velle 
+          dicendi<lb ed="#C" n="71" break="no"/>formaliter imperatiuum &amp; efficax: &amp; tunc 
+          <lb ed="#C" n="72"/>si habeat necessario necessitate consequentie 
+          <lb ed="#C" n="73"/>incipiet dicere horas. Contra / si immediate 
+          <lb ed="#C" n="74"/>post illud instans inchoatiuum incipiat 
+          di<lb ed="#C" n="75" break="no"/>cere horas / illas dicet in tali dimidia hora: 
+          <lb ed="#C" n="76"/>ergo non omisit in illo instanti inchoatiuo: 
+          <lb ed="#C" n="77"/>nec potest omittere vt videtur / quia post 
+          il<lb ed="#C" n="78" break="no"/>lud instans potest inchoare &amp; finire ande vltimum 
+          <lb ed="#C" n="79"/>instans dimidie hore. Maior difficultas 
+          es<lb ed="#C" n="80" break="no"/>set si daretur minimum temariseus in quo non 
+          pos<lb ed="#C" n="81" break="no"/>set talis operatio fieri puta in isto non praest / &amp; 
+          <lb ed="#C" n="82"/>in quolibet maiori posset: sit sortes ad 
+          ima<lb ed="#C" n="83" break="no"/>ginationem ane meridiem tenetur dicere 
+          ho<lb ed="#C" n="84" break="no"/>ras / &amp; dimidia hora non sufficit quocum que 
+          ten<lb ed="#C" n="85" break="no"/>pore dato / ante instans inchoatiuum vltime 
+          di<lb ed="#C" n="86" break="no"/>midie hore non peccat peccato omissionis: quia 
+          <lb ed="#C" n="87"/>post illud temriseus potest inchoare &amp; finire ante 
+          meri<lb ed="#C" n="88" break="no"/>diem / quia post illdinstans sequitur tempors maius quam 
+          di<lb ed="#C" n="89" break="no"/>midia hora / &amp; quodlibet tale sufficit. Dicit 
+          Al<lb ed="#C" n="90" break="no"/>tissio. quod primo omittit in instanti in quo est 
+          <lb ed="#C" n="91"/>impossibilitatus ad dicendum scilicet in instam 
+          <lb ed="#C" n="92"/>ti inchoatiuo secunde dimidie hore: in illo prinmo 
+          <pb ed="#P" n="181"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>contrahit culpam: &amp; primo verum est dicere quod est em 
+          pec<lb ed="#C" n="2" break="no"/>cato in instanti primo in quo primo est impossibilitatus 
+          <lb ed="#C" n="3"/>vt dicat horas. ido quantum ad hoc secundum Altissio. 
+          <lb ed="#C" n="4"/>si detur minimum temriseus non sufficiens / ita quod quod libet 
+          <lb ed="#C" n="5"/>maius sufficiet: tunc est in culpa omissi omnis instanti 
+          <lb ed="#C" n="6"/>inchoante illud minimunthpriseus. Sed ponatur quod 
+          dimi<lb ed="#C" n="7" break="no"/>dia hora sufficit: &amp; nullum minus tmristus: quaeritur quando 
+          <lb ed="#C" n="8"/>est in culpa omissionis? dico quod quando talis operatio 
+          <lb ed="#C" n="9"/>requritur certum temriseus ininstanti inchoatiuo talis temporis 
+          <lb ed="#C" n="10"/>adhuc non omittit: sed sper post hoc 
+          omittee<lb ed="#C" n="11" break="no"/>quia pr quamlibet parte temporis obligatur ad vnam partem 
+          <lb ed="#C" n="12"/>illius operationis. &amp; sic omittet secund an quod 
+          <lb ed="#C" n="13"/>negliget successiue / &amp; aggrauatur suum 
+          pec<lb ed="#C" n="14" break="no"/>catum successiue vsque ad finem dimidie 
+          ho<lb ed="#C" n="15" break="no"/>re in qua totaliter terminatur omissio. 
+          <lb ed="#C" n="16"/>TMelius est dicere quod datur minimum 
+          tem<lb ed="#C" n="17" break="no"/>pus in quo potest dicere horas: quia dando 
+          <lb ed="#C" n="18"/>maximum quod non / esset difficile responde 
+          <lb ed="#C" n="19"/>re quante grauitatis esset omissio sortis si 
+          di<lb ed="#C" n="20" break="no"/>ceret de horis quantum potest in ista dimidia 
+          ho<lb ed="#C" n="21" break="no"/>ra. &amp; videtur quod nihil omitteret quia sit vnum 
+          <lb ed="#C" n="22"/>verbum istud successiue profertur: ergo 
+          requi<lb ed="#C" n="23" break="no"/>rit aliquod tempus ad istud proferendum: &amp; 
+          <lb ed="#C" n="24"/>vltra: ergo alterum non fuit maximum 
+          tem<lb ed="#C" n="25" break="no"/>pus in quo non potuit dicere horas: quia in 
+          <lb ed="#C" n="26"/>aliquo maiore non potuit. &amp; propterea 
+          re<lb ed="#C" n="27" break="no"/>linquenda est opinio Alcissiodorensis. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

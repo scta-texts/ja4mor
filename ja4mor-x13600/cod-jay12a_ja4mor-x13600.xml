@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="86"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x13600"><!-- moralia-t2q1 -->
+        <head xml:id="ja4mor-x13600-Hd1e101">Caput 1</head>
+        <head xml:id="ja4mor-x13600-Hd1e103" type="question-title">De differentia inter theologales et morales virtutes</head>
+        <p xml:id="ja4mor-x13600-d1e106">
+          <lb ed="#C" n="91"/>¶ Tractatus Secundus. De differentia inter 
+          <lb ed="#C" n="92"/>theologales &amp; morales virtutes. Cap id i.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e113">
+          <pb ed="#P" n="87"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>SEquitur de differentia in 
+          <lb ed="#C" n="2"/>ter virtutes theologales 
+          <lb ed="#C" n="3"/>&amp; humanas. Et pro 
+          decla<lb ed="#C" n="4" break="no"/>ratione notandum quod 
+          vir<lb ed="#C" n="5" break="no"/>tus prima sui diuisione 
+          di<lb ed="#C" n="6" break="no"/>uiditur in virtutem huma 
+          <lb ed="#C" n="7"/>nam &amp; in theologicam 
+          <lb ed="#C" n="8"/>siue supernaturalem. Notandum praeterea quod multe 
+          <lb ed="#C" n="9"/>differentie solent ponia doctoribus inter 
+          vir<lb ed="#C" n="10" break="no"/>tutes theologas: &amp; humanas. Vnde sanctus 
+          <lb ed="#C" n="11"/>Tho. prima secunde questione. lxii. ponit tres 
+          <lb ed="#C" n="12"/>differentias inter illas. Prima. virtus humana 
+          <lb ed="#C" n="13"/>et de obiecto creato / theologica de obiedo 
+          <lb ed="#C" n="14"/>increato scilicet de deo. Secunda. Virtutes 
+          <lb ed="#C" n="15"/>humane generantur in nobis ex actibus 
+          pro<lb ed="#C" n="16" break="no"/>priis: sed theologice a deo producuntur &amp; 
+          <lb ed="#C" n="17"/>infunduntur. Tertia differentia. quod sint ponen 
+          <lb ed="#C" n="18"/>de virtutes humane hoc habetur per ratio 
+          <lb ed="#C" n="19"/>nem naturalem: sed quod sint ponende virtutes 
+          <lb ed="#C" n="20"/>theologice solum habemus ex reuelatione 
+          <lb ed="#C" n="21"/>sacre scripturec &amp; per nullam rationem siue 
+          <lb ed="#C" n="22"/>experientiam potest probari quod sint 
+          ponen<lb ed="#C" n="23" break="no"/>di habitus infusi: sed solum ex auctoritate 
+          <lb ed="#C" n="24"/>scripture &amp; reuelantis. Vnde quantum ad 
+          secun<lb ed="#C" n="25" break="no"/>dam differentiam dicit Occham in tertio quod 
+          <lb ed="#C" n="26"/>virtus theologica dupliciter capitur. Vno 
+          <lb ed="#C" n="27"/>modo specialissime pro virtute habente deum 
+          <lb ed="#C" n="28"/>pro obiecto &amp; ab ipso solo deo nobis 
+          infu<lb ed="#C" n="29" break="no"/>sa. Et sic secundum ponentes spem 
+          acquisi<lb ed="#C" n="30" break="no"/>tam non esset virtus theologica. Alio modo 
+          <lb ed="#C" n="31"/>pro virtute habente deum pro obiecto 
+          siue<lb ed="#C" n="32" break="no"/>sit infusa a solo deo siue a nobis genita per 
+          <lb ed="#C" n="33"/>actus nrnos. &amp; sic spes / fides / &amp; charitas 
+          ac<lb ed="#C" n="34" break="no"/>quisite sunt virtutes theologice. Alie autem 
+          <lb ed="#C" n="35"/>virtutes que habent obiectum creatum 
+          vo<lb ed="#C" n="36" break="no"/>cantur humane.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e198">
+          ¶ Circa hanc differentiam 
+          <lb ed="#C" n="37"/>est difficultas. &amp; arguitur sic. sapientia 
+          poni<lb ed="#C" n="38" break="no"/>tur inter virtutes humanas: puta inter 
+          habi<lb ed="#C" n="39" break="no"/>tus intellectuales: &amp; tamen habet deum 
+          pro<lb ed="#C" n="40" break="no"/>obiecto / quia considerat primam causam: &amp; 
+          <lb ed="#C" n="41"/>res altissimas. ergo illa differentia posita in 
+          <lb ed="#C" n="42"/>ter illas (quia theologica habet deum / 
+          hu<lb ed="#C" n="43" break="no"/>mana vero virtus habet obiectum creatum) 
+          <lb ed="#C" n="44"/>non est bene posita.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e219">
+          ¶ ltem. spes habet quid 
+          <lb ed="#C" n="45"/>creatum pro obiecto. ergo illa ratio 
+          distin<lb ed="#C" n="46" break="no"/>ctionis non est sufficiens ex parte obiecti crea¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ti &amp; increati. Antecedens patet. spes habet 
+          <lb ed="#C" n="48"/>beatitudinem &amp; gtatiam pro obiecto: &amp; 
+          ta<lb ed="#C" n="49" break="no"/>lia sunt creata. igitur. Quantum ad primum 
+          <lb ed="#C" n="50"/>dicit Thomas. quod deus dupliciter potest esse 
+          <lb ed="#C" n="51"/>obiectum alicuius virtutis. Vno modo se 
+          <lb ed="#C" n="52"/>cundum aliquam rationem que nostram 
+          na<lb ed="#C" n="53" break="no"/>turalem cognitionem transcendit. Alio 
+          mo<lb ed="#C" n="54" break="no"/>do deus potest esse obiectum alicuius 
+          vir<lb ed="#C" n="55" break="no"/>tutis secundum aliquam rationem que non 
+          <lb ed="#C" n="56"/>transcendit intellectionem nostram natura 
+          <lb ed="#C" n="57"/>lem. Vnde notum est quod ex vi nostri intelle 
+          <lb ed="#C" n="58"/>ctus per rationes naturales possumus deue 
+          <lb ed="#C" n="59"/>nire in aliqualem cognitionem dei quod sit 
+          su<lb ed="#C" n="60" break="no"/>prema causa&amp; prima ceteras causas mouens. 
+          <lb ed="#C" n="61"/>tunc dicit Tho. quod ille habitus habens deum 
+          <lb ed="#C" n="62"/>pro obiecto qui non transcendit nostram 
+          co<lb ed="#C" n="63" break="no"/>gnitionem non est virtus theolo gica sed 
+          hu<lb ed="#C" n="64" break="no"/>mana. &amp; sic sapientia que pro conitur a philo. 
+          <lb ed="#C" n="65"/>intellectualis virtus considerat diuina 
+          secun<lb ed="#C" n="66" break="no"/>dum quod sunt inuestigalia ratione humana. 
+          <lb ed="#C" n="67"/>sed theologica virtus est circa ea secundum 
+          <lb ed="#C" n="68"/>quod rationem humanam excedunt. vt 
+          quan<lb ed="#C" n="69" break="no"/>do deus consideratur sub ratione beatifica 
+          <lb ed="#C" n="70"/>toris ita quod intellectus non potest 
+          pertinge<lb ed="#C" n="71" break="no"/>re ex ratione naturali: tunc talis habitus est 
+          <lb ed="#C" n="72"/>theologica virtus. Sed per oppositum 
+          dici<lb ed="#C" n="73" break="no"/>tur humana quia est de obiecto creato vel 
+          in<lb ed="#C" n="74" break="no"/>creato quod secundum rationem naturalem 
+          <lb ed="#C" n="75"/>non excedit intelligentiam nostram. &amp; sic 
+          <lb ed="#C" n="76"/>sapientia est virtus humana. &amp; loquimur 
+          de<lb ed="#C" n="77" break="no"/>sapientia virtute: &amp; non de sapientia 
+          dono<lb ed="#C" n="78" break="no"/>Cltem cum arguitur. spes est de obiecto 
+          crea<lb ed="#C" n="79" break="no"/>to. sanctus Tho. &amp; sanctus Bonauem. intertio 
+          di<lb ed="#C" n="80" break="no"/>stingunt illam. vel de obiecto creato id est obiecto 
+          <lb ed="#C" n="81"/>materiali: &amp; sic concedo / quia est de beatitudine 
+          <lb ed="#C" n="82"/>&amp; grtia. vel de obiecto creato tanquam de 
+          obie<lb ed="#C" n="83" break="no"/>cto principali id est tamquam de illo quod est ratio 
+          mo<lb ed="#C" n="84" break="no"/>uens voluntatem ad volendum / &amp; sic nego 
+          <lb ed="#C" n="85"/>Vnde spes partialiter terminatur ad 
+          beatitu<lb ed="#C" n="86" break="no"/>dinem formalem / sed ad illam sub tali ratio 
+          <lb ed="#C" n="87"/>ne nobis conferendam propter merita. llld 
+          <lb ed="#C" n="88"/>est obiectum formale quare desideramus bea 
+          <lb ed="#C" n="89"/>titudinem. vnde Tho. sic dicit / tamen sub 
+          <lb ed="#C" n="90"/>aliis verbis puta quod sub aliis 
+          considerationi<lb ed="#C" n="91" break="no"/>bus spes est de beatitudine in ordine ad dcum 
+          <lb ed="#C" n="92"/>tanquam vltimum finem &amp; tanquam conferentem 
+          <pb ed="#P" n="88"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>beatitudinem: &amp; sic habet deum pro 
+          obie<lb ed="#C" n="2" break="no"/>cto: &amp; hoc sufficit ad virtutem theologicam. 
+        </p>
+        <p xml:id="ja4mor-x13600-d1e336">
+          <lb ed="#C" n="3"/>¶ Contra. latria habet deum pro obiecto. 
+          <lb ed="#C" n="4"/>nam actus latrie est honor exhibitus deo: &amp; 
+          <lb ed="#C" n="5"/>cum hoc habet aliquid creatum scilicet 
+          cul<lb ed="#C" n="6" break="no"/>tum exteriorem: &amp; propterea vocatur 
+          vir<lb ed="#C" n="7" break="no"/>tus humana. vnde actus latrie exteriores sunt 
+          <lb ed="#C" n="8"/>genufectiones / &amp; signa similia exteriora in 
+          <lb ed="#C" n="9"/>recognitionem supremi dominii. Similiter 
+          <lb ed="#C" n="10"/>obedientia habet deum precipientem &amp; cum 
+          <lb ed="#C" n="11"/>hoc illud quod precipitur quod est aliquid 
+          <lb ed="#C" n="12"/>creatum. igitur si spes habeat deum pro 
+          ob<lb ed="#C" n="13" break="no"/>iecto &amp; aliquid creatum: nihilominus 
+          debe<lb ed="#C" n="14" break="no"/>bit esse virtus moralis humana &amp; non 
+          theo<lb ed="#C" n="15" break="no"/>logica.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e367">
+          ¶ Ad hoc dicit scilicet Bonauentura dans 
+          <lb ed="#C" n="16"/>talem differentiam: quod nunquam virtus theo 
+          lo<lb ed="#C" n="17" break="no"/>gica habet actum exteriorem pro obiecto 
+          si<lb ed="#C" n="18" break="no"/>cut moralis virtus. Alia differentia. virtus 
+          <lb ed="#C" n="19"/>theologica habet deum pro obiecto 
+          secun<lb ed="#C" n="20" break="no"/>dum rationem transendentem nostram 
+          cogni<lb ed="#C" n="21" break="no"/>tionem naturalem / sed humana habet quid 
+          <lb ed="#C" n="22"/>creatum vel increatum secundum rationem 
+          <lb ed="#C" n="23"/>non transendentem nostram intelligentiam. 
+          <lb ed="#C" n="24"/>Item virtus humana aliquando habet 
+          ope<lb ed="#C" n="25" break="no"/>rationem exteriorem pro obiecto / 
+          theologi<lb ed="#C" n="26" break="no"/>ca habet deum siue aliquid non operabile 
+          a<lb ed="#C" n="27" break="no"/>nobis. Tertia differentia. virtus humana est 
+          <lb ed="#C" n="28"/>inter extremitates duas / scilicet inter 
+          super<lb ed="#C" n="29" break="no"/>abundantiam &amp; defectum / sed theologica 
+          <lb ed="#C" n="30"/>nunquam est inter superabundantiam &amp; defectum. 
+        </p>
+        <p xml:id="ja4mor-x13600-d1e402">
+          <lb ed="#C" n="31"/>¶ Dices. spes habet duas extremitates scilicet 
+          prae<lb ed="#C" n="32" break="no"/>sumptionem: puta sperare beatitudinem 
+          si<lb ed="#C" n="33" break="no"/>ne meritis. &amp; desperationem scilicet desperare 
+          de<lb ed="#C" n="34" break="no"/>dei misericordia: ideo habet 
+          superabundan<lb ed="#C" n="35" break="no"/>tiam &amp; defectum / ergo tertia differentia est 
+          <lb ed="#C" n="36"/>minus bene posita.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e418">
+          ¶ Respoedetur quod 
+          dupli<lb ed="#C" n="37" break="no"/>citer intelligitur aliquam virtutem esse inter 
+          <lb ed="#C" n="38"/>duo extrema. vno moo ex parte obiecti 
+          prin<lb ed="#C" n="39" break="no"/>cipalis. vt temperantia puta velle comedere 
+          <lb ed="#C" n="40"/>&amp; bibere secundum quod recta ratio dictat: est 
+          <lb ed="#C" n="41"/>incer duo obiecta scilicet velle comedere plus quam 
+          <lb ed="#C" n="42"/>dictat ratio: tale est extremum vnum ratione 
+          <lb ed="#C" n="43"/>obiecti per superabundantiam. similiter velle 
+          <lb ed="#C" n="44"/>minus comedere &amp; bibere quam recta ratio dictat: 
+          <lb ed="#C" n="45"/>est aliqm extremum ratione obiecti in deficiendo: &amp; sic 
+          <lb ed="#C" n="46"/>virtus moralis hent extrema siue est inter extre¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ma ex parte obiecti. Alio moo contingitaliquam 
+          <lb ed="#C" n="48"/>virtutem ese inter duo extrema non ratione 
+          ob<lb ed="#C" n="49" break="no"/>iecti / sed propter defectum alicuius circunstan 
+          <lb ed="#C" n="50"/>tie quam illa virtus siue potentia debet 
+          assu<lb ed="#C" n="51" break="no"/>mere in eliciendo suos actus. vt sortesp actus 
+          <lb ed="#C" n="52"/>spei sperat beatitudinem sine meritis / talis 
+          ac<lb ed="#C" n="53" break="no"/>tus est vitiosus non per hoc quod nimis innititur 
+          <lb ed="#C" n="54"/>deo / vel quia est nimis intem sus / cum homo 
+          <lb ed="#C" n="55"/>non possit nimis intense sperare. sed ideo est 
+          <lb ed="#C" n="56"/>vitiosus: quia omittit circunstantiam quam 
+          <lb ed="#C" n="57"/>assumere debet in sperando. ideo hoc non 
+          <lb ed="#C" n="58"/>est propter obiectum vel propter defectum 
+          <lb ed="#C" n="59"/>vel propter superabundantiam / sed pro pterea 
+          <lb ed="#C" n="60"/>quia omittit circunstantiam quam debet 
+          as<lb ed="#C" n="61" break="no"/>sumere: &amp; sic resolutorie ponuntur tres 
+          dif<lb ed="#C" n="62" break="no"/>ferentie inter theologicam &amp; moralem 
+          vir<lb ed="#C" n="63" break="no"/>tutem. Prima: ratione obiecti. Secunda. 
+          ra<lb ed="#C" n="64" break="no"/>tione operationis exterioris. Tertia / vna est in 
+          <lb ed="#C" n="65"/>ter extrema ratione obiecti id est superabundam 
+          <lb ed="#C" n="66"/>tiam &amp; defectum / altera vero non.
+        </p>
+        <p xml:id="ja4mor-x13600-d1e488">
+          ¶ 
+          Contra<lb ed="#C" n="67" break="no"/>ergo eadem virtus erit moralis &amp; 
+          theologi<lb ed="#C" n="68" break="no"/>ca saltem tenendo quod idem actus est medii&amp; 
+          <lb ed="#C" n="69"/>finis. vt volitio dandi elemosinam propter 
+          <lb ed="#C" n="70"/>deum / habet pro obiecto aliquid creatum &amp; 
+          <lb ed="#C" n="71"/>increatum. Dicit occham / non esse 
+          inconue<lb ed="#C" n="72" break="no"/>niens quod eadem virtus secundum diuersa 
+          ob<lb ed="#C" n="73" break="no"/>iecta sit moralis &amp; theologica. immo ipse 
+          oc<lb ed="#C" n="74" break="no"/>cham habet concedere quod omnis actus 
+          intrin<lb ed="#C" n="75" break="no"/>sece bonus est virtus moralis &amp; theologica. 
+          <lb ed="#C" n="76"/>TVirtutes theologice non distinguntur ab 
+          <lb ed="#C" n="77"/>humanis penes obiecta / quia assensns fidei 
+          <lb ed="#C" n="78"/>creaturam solum habet pro obiecto puta 
+          pro<lb ed="#C" n="79" break="no"/>positionem cuius nulla pars deum 
+          represen<lb ed="#C" n="80" break="no"/>tat / vt hec / antichristus erit: forte diceretur quod 
+          <lb ed="#C" n="81"/>assensus eius non est fides: sed solum 
+          assen<lb ed="#C" n="82" break="no"/>sus huius antichristus erit est adeo reuelata. 
+          <lb ed="#C" n="83"/>dato quod hoc esset verum actus ille non 
+          habe<lb ed="#C" n="84" break="no"/>ret deum magis pro obiecto quam actus iste / 
+          vo<lb ed="#C" n="85" break="no"/>lo dare elemosinam pauperi propter deum. 
+          <lb ed="#C" n="86"/>quicquid sit de hac materia videtur quod non 
+          <lb ed="#C" n="87"/>sit alicuius modus dicendi nisi quod 
+          distingun<lb ed="#C" n="88" break="no"/>tur sic actus theologi ab actibus humanis: 
+          <lb ed="#C" n="89"/>quia regular iter habent deum pro obiecto 
+          <lb ed="#C" n="90"/>materiali saltem precipui actus habent deum 
+          <lb ed="#C" n="91"/>pro obiecto non sub ratione humana sed 
+          su<lb ed="#C" n="92" break="no"/>pernaturali secus est de actibus humanis. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="89"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x14050"><!-- moralia-t2q2 -->
+        <head xml:id="ja4mor-x14050-Hd1e101">Caput 2</head>
+        <head xml:id="ja4mor-x14050-Hd1e103" type="question-title">De ordine virtutum theologalium</head>
+        <p xml:id="ja4mor-x14050-d1e106">
+          <pb ed="#P" n="89"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ De ordine virtutum <sic>theologalium</sic>. Cap. II.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e117">
+          <lb ed="#C" n="2"/>QVeritur consequenter de ordine 
+          <lb ed="#C" n="3"/>earundem virtutum theologalium: 
+          <lb ed="#C" n="4"/>&amp; imprimis non loquimur de 
+          or<lb ed="#C" n="5" break="no"/>dine perfectionis: quia notum est in 
+          <lb ed="#C" n="6"/>illo ordine quod charitas est peiot id est perfectior: 
+          <lb ed="#C" n="7"/>&amp; precedit fidem &amp; spem eo quod ille per 
+          cha<lb ed="#C" n="8" break="no"/>ritatem formantur. vt dicit. S. Tho. prima 
+          <lb ed="#C" n="9"/>secunde. qu. lx vi. arti. vi. Sed est questio de 
+          or<lb ed="#C" n="10" break="no"/>dine generationis. vnde dupliciter 
+          intelli<lb ed="#C" n="11" break="no"/>gitur quod sit ordo inter virtutes. Vno modo 
+          <lb ed="#C" n="12"/>quantum ad habitus infusos. Alio modo quantum 
+          <lb ed="#C" n="13"/>ad actus earum: ita quod actus vnius necessario 
+          <lb ed="#C" n="14"/>precedat actum alterius. qQuantum ad primum / 
+          <lb ed="#C" n="15"/>puta deordine inter habitus sit talis 
+          proposi<lb ed="#C" n="16" break="no"/>tio. Nullus est ordo generationis siue 
+          pro<lb ed="#C" n="17" break="no"/>ductionis inter habitus infusos. Patet / 
+          isti<lb ed="#C" n="18" break="no"/>infusi habitus simul infunduntur in 
+          baptis<lb ed="#C" n="19" break="no"/>mate. Vnde quacito est perfectum baptisma in 
+          <lb ed="#C" n="20"/>instanti terminante prolationem verborum 
+          <lb ed="#C" n="21"/>cum ablutione infunduntur simul isti tres 
+          habi<lb ed="#C" n="22" break="no"/>tus: scilicet fides / spes / &amp; charitas: nec vnus 
+          <lb ed="#C" n="23"/>coagit ad productionem alterius: quia creantur 
+          <lb ed="#C" n="24"/>a solo deo. Ideo quantum ad generationem 
+          habi<lb ed="#C" n="25" break="no"/>tuum nullus est ordo inter eos. Quo simul 
+          infun<lb ed="#C" n="26" break="no"/>dantur habetur ex fide prime ad corin. xiii. 
+          tria<lb ed="#C" n="27" break="no"/>hec maior horum est charitas: sed non 
+          habe<lb ed="#C" n="28" break="no"/>tur auctoritas expressa quod infundantur in 
+          ba<lb ed="#C" n="29" break="no"/>ptismate: sed ex multis auctoritatibus 
+          scrip<lb ed="#C" n="30" break="no"/>ture hoc deduci potest: quarum vna est. 
+          impossi<lb ed="#C" n="31" break="no"/>bile est sine fide placere deo. Alia charitas 
+          <lb ed="#C" n="32"/>diuidit filios regni &amp; perditionis.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e187">
+          ¶ 
+          Diffi<lb ed="#C" n="33" break="no"/>cultas: an maneant fides / &amp; spes quando non 
+          ma<lb ed="#C" n="34" break="no"/>net charitas. Videtur quod sic. vt dicit probabilior 
+          <lb ed="#C" n="35"/>opinio secunda secunde. qu. xliiii. arti. iiii. ad 
+          <lb ed="#C" n="36"/>primum. Aliquando manet charitas: quando non 
+          <lb ed="#C" n="37"/>manent fides &amp; spes: vt in beatitudine. sed 
+          <lb ed="#C" n="38"/>difficultas est modo. vtrum aliquando infundam 
+          <lb ed="#C" n="39"/>tur fides &amp; spes quando non infunditur charitas. 
+          <lb ed="#C" n="40"/>&amp; vtrum aliquando infundatur charitas: quando 
+          <lb ed="#C" n="41"/>non infunduntur fides &amp; spes.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e210">
+          ¶ Quantum 
+          <lb ed="#C" n="42"/>ad primum / videtur quod sic. Nam baptisatus 
+          po<lb ed="#C" n="43" break="no"/>nens obicem per mortale / vt per luxuriam vel 
+          <lb ed="#C" n="44"/>auariciam: in illo non infuditur charitas: &amp; 
+          ta<lb ed="#C" n="45" break="no"/>men infunduntur fides &amp; spes. quod proba 
+          <lb ed="#C" n="46"/>tur: quia est fidelis: &amp; non ponit obicem per¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>infidelitatem: &amp; est baptisatus. Ideo est fide 
+          <lb ed="#C" n="48"/>lis: &amp; per consequens habuit fidem infusam. 
+          <lb ed="#C" n="49"/>insuper auaricia / vel luxuria non est 
+          deme<lb ed="#C" n="50" break="no"/>ritorium fidei vel spei. igitur non est obex. 
+          <lb ed="#C" n="51"/>ergo infunditur fides &amp; spes non infusa 
+          cha<lb ed="#C" n="52" break="no"/>ritate. De secundo quod possit infundi charitas 
+          <lb ed="#C" n="53"/>de lege clarum est. quod sic probatur. 
+          par<lb ed="#C" n="54" break="no"/>uulus baptisatus in instanti terminante 
+          pro<lb ed="#C" n="55" break="no"/>lationem verborum sacramenti baptismi moriatur 
+          <lb ed="#C" n="56"/>tunc huic anime infunditur charitas: quia est saluata 
+          <lb ed="#C" n="57"/>&amp; non infunduntur fides vel spes: quia in hoc instam 
+          <lb ed="#C" n="58"/>ti primo est in charitate: &amp; non rea alicuius 
+          pe<lb ed="#C" n="59" break="no"/>ne soluende in purgatorio: quia non peccauit: 
+          <lb ed="#C" n="60"/>ergo est saluata. vnde fides &amp; spes 
+          euacuan<lb ed="#C" n="61" break="no"/>tur in patria: &amp; per consequens infunditur 
+          <lb ed="#C" n="62"/>charitas sine fide &amp; spe.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e260">
+          ¶ Quantum ad 
+          pri<lb ed="#C" n="63" break="no"/>mum / aliqui dicunt in tali infunditur fides &amp; 
+          <lb ed="#C" n="64"/>spes: quia talis est fidelis. ergo habet fidem. 
+          <lb ed="#C" n="65"/>Opinio tamen opposita videtur 
+          probabi<lb ed="#C" n="66" break="no"/>lior quam insequitur Sanctus Tomas / quod 
+          <lb ed="#C" n="67"/>nunquam infunduntur fides / &amp; spes / de nouo 
+          <lb ed="#C" n="68"/>quin infundatur charitas: bene tamen 
+          conseruan<lb ed="#C" n="69" break="no"/>tur sine charitate. Probatur. deus non dat 
+          ho<lb ed="#C" n="70" break="no"/>mini sibi ingrato dona tam excellentissima 
+          <lb ed="#C" n="71"/>sicut sunt fides / &amp; spes infuse. Contra / talis 
+          <lb ed="#C" n="72"/>est fidelis. distinguo vel ab habitu fidei 
+          in<lb ed="#C" n="73" break="no"/>fuse: &amp; sic nego. vel fidelis id est haenes caracterem 
+          <lb ed="#C" n="74"/>fidelium. vel potest esse fidelis ab 
+          habitufi<lb ed="#C" n="75" break="no"/>dei acqusite: &amp; sic conceditur. Ad aliud / 
+          fi<lb ed="#C" n="76" break="no"/>des &amp; spes non perduntur per mortale. ergo 
+          <lb ed="#C" n="77"/>non ponit obicem infusioni: nego 
+          consequen<lb ed="#C" n="78" break="no"/>tiam. Nam vnumquodque mortale est sufficiens 
+          <lb ed="#C" n="79"/>ponere obicem infusioni / sed vt perdantur 
+          <lb ed="#C" n="80"/>fides &amp; spes sola infidelitas &amp; desperatio 
+          suf<lb ed="#C" n="81" break="no"/>ficit. Qerum ad secundum in casu 
+          infundi<lb ed="#C" n="82" break="no"/>tur parulo charitas quando non 
+          infundun<lb ed="#C" n="83" break="no"/>tur fides &amp; spes. dico quia iam in illo instam 
+          <lb ed="#C" n="84"/>ti est extra statum vie / oportet confiteri quod in 
+          <lb ed="#C" n="85"/>funditur charitas sine fide &amp; spe &amp; nunquam in 
+          <lb ed="#C" n="86"/>alio casu. Resolutio ergo est quod non est ordo 
+          <lb ed="#C" n="87"/>necessario requisitus quantum ad habitus 
+          infu<lb ed="#C" n="88" break="no"/>sos de communi lege: quia simul infundun 
+          <lb ed="#C" n="89"/>tur.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e321">
+          ¶ Sed queritur / an sit aliquis ordo quam 
+          <lb ed="#C" n="90"/>tum ad exercitium actuum: ita quod 
+          necessa<lb ed="#C" n="91" break="no"/>rio actus vnius presupponat actum alteri 
+          <lb ed="#C" n="92"/>us vt vtrum actus spei presupponat actum 
+          <pb ed="#P" n="90"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>fidei &amp; actus charitatis actum fidei &amp; spei. 
+          <lb ed="#C" n="2"/>Et apparet quod sic: quia oportet primo 
+          crede<lb ed="#C" n="3" break="no"/>re quam sperare &amp; amare.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e341">
+          ¶ Quantum ad hoc 
+          di<lb ed="#C" n="4" break="no"/>co primo / ad actus spei &amp; charitatis requiri 
+          <lb ed="#C" n="5"/>tur actus fidei natura preuius vel tempore vt 
+          <lb ed="#C" n="6"/>eliciatur actus de communi lege. Patet / non 
+          <lb ed="#C" n="7"/>potest haberi actus spei &amp; charitatis quin 
+          ha<lb ed="#C" n="8" break="no"/>beatur in intellectu aliquid iudicium practicum 
+          <lb ed="#C" n="9"/>certum &amp; ineuidens: ergo presupponitur 
+          a<lb ed="#C" n="10" break="no"/>ctus fidei in intellectu. consequentia est certa: quia 
+          omne<lb ed="#C" n="11" break="no"/>iudicium certum ineuidens est actus fidei. 
+          an<lb ed="#C" n="12" break="no"/>tecedens patet / ad omnem actum virtutis 
+          requi<lb ed="#C" n="13" break="no"/>ritur iudicium practicum preuium: &amp; de 
+          con<lb ed="#C" n="14" break="no"/>muni lege non potest haberi iudicium euidens 
+          <lb ed="#C" n="15"/>de deo sperando vel amando: sed solum ine 
+          <lb ed="#C" n="16"/>uidens. ideo vt habeatur actus spei requiritur 
+          <lb ed="#C" n="17"/>hoc iudicium. quod beatitudo est nobis 
+          possi<lb ed="#C" n="18" break="no"/>bilis a deo ex meritis. preter hoc requiritur 
+          <lb ed="#C" n="19"/>iudicium practicum quod sperandum est in deum 
+          <lb ed="#C" n="20"/>&amp; istud iudicium est actus fidei. ergo ad 
+          a<lb ed="#C" n="21" break="no"/>ctum spei requiritur actus fidei. Similiter ad 
+          <lb ed="#C" n="22"/>actum charitatis quo diligo deum super 
+          om<lb ed="#C" n="23" break="no"/>nia requritur actus fidei. oportet enim credere 
+          <lb ed="#C" n="24"/>deum esse summe bonum &amp;c.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e389">
+          ¶ Vtrum 
+          pre<lb ed="#C" n="25" break="no"/>uius sit natura actus spei ad actum charitatis. 
+          <lb ed="#C" n="26"/>auctoritas glo. super math. quod sic.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e396">
+          ¶ Contra / 
+          <lb ed="#C" n="27"/>fides sine charitate non placet deo / neque spes 
+          <lb ed="#C" n="28"/>ergo charitas quantum ad actum est magis praeuia. 
+        </p>
+        <p xml:id="ja4mor-x14050-d1e404">
+          <lb ed="#C" n="29"/>¶ Pro isto est notandum quod in nobis est 
+          du<lb ed="#C" n="30" break="no"/>plex amor. Quidam concupiscentie: qui est 
+          im<lb ed="#C" n="31" break="no"/>perfectus: &amp; nihil aliud est quam amor quo amo 
+          <lb ed="#C" n="32"/>rem non vt velim in ea aliquod esse bonum: sed 
+          <lb ed="#C" n="33"/>volo bonum quod ipsa habet in esse mihi vel 
+          <lb ed="#C" n="34"/>alteri / vt sortes vult vinum: non quia vult 
+          dul<lb ed="#C" n="35" break="no"/>cedinem in esse vino sed in esse sibi &amp; eam 
+          per<lb ed="#C" n="36" break="no"/>cipere / talis amor vocatur concupiscentie. 
+          <lb ed="#C" n="37"/>Alius est amor amicitie quo volo bonitatem 
+          <lb ed="#C" n="38"/>in esse rei siue inde aliquid accidat mihi siue 
+          <lb ed="#C" n="39"/>non. &amp; iste amor amicitie proprie est 
+          charita<lb ed="#C" n="40" break="no"/>tiuus: &amp; amor concupiscentie si sit adequate 
+          <lb ed="#C" n="41"/>concupiscentie presupponit amorem 
+          ami<lb ed="#C" n="42" break="no"/>citie. Exemplum de amore amicitie / vt sortes 
+          <lb ed="#C" n="43"/>vult platonem esse virtuosum vel habere 
+          di<lb ed="#C" n="44" break="no"/>uitias: est amor amicitie platonis. Vnde 
+          con<lb ed="#C" n="45" break="no"/>sequenter dicit sanctus Thomas / ex hoc quod 
+          <lb ed="#C" n="46"/>deus promisit nobis bona: &amp; speramus ha¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>bere illa mediante suo auxilio diligimus illum 
+          <lb ed="#C" n="48"/>ita pari forma ex hoc quod speramus nos 
+          con<lb ed="#C" n="49" break="no"/>sequi beatitudinem nobis a deo promissam 
+          <lb ed="#C" n="50"/>incitamur ad diligendum deum: ergo actus spei: 
+          <lb ed="#C" n="51"/>puta desiderium est prius: &amp; introducit actum 
+          <lb ed="#C" n="52"/>charitatis sicut timor introducit charitatem. 
+        </p>
+        <p xml:id="ja4mor-x14050-d1e461">
+          <lb ed="#C" n="53"/>¶ Contra / actus spei est desiderium quo 
+          desi<lb ed="#C" n="54" break="no"/>deramus deum nobis / vel passio causata 
+          ex<lb ed="#C" n="55" break="no"/>illo desiderio. vel tale desiderium quo desi 
+          <lb ed="#C" n="56"/>dero causatur ex amore dei: vel ex amore mei. 
+          <lb ed="#C" n="57"/>Si primum: ergo actus charitatis est preuius 
+          <lb ed="#C" n="58"/>ad actum spei. Si secundum: ergo iste actus 
+          vi<lb ed="#C" n="59" break="no"/>detur esse malus: quia amo deum propter me: 
+          <lb ed="#C" n="60"/>ergo implicat contradictionem actum spei 
+          in<lb ed="#C" n="61" break="no"/>fuse esse preuium natura vel tempore ad 
+          a<lb ed="#C" n="62" break="no"/>ctum charitantis. &amp; hoc est fortissimum 
+          argu<lb ed="#C" n="63" break="no"/>mentum contra hanc opinionem. Dico ad 
+          <lb ed="#C" n="64"/>argumentum: quod actus spei est prior ad minus 
+          <lb ed="#C" n="65"/>natura ad actum charitatis. &amp; cum arguitur: 
+          <lb ed="#C" n="66"/>vel talis actus sperandi siue spes causatur 
+          ex<lb ed="#C" n="67" break="no"/>amore mei: &amp; talis actus est malus: quia non 
+          <lb ed="#C" n="68"/>est relatus in finem. Dicit Gabriel in tertio 
+          <lb ed="#C" n="69"/>quod oportet fateri quod primus actus spei non est 
+          <lb ed="#C" n="70"/>virtuosus: sed actus indifferens tenendo quod 
+          <lb ed="#C" n="71"/>primum actum spei non precedit actus 
+          chari<lb ed="#C" n="72" break="no"/>tatis / oportet concedere quod talis actus est in 
+          <lb ed="#C" n="73"/>differens: quia deest ei circunstantia requisita 
+          <lb ed="#C" n="74"/>secundum eos ad bonum actum moralem / 
+          <lb ed="#C" n="75"/>puta relatio in finem vltimum.
+        </p>
+        <p xml:id="ja4mor-x14050-d1e513">
+          ¶ Contra / 
+          <lb ed="#C" n="76"/>est vsus dei: ergo est malus / &amp; non 
+          indiffe<lb ed="#C" n="77" break="no"/>rens. negatur antecedens. ad probationem 
+          <lb ed="#C" n="78"/>assumo deum propter me. Distinguo: vel 
+          <lb ed="#C" n="79"/>propter me tanquam amatum vt summum 
+          bo<lb ed="#C" n="80" break="no"/>num. &amp; sic negatur. &amp; hoc requiritur ad vsum 
+          <lb ed="#C" n="81"/>dei. ideo quamuis ego amem deum mihi siue 
+          pro<lb ed="#C" n="82" break="no"/>pter me: non tanquam propter finem vltimum 
+          <lb ed="#C" n="83"/>non est vsus dei. Videtur mihi quod non est 
+          ne<lb ed="#C" n="84" break="no"/>cessarium quod primum actum charitatis 
+          pre<lb ed="#C" n="85" break="no"/>cedat actus spoei. Nam possum elicere primam 
+          <lb ed="#C" n="86"/>volitionem qua volo deum esse sumum 
+          bo<lb ed="#C" n="87" break="no"/>num: &amp; consequenter ex illo actu possum 
+          <lb ed="#C" n="88"/>diligere me: &amp; consequenter optare 
+          beatitu<lb ed="#C" n="89" break="no"/>dinem a deo: stat ergo quod primus actus 
+          cha<lb ed="#C" n="90" break="no"/>ritatis precedat / ideo non est necessarium 
+          <lb ed="#C" n="91"/>quod actus spei de necessitate precedat actum 
+          <lb ed="#C" n="92"/>charitatis.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

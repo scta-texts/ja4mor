@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Caput 11</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Caput 11</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="152"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ja4mor-x28037"><!-- moralia-t3c11 -->
+        <head xml:id="ja4mor-x28037-Hd1e101">Caput 11</head>
+        <head xml:id="ja4mor-x28037-Hd1e103" type="question-title">De comparatione graduum temperantie 
+          et continentie in bonitate</head>
+        <p xml:id="ja4mor-x28037-d1e106">
+          <lb ed="#C" n="65"/>¶ De comparatione graduum temperantie 
+          <lb ed="#C" n="66"/>&amp; continentie in bonitate. Cap. XI
+        </p>
+        <p xml:id="ja4mor-x28037-d1e113">
+          <lb ed="#C" n="67"/>Veritur consequenter. Vtrum 
+          gra<lb ed="#C" n="68" break="no"/>dus continentie sit melior quam 
+          gra<lb ed="#C" n="69" break="no"/>dus temperantie. &amp; hanc quelfio 
+          <lb ed="#C" n="70"/>nem tractatscilicet Tho. secunda 
+          secun<lb ed="#C" n="71" break="no"/>de. qu. cly. &amp; buridanus. qu. v. septimi ethico 
+          <lb ed="#C" n="72"/>rum &amp; apparet quod sic: quia qui habet gradum 
+          <lb ed="#C" n="73"/>continentie plus meretur: ergo est melior 
+          <lb ed="#C" n="74"/>gradu tem perantie. consequentia est nota. 
+          <lb ed="#C" n="75"/>antecedens patet: qui habet gradum 
+          conti<lb ed="#C" n="76" break="no"/>nentie agonizat cum certamine id est cum 
+          resi<lb ed="#C" n="77" break="no"/>stentia: quia est passio sensualis rationi 
+          resi<lb ed="#C" n="78" break="no"/>stens: sed temperatus non <sic>agonisat</sic> siue non 
+          <lb ed="#C" n="79"/>operatur cum certamine / quia iam sunt 
+          fe<lb ed="#C" n="80" break="no"/>date passiones: sed operari cum certamine 
+          <lb ed="#C" n="81"/>virtuosius est quam operari sine difficultate: quia 
+          <lb ed="#C" n="82"/>virtus &amp; ars sunt circa difficilia. Vnde quantum 
+          <lb ed="#C" n="83"/>ad hoc melius est esse temperatum in 
+          habitu<lb ed="#C" n="84" break="no"/>quam esse continentem in habitu / &amp; oportet 
+          con<lb ed="#C" n="85" break="no"/>cedere quod melior est habitus in gradu 
+          tempe<lb ed="#C" n="86" break="no"/>rantie quam consimilis habitus in gradu 
+          conti<lb ed="#C" n="87" break="no"/>nentie. patet sic. habitus intensior &amp; ex 
+          plu<lb ed="#C" n="88" break="no"/>ribus actibus bonis genitus semper est 
+          me<lb ed="#C" n="89" break="no"/>lior quando vterque habitus est circa eandem 
+          <lb ed="#C" n="90"/>mater iam: sed circa eandem materiam 
+          acce<lb ed="#C" n="91" break="no"/>ptis duobus habitibus continentie &amp; 
+          tem<lb ed="#C" n="92" break="no"/>perantie / ille qui est temperantie est inten¬ 
+          <pb ed="#P" n="153"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sior &amp; pluribus actibus virtutis genitus: 
+          er<lb ed="#C" n="2" break="no"/>go ceteris aliis paribus est melior illo qui 
+          <lb ed="#C" n="3"/>est in gradu continenti e. Sest est difficultas. vtrum 
+          <lb ed="#C" n="4"/>ille qui operatur ex gradu continentie ceteris 
+          a<lb ed="#C" n="5" break="no"/>liis paribus plus per talem operationem mereatur 
+          <lb ed="#C" n="6"/>&amp; magis virtuosius agat quam ille qui operatur 
+          <lb ed="#C" n="7"/>secundum gradum temperantie. hoc est / an 
+          ope<lb ed="#C" n="8" break="no"/>ratio actualis ab habitu continentie gradus 
+          pro<lb ed="#C" n="9" break="no"/>cedens sit melior illa procedente ab habitu 
+          cemn<lb ed="#C" n="10" break="no"/>perantie gradus. Dicit buridanusquod non. &amp; 
+          <lb ed="#C" n="11"/>ratio eius precipua est. omnis operatio quecumque 
+          <lb ed="#C" n="12"/>dicitur virtuosa in quantum consistit circa bonum 
+          <lb ed="#C" n="13"/>rationis &amp; nunquam est operatio virtuosa nisi sit 
+          <lb ed="#C" n="14"/>erga aliquid quod constituitur per rectam rationem 
+          <lb ed="#C" n="15"/>tanquam bonum. sed maius bonum rationis est in 
+          ten<lb ed="#C" n="16" break="no"/>perato quam in continente: ergo ille qui temparate 
+          a<lb ed="#C" n="17" break="no"/>git virtuosius agit quam qui continenter agit. 
+          Con<lb ed="#C" n="18" break="no"/>sequentia est certa cum maiore: &amp; patet minor. 
+          <lb ed="#C" n="19"/>In temperato subditur parssensitiua rationi tamquam 
+          <lb ed="#C" n="20"/>edomita a ratione / sed in continente recalcitrat 
+          <lb ed="#C" n="21"/>pars sensitiua rationi / &amp; ratio resistit / sed 
+          ma<lb ed="#C" n="22" break="no"/>ius bonum rationis consistit in hoc quod est partem 
+          <lb ed="#C" n="23"/>sensitiuam subdi rationi quam solum in hoc quod est 
+          resi<lb ed="#C" n="24" break="no"/>stere ipsi parti recalcitranti: ergo temparate agens 
+          <lb ed="#C" n="25"/>secundum gradum temperantie virtuosius agit quam 
+          <lb ed="#C" n="26"/>continenter agens. &amp; ecce praec ipua ratio illius. 
+          <lb ed="#C" n="27"/>&amp; cum arguitur / qui continenter agit: agit cum 
+          ago<lb ed="#C" n="28" break="no"/>ne &amp; certamine / dicunt quod certamen quod 
+          pro<lb ed="#C" n="29" break="no"/>uenit ex debilitate complexionis vel 
+          maio<lb ed="#C" n="30" break="no"/>ri occasione habita de concupiscentia haben 
+          <lb ed="#C" n="31"/>da vel debilitate rationis vel de parte sensitiua 
+          <lb ed="#C" n="32"/>non auget meritum: sed difficultas pueniens 
+          ex<lb ed="#C" n="33" break="no"/>bono gratie vt ex tentatione auget meritum. 
+          <lb ed="#C" n="34"/>sed hoc non satisfacit argumento / &amp; capio 
+          <lb ed="#C" n="35"/>sortem qui scit &amp; iudicat quodnon lubrice agen 
+          <lb ed="#C" n="36"/>dum est / non obstante tali iudicio allicitur 
+          <lb ed="#C" n="37"/>sortes ad opus illecebre vt lubrice agat. &amp; 
+          <lb ed="#C" n="38"/>insurgunt passiones &amp; motus sensuales 
+          ex<lb ed="#C" n="39" break="no"/>presentia obiecti lubrici inclinantes ad 
+          lu<lb ed="#C" n="40" break="no"/>brice agendum / tunc difficile est nolle tale 
+          ob<lb ed="#C" n="41" break="no"/>iectum nichilominus nult lubrice agere 
+          ex<lb ed="#C" n="42" break="no"/>tanto conatu quantum plato qui non patitur 
+          il<lb ed="#C" n="43" break="no"/>lum motum sensualitatis ex equali conatu / 
+          <lb ed="#C" n="44"/>iam sortes agit secundum gradum continentie 
+          <lb ed="#C" n="45"/>&amp; plato secundum gradum temperantie / que 
+          <lb ed="#C" n="46"/>stio est vter istorum magis mereatur. nam di¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cere quod talis concupiscentia diminuat de 
+          me<lb ed="#C" n="48" break="no"/>rito / est absurdum: quia est contra voluntatem 
+          <lb ed="#C" n="49"/>ipsius sortis quod insurgit / &amp; non est in eius 
+          po<lb ed="#C" n="50" break="no"/>testate / &amp; tamen si propter presentiam illius 
+          <lb ed="#C" n="51"/>concupiscentie minus mereretur illa 
+          dimi<lb ed="#C" n="52" break="no"/>nueret de merito. Dicit Altissiodorensis quod 
+          <lb ed="#C" n="53"/>ille qui habet habitum vitiosum qui post talem 
+          <lb ed="#C" n="54"/>habitum genitum exercet operationes 
+          contra<lb ed="#C" n="55" break="no"/>rias operationi ex qua genitus est ralis 
+          habi<lb ed="#C" n="56" break="no"/>tus / ex equali conatu cum alio qui non habet 
+          <lb ed="#C" n="57"/>habitum vitiosum plus meretur / quia 
+          ma<lb ed="#C" n="58" break="no"/>gis difficulter agit. ergo cum propter talem 
+          <lb ed="#C" n="59"/>difficultatem puenientem ex habitu 
+          vitio<lb ed="#C" n="60" break="no"/>so genito ex culpa sua magis mereatur: a 
+          for<lb ed="#C" n="61" break="no"/>tiori sequitur vbi fortes agit contra illum 
+          mo<lb ed="#C" n="62" break="no"/>tum sensualitatis ceteris aliis paribus quod ma 
+          <lb ed="#C" n="63"/>gis meretur quam polato qui non patitur tales 
+          in<lb ed="#C" n="64" break="no"/>sultus sensuales. Ideo concedo quod qui agit 
+          <lb ed="#C" n="65"/>continenter vbi cetera sunt paria / virtuosius 
+          <lb ed="#C" n="66"/>&amp; magis meritorie agit. Sed diceret aliquis 
+          <lb ed="#C" n="67"/>contra / sequeretur quod per aliquid quod nullo 
+          mo<lb ed="#C" n="68" break="no"/>do esset in mea potestate / immo contra volum 
+          <lb ed="#C" n="69"/>tatem meam augeretur meritum / &amp; hoc est equae 
+          <lb ed="#C" n="70"/>magnum inconueniens sicut quod per illud 
+          di<lb ed="#C" n="71" break="no"/>minuatur meritum. Patet consequentia. iam non 
+          <lb ed="#C" n="72"/>insurgit in me concupiscentia / quia non est 
+          <lb ed="#C" n="73"/>obiectum lubricum presens conformiter ad 
+          <lb ed="#C" n="74"/>rationem rectam elicio nolle intemperate 
+          a<lb ed="#C" n="75" break="no"/>gere / post illam elicitionem efficitur 
+          obie<lb ed="#C" n="76" break="no"/>ctum presens causans concupiscentiam. ille 
+          a<lb ed="#C" n="77" break="no"/>ctus qui continuatur efficitur magis virtuo 
+          <lb ed="#C" n="78"/>sus quam prius secundum hanc solutionem / quia 
+          <lb ed="#C" n="79"/>continuatur cum maiori difficultate / &amp; hoc 
+          <lb ed="#C" n="80"/>solum propter istam concupiscentiam que non 
+          <lb ed="#C" n="81"/>est in mea potestate: ergo per aliquid quod 
+          <lb ed="#C" n="82"/>est contra meam voluntatem &amp; non in pote 
+          <lb ed="#C" n="83"/>state mea actus efficietur magis meritorius 
+          <lb ed="#C" n="84"/>quam prius. Ad argumentum concedo quod non 
+          ef<lb ed="#C" n="85" break="no"/>ficitur magis meritorius propter illam 
+          concupi<lb ed="#C" n="86" break="no"/>scentiam: sed effitur magis meritorius 
+          propter<lb ed="#C" n="87" break="no"/>ea / quia libere continuo non obstante tali 
+          con<lb ed="#C" n="88" break="no"/>cupiscentia siue passione difficultante. 
+          vn<lb ed="#C" n="89" break="no"/>de non est inconueniens quod actus quo nunc est 
+          ma<lb ed="#C" n="90" break="no"/>lus penitus inuariatus: postea efficiatur 
+          peior<lb ed="#C" n="91" break="no"/>propter circunstantiam quam non est in pestate habentis. sed 
+          <lb ed="#C" n="92"/>efficii peiorpropter hoc / quia non obstante tali¬ 
+          <pb ed="#P" n="154"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>circunstantia libere continuatur. ideo etiam ratione 
+          li<lb ed="#C" n="2" break="no"/>bere continuationis cum maiori difficultatepue 
+          <lb ed="#C" n="3"/>nientequam prius actus est magis meritorius. &amp; 
+          <lb ed="#C" n="4"/>sic patet de gradibus temperantie &amp; continentie. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>
