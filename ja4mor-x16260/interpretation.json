@@ -1,0 +1,242 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T18:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "a26dc911c7db8a030bba7ad1ca8f6f4d487b732d",
+    "generation_method": "hierarchical",
+    "description": "Jacques Almain, Moralia, tractatus 2: interpretation of ja4mor-x16260."
+  },
+  "ja4mor-x16260": {
+    "summary": "Question whether infused faith has only the true as its object, the last chapter of Almain's treatment of faith. All agree that it does, since its object is only what the first truth reveals and the first truth reveals nothing false. Two hard cases from future-tense articles test this: Socrates' past assent from faith that Antichrist will come, necessarily caused by infused faith though 'Antichrist will not come' remains possible; and a Jew's faith that Christ will be born, continued past the Nativity. Against William of Auxerre's reply that the assent would then have been an assent of the contradictory, Almain urges that contrary assents differ in species and that a past mortal lie would become merit. He weighs power over the past and the dependence of what an assent signified on the future, and prefers a third answer: de lege, as an instrument of the Holy Spirit, infused faith never concurs in falsehood, while supra legem this is not incoherent. For the Nativity case, faith ceased to concur once Christ was born, and believers should have heeded the prophets' timetable. A false assent can still merit through the commanding volition (as an old woman following her prelate's erroneous preaching) but is never an assent of faith. The chapter closes the treatise's account of faith.",
+    "claims": [
+      "Infused faith has only the true as its object, because it rests on revelation by the first truth.",
+      "De lege infused faith never concurs in a false assent; supra legem this is not incoherent.",
+      "Future-tense articles of faith raise problems about the necessity of the past and the truth of past assents.",
+      "A false assent can be meritorious through the will but is never an assent of faith."
+    ],
+    "concepts": [
+      "object of faith",
+      "first truth",
+      "future contingents",
+      "necessity of the past",
+      "power over the past",
+      "de lege / supra legem",
+      "instrument of the Holy Spirit",
+      "merit",
+      "implicit faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ja4mor-x16260-d1e106",
+        "ja4mor-x16260-d1e111",
+        "ja4mor-x16260-d1e131",
+        "ja4mor-x16260-d1e152",
+        "ja4mor-x16260-d1e174",
+        "ja4mor-x16260-d1e278",
+        "ja4mor-x16260-d1e333",
+        "ja4mor-x16260-d1e403",
+        "ja4mor-x16260-d1e546"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e106": {
+    "summary": "Chapter rubric printed as running text ('De obiecto fidei. Cap. vi.'), a title encoded as a paragraph.",
+    "claims": [],
+    "concepts": [
+      "object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e111": {
+    "summary": "Recapitulates the previous chapter for the wayfarer: whoever has formal unbelief, whether dissent, contrary assent, doubt, or refusal to assent without evidence or demonstration, loses infused faith.",
+    "claims": [
+      "Formal unbelief in any of its forms (dissent, contrary assent, doubt, refusal without demonstration) destroys infused faith in the wayfarer."
+    ],
+    "concepts": [
+      "formal unbelief",
+      "infused faith",
+      "viator"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e131": {
+    "summary": "Sets the question: not whether the object of faith is complex or incomplex (a proposition or the thing signified), but whether, as to truth or falsity, infused faith has only the true as its object.",
+    "claims": [],
+    "concepts": [
+      "object of faith",
+      "complex and incomplex object",
+      "truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e111"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e152": {
+    "summary": "States the common doctrine: all agree that infused faith has only the true as object and inclines to assent only to the true, never to the false, because nothing is an object of infused faith unless revealed by the first truth, and the first truth cannot reveal anything false.",
+    "claims": [
+      "Infused faith has only the true as its object.",
+      "Nothing is an object of infused faith unless revealed by the first truth.",
+      "The first truth cannot reveal anything false."
+    ],
+    "concepts": [
+      "object of faith",
+      "first truth",
+      "revelation",
+      "truth",
+      "infused faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e131"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e174": {
+    "summary": "First difficulty, on future contingents: Socrates yesterday assented from infused faith that Antichrist will come. That this assent was caused (partly) by infused faith is now a necessary past-tense truth, since no other causes could have made it so intense. But 'Antichrist will not come' is now possible and compossible with any necessary truth; supposing it, the assent was false yet necessarily caused by infused faith, so infused faith inclines to falsehood. A reply in the manner of William of Auxerre: in that case the assent would not be false but a true assent signifying that Antichrist will not come.",
+    "claims": [
+      "That a past assent was caused by infused faith is now a necessary truth.",
+      "'Antichrist will not come' remains possible and is compossible with every necessary truth.",
+      "Hence, it seems, infused faith could have caused an assent that turns out false.",
+      "On William of Auxerre's reply, the same assent would then have been a true assent of the contradictory."
+    ],
+    "concepts": [
+      "future contingents",
+      "necessity of the past",
+      "infused faith",
+      "Antichrist",
+      "assent to falsehood",
+      "compossibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e152"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e278": {
+    "summary": "Two arguments against that reply. Assents that Antichrist will and will not come are contrary and specifically different, so one cannot become the other. And it would follow that 'I sinned mortally' is true while it is now possible that I never sinned mortally: had I yesterday asserted against conscience that Antichrist will not come, a grave lie in matters of faith, then if Antichrist in fact does not come I would not have lied and would even have merited. Almain calls this one of the principal arguments.",
+    "claims": [
+      "Contrary assents about the same proposition differ in species and cannot become each other.",
+      "On the reply, a mortal sin committed yesterday could become something that never was a sin.",
+      "A lie in matters of faith is a most grave mortal sin."
+    ],
+    "concepts": [
+      "specific difference of assents",
+      "lying in faith",
+      "mortal sin",
+      "necessity of the past",
+      "future contingents"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e174"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e333": {
+    "summary": "Second principal argument, about believers before the Nativity: a Jew who, from infused faith, judged for an hour that Christ will be born, beginning before the birth and continuing half an hour after, had an assent caused and conserved at a given degree by infused faith, a purely natural agent that can conserve its effect at any time; after the birth the assent is false, so infused faith conserves a false assent. And if the assent continued naturally after the birth, only infused faith could conserve it, since the other causes are insufficient.",
+    "claims": [
+      "An assent of faith that Christ will be born, continued after his birth, becomes false.",
+      "Infused faith acts as a purely natural agent that can conserve its effect at different times.",
+      "Only infused faith could conserve the assent at its degree, so it would seem to concur in a false assent."
+    ],
+    "concepts": [
+      "infused faith",
+      "conservation",
+      "future-tense articles",
+      "Nativity",
+      "assent to falsehood",
+      "natural agent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e174"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e403": {
+    "summary": "Reply to the first argument: one must accept one of these solutions. Either there is power over the past, so God cannot make Antichrist not come without making the assent never have existed or not have come from infused faith; or, denying power over the past, the assent would never have been an assent of that proposition but of its contradictory, since what the assent was an assent of depends on a future proposition; specifically distinct contrary assents are so only when produced naturally, not supernaturally. On the sin argument, one must say that the volition to assert would have been a volition to assert the opposite, or that it is possible he never sinned. Third and more probable: that the infused habit cannot concur to the false holds de lege, since it is an instrument of the Holy Spirit's motion; supra legem it is not incoherent that it concur to the false by its own nature, and some have held that God can deceive and reveal falsehood.",
+    "claims": [
+      "Either there is power over the past, or what a past assent was an assent of depends on future contingents.",
+      "Contrary assents differ in species when produced naturally but need not when produced supernaturally.",
+      "De lege, infused faith cannot concur in a false assent, because it acts as an instrument moved by the Holy Spirit.",
+      "Supra legem it is not incoherent that infused faith concur in a false assent.",
+      "Some have held that God can deceive and reveal something false."
+    ],
+    "concepts": [
+      "power over the past",
+      "future contingents",
+      "de lege / supra legem",
+      "instrument of the Holy Spirit",
+      "divine deception",
+      "absolute power",
+      "infused faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e278",
+        "ja4mor-x16260-d1e174"
+      ]
+    }
+  },
+  "ja4mor-x16260-d1e546": {
+    "summary": "Completes the replies. That Antichrist never comes is possible but not de lege, so apart from the law it is not incoherent for infused faith to concur in a false assent; William of Auxerre and Gregory of Rimini are hard-pressed here, and Gregory gives two solutions. To the second argument: once Christ was born, infused faith no longer concurred in the assent, which was not conserved naturally but necessarily weakened. William of Auxerre adds that believers before the Incarnation should have discerned the time foretold by the prophets (Jeremiah's birds that know their seasons), so whoever still believed 'he will be incarnated' at the Incarnation did so by free choice, not by the virtue. Against the objection that such a continued assent could be meritorious, since unlearned Jews were not obliged to know the exact time, Almain grants that one can merit by a false assent, even one contrary to faith (an old woman believing her prelate's preaching), because the merit comes from the commanding volition; but such an assent is not from faith. Conclusion: de lege infused faith does not concur in falsehood, though supra legem this is not incoherent; a false assent can be meritorious de lege but is never an assent of faith.",
+    "claims": [
+      "De lege infused faith never concurs in a false assent; supra legem it is not incoherent.",
+      "After Christ's birth infused faith ceased to concur in the assent that he would be born.",
+      "Believers before the Incarnation should have discerned the time foretold by the prophets.",
+      "One can merit by a false assent, even one contrary to faith, through the commanding volition.",
+      "Not every meritorious assent is an assent of faith.",
+      "A false assent can be meritorious de lege but is never an assent of faith."
+    ],
+    "concepts": [
+      "de lege / supra legem",
+      "merit",
+      "false assent",
+      "implicit faith",
+      "Incarnation",
+      "prophecy",
+      "commanding volition",
+      "infused faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x16260-d1e403",
+        "ja4mor-x16260-d1e333"
+      ]
+    }
+  }
+}

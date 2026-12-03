@@ -1,0 +1,207 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T18:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "a26dc911c7db8a030bba7ad1ca8f6f4d487b732d",
+    "generation_method": "hierarchical",
+    "description": "Jacques Almain, Moralia, tractatus 2: interpretation of ja4mor-x15840."
+  },
+  "ja4mor-x15840": {
+    "summary": "Chapter on how infused faith is lost (acquired faith being corrupted, like any acquired habit, by contrary acts), set out in six propositions. Infused faith is not lost by every mortal sin, since one is an unbeliever precisely by lacking infused faith and a sinning Christian is not one; nor by every act contrary to faith, since evidence (Paul in rapture) and invincible error leave it intact; nor only by heresy, since non-pertinacious culpable unbelief destroys it too. It can be lost without any contrary assent, by doubt (Augustine; Ockham's definition of the heretic as pertinaciously doubting), and even while assenting on evidence, by refusing to believe unless demonstration is given (drawing on Aquinas II-II q.2 a.10). The sixth proposition grounds the rest: merit and demerit in faith belong to the will, the will to assent or the refusal to assent, so the formal sin of unbelief is an act of will, merit can exist without the act, and heresy adds pertinacy. Almain closes by preferring Ockham's second opinion, that dissent destroys infused faith only by demerit, not by formal contrariety, since an invincible contrary assent coexists with it naturally.",
+    "claims": [
+      "Infused faith is not lost by every mortal sin, nor by every act contrary to faith, nor only by heresy.",
+      "Infused faith can be lost by doubt or by refusing to believe without demonstration, without any contrary assent.",
+      "The merit of faith and the demerit of unbelief lie in the will, not in the intellect's assent.",
+      "Heresy requires pertinacy in addition to unbelief.",
+      "Dissent destroys infused faith by demerit, not by formal contrariety."
+    ],
+    "concepts": [
+      "infused faith",
+      "unbelief",
+      "heresy",
+      "pertinacy",
+      "doubt",
+      "evidence",
+      "merit of faith",
+      "demerit",
+      "will to believe",
+      "formal contrariety",
+      "invincible error"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ja4mor-x15840-d1e106",
+        "ja4mor-x15840-d1e111",
+        "ja4mor-x15840-d1e174",
+        "ja4mor-x15840-d1e223",
+        "ja4mor-x15840-d1e243",
+        "ja4mor-x15840-d1e291",
+        "ja4mor-x15840-d1e356"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e106": {
+    "summary": "Chapter rubric printed as running text ('De perditione habitus fidei. Cap. v.'), a title encoded as a paragraph.",
+    "claims": [],
+    "concepts": [
+      "loss of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e111": {
+    "summary": "Restricts the question to infused faith, since acquired faith, like any acquired habit, is corrupted by contrary acts. First proposition: infused faith is not lost by every mortal sin, otherwise every sinner would be an unbeliever. One is called an unbeliever neither from lacking acquired habits (else a baptized infant, with only the infused habit, would be one, and a well-habituated person would not become one by a first sin of heresy) nor from lacking the act (else a sleeper in grace would be one), but only from lacking infused faith; and a sinner who is a Christian is not an unbeliever.",
+    "claims": [
+      "Acquired faith is corrupted by acts contrary to those that generated it.",
+      "Infused faith is not lost by every mortal sin.",
+      "One is called an unbeliever precisely because one lacks infused faith, not because one lacks acquired habits or the act of faith.",
+      "A Christian in mortal sin is not thereby an unbeliever."
+    ],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "mortal sin",
+      "unbelief (infidelitas)",
+      "heresy",
+      "baptism of infants"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e174": {
+    "summary": "Second proposition, assuming infused faith inclines immediately to all articles: it is not lost by every act contrary to the act it inclines to. Not by evidence: Paul in rapture had evidence of many credibles, and many saw Christ's humanity intuitively, yet kept faith, though evidence is opposed to faith about the same article. Nor by invincible error, which is not a sin.",
+    "claims": [
+      "Infused faith is not lost by every act contrary to the act it inclines to.",
+      "Evidence about an article, though opposed to faith in it, does not destroy infused faith (Paul's rapture).",
+      "Invincible error against faith is not a sin and does not destroy infused faith."
+    ],
+    "concepts": [
+      "infused faith",
+      "evidence",
+      "rapture of Paul",
+      "invincible error",
+      "intuitive cognition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-d1e111",
+        "ja4mor-x14506-d1e411"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e223": {
+    "summary": "Third proposition: infused faith is lost not only by heresy. An unbeliever without pertinacy loses infused faith by the mortal sin of unbelief yet is not a heretic, since heresy requires pertinacy; otherwise infused faith would coexist with any non-pertinacious dissent.",
+    "claims": [
+      "Infused faith is lost not only by heresy.",
+      "Heresy requires pertinacy; unbelief does not.",
+      "Non-pertinacious culpable dissent from an article destroys infused faith."
+    ],
+    "concepts": [
+      "heresy",
+      "pertinacy",
+      "unbelief",
+      "infused faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-d1e111"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e243": {
+    "summary": "Fourth proposition: infused faith can be lost without any assent of unbelief. Augustine says that one who doubts in faith is an unbeliever, and doubt can exist without assent or dissent: one who apprehends an article, or even has it shown from Scripture, and will neither assent nor dissent, stands purely negatively and loses infused faith. This is why Ockham's definition of a heretic in the Dialogus adds 'or pertinaciously doubting'.",
+    "claims": [
+      "Infused faith can be lost without any act of dissent or contrary assent.",
+      "Doubt in faith suffices to lose infused faith.",
+      "One who refuses either to assent or dissent to an article shown from Scripture is an unbeliever.",
+      "A heretic is one who knowingly dissents from an article or pertinaciously doubts it."
+    ],
+    "concepts": [
+      "doubt",
+      "infused faith",
+      "heresy",
+      "pertinacy",
+      "unbelief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-d1e223"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e291": {
+    "summary": "Fifth proposition: infused faith can be lost without dissent, doubt, or contrary assent. From Aquinas (II-II q.2, last article): if someone with a demonstrative reason for an article has an equal readiness to believe it without the reason, the merit of faith is equal. Conversely, one who refuses to assent unless a demonstration is given has the demerit of unbelief and loses infused faith even while assenting on the evidence, since without the demonstration he would not assent and assenting from evidence does not make him more faithful.",
+    "claims": [
+      "The merit of faith is unchanged by a demonstrative reason if the will is equally ready to believe without it.",
+      "Refusing to assent to an article unless it is demonstrated is the demerit of unbelief.",
+      "Infused faith can be lost even while one assents to an article on demonstrative grounds."
+    ],
+    "concepts": [
+      "merit of faith",
+      "demonstration",
+      "demerit",
+      "unbelief",
+      "infused faith",
+      "will to believe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-d1e243"
+      ]
+    }
+  },
+  "ja4mor-x15840-d1e356": {
+    "summary": "Sixth proposition, the core: the merit of faith lies not in the assent but in the will to assent, and likewise the demerit of unbelief lies in the unwillingness to assent to what is revealed. So the formal sin of unbelief is not an act of intellect but of will: knowingly refusing to assent, or refusing unless there is a demonstration. Whoever dissents, doubts or so refuses loses infused faith and is an unbeliever, but is a heretic only with pertinacy; and one who has the volition on which merit depends has the merit of faith without the act. Doubting or opining with invincible ignorance is no fault, but doubting where the matter is or should be clear is. A second question follows, marked by a garbled paragraph sign: whether an assent of unbelief destroys infused faith by formal contrariety or only by demerit. Of Ockham's two probable answers (Quodl. III q.7), Almain prefers the second: only by demerit, since an invincible contrary assent can coexist naturally with the infused habit, not by miracle, and if the same assent becomes vincible faith is lost though the repugnance is no greater.",
+    "claims": [
+      "The merit of faith lies in the will to assent, not in the assent itself.",
+      "The formal sin of unbelief is an act of the will, the refusal to assent to what is revealed.",
+      "Whoever culpably dissents, doubts, or refuses to assent without demonstration loses infused faith, but is a heretic only with pertinacy.",
+      "One may have the merit of faith without an actual act of faith.",
+      "Doubt or opinion under invincible ignorance is not sinful.",
+      "Dissent from an article destroys infused faith only by demerit, not by formal contrariety.",
+      "An invincible contrary assent can naturally coexist with infused faith."
+    ],
+    "concepts": [
+      "merit of faith",
+      "demerit",
+      "will to believe",
+      "formal sin of unbelief",
+      "pertinacy",
+      "heresy",
+      "invincible ignorance",
+      "formal contrariety",
+      "infused faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15840-d1e291",
+        "ja4mor-x15840-d1e243"
+      ]
+    }
+  }
+}

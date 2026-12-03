@@ -1,0 +1,313 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T18:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "a26dc911c7db8a030bba7ad1ca8f6f4d487b732d",
+    "generation_method": "hierarchical",
+    "description": "Jacques Almain, Moralia, tractatus 2: interpretation of ja4mor-x14050."
+  },
+  "ja4mor-x14050": {
+    "summary": "Question on the order among the theological virtues, taken in the order of generation rather than of perfection (where charity, forming faith and hope, comes first). For the infused habits Almain denies any necessary order: by common law God infuses faith, hope and charity together in baptism. A difficulty about infusing some without the others is settled with Aquinas: faith and hope are never newly infused without charity, since God does not give such gifts to the ungrateful, though they are conserved without it; a baptized sinner is a 'believer' by character or acquired faith; charity alone is infused only to one already beyond the state of the wayfarer, like an infant dying at baptism. For the acts, every act of hope and charity requires a prior act of faith, because every virtuous act needs a practical judgement and judgements about God as hoped-for or loved are certain but inevident, which is what faith is. On whether hope's act precedes charity's, Almain reports Aquinas's view (hope's desire leads into friendship-love), the strongest objection to it (hope arising from self-love would be bad) and Biel's reply (the first act of hope is indifferent), and concludes that charity's act can come first, so the act of hope need not precede it.",
+    "claims": [
+      "There is no necessary order of generation among the infused theological habits; they are infused together in baptism.",
+      "Faith and hope are never newly infused without charity, though they can remain without it.",
+      "Every act of hope and charity presupposes an act of faith, because it requires a certain but inevident practical judgement.",
+      "The act of hope need not precede the first act of charity."
+    ],
+    "concepts": [
+      "order of generation",
+      "infused habit",
+      "baptism",
+      "act of faith",
+      "practical judgement",
+      "inevident assent",
+      "amor amicitiae",
+      "amor concupiscentiae",
+      "hope",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ja4mor-x14050-d1e106",
+        "ja4mor-x14050-d1e117",
+        "ja4mor-x14050-d1e187",
+        "ja4mor-x14050-d1e210",
+        "ja4mor-x14050-d1e260",
+        "ja4mor-x14050-d1e321",
+        "ja4mor-x14050-d1e341",
+        "ja4mor-x14050-d1e389",
+        "ja4mor-x14050-d1e396",
+        "ja4mor-x14050-d1e404",
+        "ja4mor-x14050-d1e461",
+        "ja4mor-x14050-d1e513"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e106": {
+    "summary": "Chapter rubric printed as running text ('De ordine virtutum theologalium. Cap. II.'), a title encoded as a paragraph.",
+    "claims": [],
+    "concepts": [
+      "order of the theological virtues"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e117": {
+    "summary": "Sets the question: not the order of perfection, where charity is first since it forms faith and hope (Aquinas I-II q.66 a.6), but the order of generation, both of the infused habits and of their acts. On the habits Almain's thesis is that there is no order of generation: the three habits are created by God alone and infused together in baptism, at the instant the words are completed with the washing, none contributing to the production of another. That they are infused together rests on 1 Cor 13; that this happens in baptism has no express authority but can be deduced from Scripture ('without faith it is impossible to please God').",
+    "claims": [
+      "In the order of perfection charity precedes faith and hope, because they are formed by charity.",
+      "There is no order of generation among the infused habits of faith, hope and charity.",
+      "The three theological habits are infused together, by God alone, in baptism.",
+      "That they are infused in baptism is not expressly stated in Scripture but can be deduced from it."
+    ],
+    "concepts": [
+      "order of generation",
+      "order of perfection",
+      "infused habit",
+      "baptism",
+      "charity",
+      "faith",
+      "hope",
+      "formed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e187": {
+    "summary": "Raises a difficulty: granted that faith and hope can remain without charity, and charity without them (in beatitude), can faith and hope be infused without charity, or charity without faith and hope?",
+    "claims": [
+      "Faith and hope can remain when charity is lost.",
+      "In beatitude charity remains while faith and hope do not."
+    ],
+    "concepts": [
+      "infusion",
+      "unformed faith",
+      "charity",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e117"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e210": {
+    "summary": "Arguments that both can happen. Faith and hope without charity: someone baptized while placing an obstacle by a mortal sin such as lust or avarice does not receive charity, yet is a believer and puts no obstacle of unbelief, and such sins do not merit the loss of faith or hope, so faith and hope are infused without charity. Charity without faith and hope: an infant who dies at the instant the baptismal words are completed is saved and so has charity, but faith and hope are emptied in the homeland, so charity is infused without them.",
+    "claims": [
+      "A baptized person in mortal sin (other than unbelief) seems to receive faith and hope without charity.",
+      "Avarice or lust do not merit the loss of faith or hope.",
+      "An infant dying at the instant of baptism receives charity but not faith and hope, which cease in the homeland."
+    ],
+    "concepts": [
+      "obstacle to grace",
+      "infused faith",
+      "infused hope",
+      "charity",
+      "baptism of infants",
+      "status viae",
+      "patria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e187"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e260": {
+    "summary": "Almain's resolution. On the first case he follows the opinion he judges more probable, Aquinas's: faith and hope are never newly infused without charity, though they can be conserved without it, since God does not give such excellent gifts to one ungrateful to him. The person in the case is a believer only in the sense of bearing the character of the faithful or of having acquired faith, not infused faith. Any mortal sin suffices as an obstacle to infusion, even though only unbelief and despair suffice to destroy faith and hope once had. In the second case the infant, already outside the state of the wayfarer, receives charity without faith and hope, and this is the only such case. Conclusion: by common law there is no necessary order among the infused habits, since they are infused together.",
+    "claims": [
+      "Faith and hope are never newly infused without charity, though they can be conserved without it.",
+      "God does not give the gifts of infused faith and hope to someone ungrateful to him.",
+      "A baptized sinner may be called a believer by the baptismal character or by acquired faith, not by infused faith.",
+      "Any mortal sin is an obstacle to infusion, while only unbelief and despair destroy faith and hope already possessed.",
+      "Charity is infused without faith and hope only for one already outside the state of the wayfarer.",
+      "By common law there is no necessary order among the infused habits."
+    ],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "baptismal character",
+      "obstacle to grace",
+      "unbelief",
+      "despair",
+      "common law (de communi lege)",
+      "status viae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e210",
+        "ja4mor-x14050-d1e117"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e321": {
+    "summary": "Turns to the second question: whether there is an order in the exercise of the acts, so that the act of hope presupposes the act of faith and the act of charity those of faith and hope. It seems so, since one must believe before hoping and loving.",
+    "claims": [
+      "It seems that one must believe before one can hope and love."
+    ],
+    "concepts": [
+      "order of acts",
+      "faith",
+      "hope",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e117"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e341": {
+    "summary": "First thesis on the acts: by common law the acts of hope and charity require a prior act of faith, prior in nature or time. Every virtuous act requires a prior practical judgement; by common law no evident judgement about God as to be hoped in or loved is available, only an inevident certain one, and every certain inevident judgement is an act of faith. Hope thus requires the judgements that beatitude is possible to us from God through merits and that God is to be hoped in; charity requires believing that God is supremely good.",
+    "claims": [
+      "By common law, acts of hope and charity require a prior act of faith, prior in nature or in time.",
+      "Every virtuous act requires a prior practical judgement.",
+      "By common law we can have no evident judgement about God as to be hoped in or loved, only an inevident one.",
+      "Every certain but inevident judgement is an act of faith.",
+      "Hope requires believing that beatitude is possible to us from God through merits."
+    ],
+    "concepts": [
+      "practical judgement",
+      "act of faith",
+      "certitude",
+      "evidence",
+      "inevident assent",
+      "hope",
+      "charity",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e321"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e389": {
+    "summary": "States the next question: whether the act of hope is prior by nature to the act of charity; the Gloss on Matthew is cited in favour.",
+    "claims": [],
+    "concepts": [
+      "order of acts",
+      "hope",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e341"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e396": {
+    "summary": "Argument against the priority of hope: faith and hope without charity do not please God, so charity is the more prior as to act.",
+    "claims": [
+      "Faith and hope without charity do not please God."
+    ],
+    "concepts": [
+      "charity",
+      "unformed faith",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e389"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e404": {
+    "summary": "Distinguishes love of concupiscence, imperfect, by which I will a thing's good to exist in me or another (Socrates wills wine for its sweetness to be in himself), from love of friendship, by which I will the good to be in the thing itself whatever follows for me (Socrates wills Plato to be virtuous); friendship-love is properly charity, and concupiscence presupposes it. On this basis Aquinas argues that, as we love God because he promised us goods we hope to obtain with his help, hope, a desire, comes first and leads into charity, as fear leads into charity.",
+    "claims": [
+      "Love of concupiscence wills a good for oneself or another; love of friendship wills the good to the beloved for its own sake.",
+      "Love of friendship is properly the love of charity.",
+      "According to Aquinas the act of hope precedes and introduces the act of charity, as fear does."
+    ],
+    "concepts": [
+      "amor concupiscentiae",
+      "amor amicitiae",
+      "charity",
+      "hope",
+      "desire",
+      "fear"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e389",
+        "ja4mor-x14050-d1e396"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e461": {
+    "summary": "The strongest argument against that view: the act of hope is a desire for God for ourselves, caused either by love of God, in which case charity comes first, or by love of self, in which case it is bad, loving God for one's own sake. Defenders of hope's priority reply, with Biel on Book III, that the first act of hope is not virtuous but indifferent, lacking the circumstance of reference to the last end.",
+    "claims": [
+      "If the act of hope is caused by love of God, charity precedes it; if by love of self, it seems morally bad.",
+      "Biel holds that the first act of hope, if not preceded by charity, is morally indifferent rather than virtuous.",
+      "An act lacking reference to the last end lacks a circumstance required for a good moral act."
+    ],
+    "concepts": [
+      "hope",
+      "charity",
+      "self-love",
+      "indifferent act",
+      "reference to the last end",
+      "moral goodness"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e404"
+      ]
+    }
+  },
+  "ja4mor-x14050-d1e513": {
+    "summary": "Answers the objection that such hope would be 'use' of God and so bad: loving God for my sake is use only if I take myself as the last end, which hope need not do. Almain then states his own view: it is not necessary that an act of hope precede the first act of charity, since one can first will God to be the highest good, then love oneself and desire beatitude from God. So charity's act can come first, and hope's act need not precede it.",
+    "claims": [
+      "Loving God for my sake is not use of God unless I treat myself as the last end.",
+      "The first act of charity need not be preceded by an act of hope.",
+      "One can first will God to be the highest good and only then love oneself and desire beatitude from God."
+    ],
+    "concepts": [
+      "uti and frui",
+      "last end",
+      "charity",
+      "hope",
+      "order of acts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x14050-d1e461"
+      ]
+    }
+  }
+}

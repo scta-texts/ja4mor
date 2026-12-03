@@ -1,0 +1,239 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T18:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "a26dc911c7db8a030bba7ad1ca8f6f4d487b732d",
+    "generation_method": "hierarchical",
+    "description": "Jacques Almain, Moralia, tractatus 2: interpretation of ja4mor-x15077."
+  },
+  "ja4mor-x15077": {
+    "summary": "Chapter on the cause of the act of faith, defined as a certain but inevident assent to something revealed. Between Ockham (the will alone can produce faith) and Holcot (only a reason necessitating the intellect can), Almain follows the middle view of d'Ailly and Henry of Oyta for the first assent of faith: reason alone does not suffice, the will's command with bare apprehension does not suffice, and a probable or topical reason joined to the will's command does. He argues from Ockham's inventory of how assents are naturally caused that nothing purely natural can yield faith without making it evident or merely opinative; against Ockham, that we cannot believe at will without a motive any more than we can opine at will; and so that even infused faith with bare command needs some persuasion. Corollaries locate merit in the commanding volition: a more apparent reason gives a greater but not more meritorious assent, while an equal assent on a weaker reason is better, and God could supply either partial cause. Defending the role of a natural topical reason, Almain argues that one cause can concur to contrary effects with different co-causes, and meets a sharp argument about convertible propositions by granting that firm assent to a conclusion lies in our power and arises only once the contrary opinion is wholly corrupted, so one may assent to premises and consequence without the conclusion. Several paragraphs run units together.",
+    "claims": [
+      "The act of faith is a certain and inevident assent to something revealed.",
+      "The first assent of faith is caused by a probable reason together with the command of the will, neither sufficing alone.",
+      "Nothing purely natural can cause faith without making the assent evident or opinative.",
+      "We cannot believe at will without a motive.",
+      "The merit of faith lies in the commanding volition, not in the strength of the assent.",
+      "Firm assent to a conclusion lies in our power and arises only once a contrary opinion is fully corrupted."
+    ],
+    "concepts": [
+      "act of faith",
+      "certitude",
+      "evidence",
+      "opinion",
+      "command of the will",
+      "probable reason",
+      "topical reason",
+      "merit",
+      "partial cause",
+      "via media"
+    ],
+    "_metadata": {
+      "level": "chapter",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ja4mor-x15077-d1e106",
+        "ja4mor-x15077-d1e111",
+        "ja4mor-x15077-d1e192",
+        "ja4mor-x15077-d1e297",
+        "ja4mor-x15077-d1e444",
+        "ja4mor-x15077-d1e496",
+        "ja4mor-x15077-d1e551",
+        "ja4mor-x15077-d1e558"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e106": {
+    "summary": "Chapter rubric printed as running text ('De causa actus fidei. ca. IIII'), a title encoded as a paragraph.",
+    "claims": [],
+    "concepts": [
+      "act of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-Hd1e103"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e111": {
+    "summary": "Sets out the chapter: after the unity of infused faith come the causation of the act of faith, its truth or falsity, and the corruption of the infused habit. The act of faith is defined as a certain but inevident assent to something revealed: certain, unlike opinion, which is hesitant; inevident, unlike science. The difficulty is how such an assent is caused, by reason alone, by the will's command with the infused habit, or by both. Almain lists three opinions: Ockham (the will alone can produce any faith), Holcot (faith is produced only by a means that captivates the intellect, a reason that necessitates it naturally) and a middle view he holds true, d'Ailly's and Henry of Oyta's in their prologues, stated for the first assent of faith: reason alone does not suffice, and the will's command with mere apprehension of the credible does not suffice either. The text is OCR-damaged ('esttetdes', 'cantionem', 'imparium').",
+    "claims": [
+      "The act of faith is a certain and inevident assent to something revealed.",
+      "Faith differs from opinion by certitude and from science by lacking evidence.",
+      "Ockham holds that the will alone can produce faith; Holcot that only a reason necessitating the intellect can.",
+      "The first assent of faith is not caused by reason alone.",
+      "The will's command together with simple apprehension of the credible does not suffice to cause the first assent of faith."
+    ],
+    "concepts": [
+      "act of faith",
+      "certitude",
+      "evidence",
+      "opinion",
+      "science",
+      "command of the will",
+      "via media",
+      "captivation of the intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-Hd1e103",
+        "ja4mor-x14506"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e192": {
+    "summary": "Third dictum: a probable reason or appearance joined with the will's command suffices to cause the assent of faith. Almain builds the case on Ockham's list of the ways any assent is naturally caused: from the cognition of the terms (self-evident propositions), from intuitive cognition alone (evident contingent propositions), from prior assents in a good consequence (conclusions), or by the will's command. No purely natural cause suffices for faith: the first two ways would make it evident, and if caused by prior assents, those are either evident (yielding evidence), opinative (yielding only opinion) or themselves faith (pushing the question back). So the assent of faith cannot be caused by causes that necessitate the intellect naturally, against Holcot.",
+    "claims": [
+      "A probable reason together with the will's command suffices to cause the assent of faith.",
+      "Every natural assent arises from cognition of terms, intuitive cognition, prior assents in a consequence, or the will's command.",
+      "Nothing purely natural suffices to cause faith, since it would make the assent evident or merely opinative.",
+      "The assent of faith cannot be caused by causes that naturally necessitate the intellect."
+    ],
+    "concepts": [
+      "probable reason",
+      "command of the will",
+      "intuitive cognition",
+      "self-evident proposition",
+      "natural causation of assent",
+      "evidence",
+      "opinion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e111"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e297": {
+    "summary": "Continues the first dictum with a qualification, then argues the second. Against a step of Ockham's, Almain argues that the first opinative assent is caused by apprehension of the terms alone, so the same can be said of the first assent of faith, following Gregory of Rimini; otherwise the first assent of faith would have to be bad. Unlike the first act of hope, which need not precede charity, the first act of faith must come first. The second dictum, against Ockham: assent of faith cannot be caused by the will's command with bare apprehension, because we cannot opine at will (Aristotle, De anima II), the will cannot make the intellect assent without a motive (it could not make one assent to 'the stars are even in number'), and what cannot do the lesser cannot do the greater; Almain notes that opponents deny this last inference. The third dictum is restated: a topical reason, which alone would cause opinion, together with the will's command, suffices, since nothing else could cause the assent. Hence the view that infused faith plus the bare command suffices (as in a baptized infant) is false: the first assent of faith always needs some persuasion or motive. A misplaced paragraph sign ('T¶ Secundum dictum') shows this paragraph merges two units.",
+    "claims": [
+      "The first assent of faith must not be held to be morally bad.",
+      "The first act of faith, unlike that of hope, must precede charity.",
+      "We cannot opine at will, so neither can we believe at will without a motive.",
+      "The will cannot make the intellect assent to a neutral proposition without a motive.",
+      "A topical reason that would by itself cause opinion, combined with the will's command, suffices to cause the assent of faith.",
+      "Infused faith with the bare command of the will does not suffice; the first assent of faith always requires some persuasion or motive."
+    ],
+    "concepts": [
+      "first assent of faith",
+      "command of the will",
+      "motive of credibility",
+      "topical reason",
+      "neutral proposition",
+      "believing at will",
+      "opinion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e192",
+        "ja4mor-x14050-d1e461"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e444": {
+    "summary": "First corollary: a more apparent reason under the same command produces a greater assent of faith, since one partial cause grows and the other does not diminish, but not a more meritorious or better one, because the assent is good and meritorious only extrinsically, from the commanding volition, which is unchanged. A further point (introduced by a garbled 'TVidetur'): by the same reasoning, two persons with charity of degrees eight and four, striving equally, would merit equally, since grace acts like a natural cause; Almain attributes this to 'Dionysius' and finds the reasoning apparent though one may hold the opposite.",
+    "claims": [
+      "A more apparent reason, with the same command, yields a greater assent of faith.",
+      "A greater assent of faith is not thereby more meritorious, since merit comes from the commanding volition.",
+      "The assent of faith is good and meritorious only extrinsically, from the will.",
+      "On the same reasoning, unequal degrees of charity with equal effort would merit equally."
+    ],
+    "concepts": [
+      "merit",
+      "assent of faith",
+      "intensity of assent",
+      "extrinsic goodness",
+      "command of the will",
+      "degrees of charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e297"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e496": {
+    "summary": "Second corollary: of two who assent equally to an article, the one with the less apparent reason has the better assent, since he must command with greater effort. Third corollary: absolutely speaking, God can supply the causality of either the reason or the command, so that faith is caused by the command with special help alone, or vice versa, but naturally neither suffices alone. This leads to a set of conclusions.",
+    "claims": [
+      "Of two equal assents of faith, the one resting on a less apparent reason is better, because it requires a stronger command of the will.",
+      "God can supply the causality of either partial cause, so that faith could be caused by command with special help alone.",
+      "Naturally, neither reason nor command can cause the assent of faith without the other."
+    ],
+    "concepts": [
+      "merit",
+      "command of the will",
+      "special help (auxilium speciale)",
+      "divine supply of causality",
+      "absolute power"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e444"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e551": {
+    "summary": "First conclusion: the intellect is not sufficient by itself to cause the assent of faith, even with the infused habit.",
+    "claims": [
+      "The intellect, even with infused faith, does not suffice by itself to cause the assent of faith."
+    ],
+    "concepts": [
+      "intellect",
+      "infused faith",
+      "assent of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e496"
+      ]
+    }
+  },
+  "ja4mor-x15077-d1e558": {
+    "summary": "Second conclusion, that reason alone does not suffice for the first act of faith, with the main difficulties. (1) A topical reason is a natural cause determined to producing opinion, contrary to faith, so it cannot concur in faith: Almain answers that one natural cause can concur with different particular causes to different effects (an evident major premise concurs to science with one minor and to opinion with another), and that Ockham himself must deny the principle that a total natural cause can never produce a contrary effect with help, since he holds that a preserved intuitive cognition of an absent Socrates causes the assent 'Socrates does not exist'. A topical reason thus can, with help, produce what corrupts its own natural effect. (2) The principal difficulty: if a probable antecedent plus the will's command yields firm assent, then given mutually convertible propositions a and b (the moon is eclipsable; an opaque body can be placed between sun and moon), firmly assenting to b would make a certain, and the certitudes would either cause each other or come from the will alone. Almain grants that it is in one's power to assent firmly to the conclusion or not, and denies that a becomes certain while an opinative assent to a remains: the certitude of b begins to corrupt that opinion, and firm assent to a arises only once it is wholly destroyed. He concedes that an effect can corrupt its partial cause. A closing remark, marked by a garbled 'TReuera', judges the argument subtle and concludes that no effect is wholly corrupted at once by a natural cause, so one can assent to premises and the consequence but not to the conclusion.",
+    "claims": [
+      "Reason alone does not suffice for the first act of faith.",
+      "One natural cause can concur with different particular causes to produce different, even contrary, effects.",
+      "Ockham must deny that a total natural cause can never produce a contrary effect with additional help.",
+      "A topical reason, with the will's command, can produce an assent that corrupts the opinion it naturally causes.",
+      "It is in one's power to assent firmly to a conclusion or not.",
+      "Firm assent to a conclusion arises only once the contrary opinative assent is wholly corrupted.",
+      "One can assent to premises and to the goodness of a consequence without assenting to the conclusion."
+    ],
+    "concepts": [
+      "topical reason",
+      "natural cause",
+      "partial cause",
+      "opinion",
+      "certitude",
+      "consequence",
+      "intuitive cognition of non-existents",
+      "corruption of habits",
+      "command of the will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "ja4mor-x15077-d1e551",
+        "ja4mor-x15077-d1e192"
+      ]
+    }
+  }
+}
